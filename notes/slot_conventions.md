@@ -18,8 +18,8 @@ NM slots are most consistent between tournaments; modded slots vary more.
 | HR1 | NM1-like, often with extra skew (more awkward aim, denser rhythm) | forum |
 | HR2 | small circles / high CS (precision aim) | forum, user |
 | DT1 | NM1 but easier, with DT | forum |
-| DT2 | speed + stamina (user); forum: stamina. OWC 2026 Finals DT2 = Kojika Teacher (Harddance Mix), ~300 BPM per user | forum, user |
-| DT3 | (commonly fast speed — weaker evidence) | search summary |
+| DT2 | speed + stamina (user); forum: stamina. OWC 2026 Finals DT2 = Kojika Teacher (Harddance Mix) | forum, user |
+| DT3 | commonly fast speed. OWC 2026 Finals DT3 = DJ SHARPNEL – Over the Fullereneshift, ~300 BPM (user) | search summary, user |
 | DT4 | finger control (asker's assumption in t/1847378) | forum (unconfirmed) |
 
 Caveats: forum posts are a few years old; one reply (t/1847378) says that year's OWC "has done away with slot
