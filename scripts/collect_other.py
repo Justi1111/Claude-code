@@ -18,6 +18,7 @@ from build_matches import process_lobby, modstr
 from fetch_lobbies import fetch_lobby
 
 MID=re.compile(r'community/matches/(\d+)')
+MPL=re.compile(r'(?:community/matches|/mp)/(\d+)')
 def norm(s): return re.sub(r'[\s_]','',(s or '').casefold())
 def nstage(s):
     s=(s or '').strip()
@@ -141,6 +142,79 @@ def sheet_extract(sid, tabs=None, stage_from_tab=False):
                 seen.add(i); matches.append({'mid':i,'stage':(name if stage_from_tab else stage),'cells':ne[:8]})
     return matches,pools
 
+
+# ---------------- Google Sheets via xlsx export (keeps hyperlinks: "MP LINK" cells) ----------------
+import xlsx_sheet as XS, zipfile
+LABELRE=re.compile(r'^(round of \d+|ro\d+|top ?\d+|quarter ?-?finals?|semi ?-?finals?|(grand )?finals?|f|qf|sf|gf|lf|bf|br|l\d+|lr\d+\b.*|wr\d+\b.*|losers.? r\d+|lb\b.*|wb\b.*|losers?\b.*|winners?\b.*|group.*|swiss.*|week \d+.*|qualifiers?|playoffs?|bracket.*|play-?ins?.*|last chance.*)$',re.I)
+def nice_label(l):
+    l=re.sub(r'\s+',' ',l.strip()); k=l.lower()
+    fixed={'qf':'Quarterfinals','sf':'Semifinals','f':'Finals','gf':'Grand Finals','lf':'Losers Final','br':'Bracket Reset','bf':'Bracket Final'}
+    if k in fixed: return fixed[k]
+    m=re.fullmatch(r"(?:lr|l|losers'? r(?:ound)?)\s*(\d+)\b.*",k)
+    if m: return 'Losers Round '+m.group(1)
+    return l.title() if l.isupper() else l
+NUMLIKE=re.compile(r'^[\d.:\-/ ]+$')
+def xlsx_extract(sid, tabs=None, stage_from_tab=False, skip_tabs=()):
+    """-> (matches, pools) from the xlsx export. A link to community/matches/<id> or /mp/<id> in any cell marks a match row;
+    stage = last label row (Round of 16 / Finals / LR1 ...) above it in the tab, else the tab name ('Qualifiers' for qualif tabs)."""
+    p=XS.xl_get(sid)
+    if not p: return [],{}
+    z=zipfile.ZipFile(p); ss=XS.sst(z); matches=[]; pools={}; seen=set()
+    for name,path in XS.sheets(z):
+        if (tabs and name not in tabs) or name in skip_tabs: continue
+        rows,links=XS.sheet_rows(z,path,ss)
+        bylink={}
+        for r,cn,u in links:
+            m=MPL.search(u)
+            if m: bylink.setdefault(r,[]).append(int(m.group(1)))
+        ispool=bool(re.search(r'pool|map',name,re.I)) and not re.search(r'schedul|result|bracket',name,re.I)
+        base='Qualifiers' if re.search(r'qualif',name,re.I) else ('Group Stage' if re.search(r'group',name,re.I) else name)
+        label=None
+        for rn in sorted(rows):
+            d=rows[rn]; cells=[d[c] for c in sorted(d)]
+            d={c:re.sub(r'^(-?\d+)\.0$',r'\1',v) for c,v in d.items()}; rows[rn]=d; cells=[d[c] for c in sorted(d)]
+            lab=next((d[c] for c in sorted(d) if c<=3 and LABELRE.match(d[c].strip())),None)
+            if not lab and not any(NUMLIKE.match(v) for v in cells) and rn not in bylink:
+                lab=next((v for v in cells if LABELRE.match(v.strip())),None)
+            if lab: label=nice_label(lab)
+            if ispool:
+                sl=next((c for c in cells[:5] if SLOTRE.match(c)),None)
+                if sl:
+                    ids=[int(m.group(1)) for r2,c2,u in links if r2==rn for m in [re.search(r'/(?:b|beatmaps)/(\d+)|#\w+/(\d+)',u)] if m for _ in [0] for m in [m]] if False else []
+                    for r2,c2,u in links:
+                        if r2==rn:
+                            m=re.search(r'osu.ppy.sh/(?:b|beatmaps)/(\d+)|osu.ppy.sh/beatmapsets/\d+#\w+/(\d+)',u)
+                            if m: ids.append(int(m.group(1) or m.group(2)))
+                    if not ids: ids=[int(c) for c in cells if re.fullmatch(r'\d{5,8}',c)]
+                    if ids:
+                        sl=re.sub(r'\s|-','',sl.upper())
+                        pools.setdefault(label or name,{})[sl]={'beatmap_id':ids[-1],'title':next((c for c in cells if len(c)>8 and not NUMLIKE.match(c)),'')}
+                continue
+            for mid in bylink.get(rn,[]):
+                if mid in seen: continue
+                seen.add(mid)
+                st=name if stage_from_tab else (base if base in ('Qualifiers','Group Stage') else (label or base))
+                txt=[c for c in cells if not c.startswith('http')]
+                rec={'mid':mid,'stage':st,'cells':txt[:8]}
+                for i in range(len(txt)-3):
+                    if re.fullmatch(r'-?\d+',txt[i+1]) and re.fullmatch(r'-?\d+',txt[i+2]) and not NUMLIKE.match(txt[i]) and not NUMLIKE.match(txt[i+3]):
+                        rec.update({'team_a':txt[i],'score_a':int(txt[i+1]),'score_b':int(txt[i+2]),'team_b':txt[i+3]}); break
+                matches.append(rec)
+    return matches,pools
+
+
+def games_probe(d, pools):
+    """(stage, pool) whose beatmap ids overlap most with the lobby's maps (for brackets whose stage labels do not match pool names)."""
+    ids=[ev['game'].get('beatmap_id') or (ev['game'].get('beatmap') or {}).get('id') for ev in d.get('events',[]) if isinstance(ev.get('game'),dict)]
+    ids=[i for i in ids if i]
+    if not ids: return None
+    best=None;bs=0
+    for k,pl in pools.items():
+        pids={v.get('beatmap_id') for v in pl.values()}
+        sc=sum(1 for i in set(ids) if i in pids)
+        if sc>bs: best,bs=(k,pl),sc
+    return best if bs>=2 else None
+
 def lobby_names(name):
     m=re.search(r'\((.*?)\)\s*vs\.?\s*\((.*?)\)\s*$',name or '') or re.search(r'\((.*?)\)\s*vs\.?\s*\((.*)\)',name or '')
     return (m.group(1).strip(),m.group(2).strip()) if m else (None,None)
@@ -160,6 +234,26 @@ def build(cfg, owc_ids):
         matches+=[m for m in ms if m['mid'] not in {x['mid'] for x in matches}]
         for k,v in pl.items(): pools.setdefault(k,{}).update(v)
         sources.append('https://docs.google.com/spreadsheets/d/'+sh['id'])
+    for sh in cfg.get('xlsx',[]):
+        ms,pl=xlsx_extract(sh['id'],sh.get('tabs'),sh.get('stage_from_tab',False),sh.get('skip_tabs',()))
+        matches+=[m for m in ms if m['mid'] not in {x['mid'] for x in matches}]
+        for k,v in pl.items(): pools.setdefault(k,{}).update(v)
+        sources.append('https://docs.google.com/spreadsheets/d/'+sh['id'])
+    for cs in cfg.get('corsace',[]):   # open.corsace.io JSON API: /api/stage/<id>/matchups (mp ids, teams, rosters, scores)
+        txt=get(f"https://open.corsace.io/api/stage/{cs['id']}/matchups",f"corsace/stage{cs['id']}.json")
+        if not txt: continue
+        for mu in json.loads(txt).get('matchups',[]):
+            if not mu.get('mp'): continue
+            tm=mu.get('teams') or []
+            for t in tm:
+                parts[t['name']]=[int(x['osuID']) for x in t['members']]
+                parts.setdefault('_names',{}).update({int(x['osuID']):x['username'] for x in t['members']})
+            rec={'mid':int(mu['mp']),'stage':cs['name'],'cells':[mu.get('matchID')]}
+            if len(tm)==2:
+                rec.update({'team_a':tm[0]['name'],'team_b':tm[1]['name'],'score_a':mu.get('team1Score',0),'score_b':mu.get('team2Score',0)})
+                if mu.get('forfeit'): rec['forfeit']=True
+            matches.append(rec)
+        if 'https://open.corsace.io' not in sources: sources.append('https://open.corsace.io')
     for m in cfg.get('extra_matches',[]): matches.append(m)
     sources+=cfg.get('sources',[])
     # clean pools: drop trailing digits in stage names
@@ -183,6 +277,8 @@ def build(cfg, owc_ids):
         users={u['id']:u for u in d['users']}
         stage=m['stage']
         pk,pool=stage_pool(pools,stage,cfg.get('stage_alias'))
+        if cfg.get('pool_by_overlap') and pools and games_probe(d,pools):
+            pk,pool=games_probe(d,pools)
         pid={}
         if pool:
             for slot,v in pool.items():

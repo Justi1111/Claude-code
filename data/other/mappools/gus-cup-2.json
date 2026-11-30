@@ -1,0 +1,178 @@
+{
+ "All Pools": {
+  "NM1": {
+   "beatmap_id": 2622787,
+   "title": "Fleshgod Apocalypse - In Aeternum [Benedic Anima Mea]"
+  },
+  "NM2": {
+   "beatmap_id": 5204037,
+   "title": "Caelestra - Lightbringer [Falling Star]"
+  },
+  "NM3": {
+   "beatmap_id": 4993231,
+   "title": "> Qualifiers (1)"
+  },
+  "NM4": {
+   "beatmap_id": 1193177,
+   "title": "> Round of 32 (16)"
+  },
+  "NM5": {
+   "beatmap_id": 2354761,
+   "title": "> Round of 16 (16)"
+  },
+  "NM6": {
+   "beatmap_id": 3877854,
+   "title": "> Quarterfinals (20)"
+  },
+  "NM7": {
+   "beatmap_id": 3695440,
+   "title": "Linkin Park - Given Up [Normal]"
+  },
+  "HD1": {
+   "beatmap_id": 5022695,
+   "title": "> OMCT Leaderboard"
+  },
+  "HD2": {
+   "beatmap_id": 4155280,
+   "title": "> Semifinals (20)"
+  },
+  "HD3": {
+   "beatmap_id": 4897551,
+   "title": "Jesus Molina - Night in Tunisia [Lights in the dark]"
+  },
+  "HD4": {
+   "beatmap_id": 4629735,
+   "title": "Schwank & Tanger - deathwish [Requiem]"
+  },
+  "HR1": {
+   "beatmap_id": 4596959,
+   "title": "> Finals (14)"
+  },
+  "HR2": {
+   "beatmap_id": 2178107,
+   "title": "> Grand Finals (24)"
+  },
+  "HR3": {
+   "beatmap_id": 3333706,
+   "title": "Rish feat. Choko - Marukute Hayakute Susamajii Rhythm (Motto Susamajii Ver) [CANDY PANIC BOMB!]"
+  },
+  "HR4": {
+   "beatmap_id": 5347500,
+   "title": "Professor Toast - Be Here With Me Now [O _ O !!!!!!!!]"
+  },
+  "DT1": {
+   "beatmap_id": 4044863,
+   "title": "Green Day - Holiday / Boulevard of Broken Dreams [American Wasteland]"
+  },
+  "DT2": {
+   "beatmap_id": 5091604,
+   "title": "Lynyrd Skynyrd - Free Bird [Collab]"
+  },
+  "DT3": {
+   "beatmap_id": 891079,
+   "title": "Comedian Harmonists - Perpetuum Mobile [Expertum]"
+  },
+  "DT4": {
+   "beatmap_id": 3583475,
+   "title": "Daft Punk - Crescendolls [Discovery]"
+  },
+  "DT5": {
+   "beatmap_id": 3213671,
+   "title": "brakence - prozac [high school crush]"
+  },
+  "TB": {
+   "beatmap_id": 4831441,
+   "title": "John Wasson - Caravan [Last Chance]"
+  }
+ },
+ "Qualifiers": {
+  "DT2": {
+   "beatmap_id": 4226152,
+   "title": "Kaichi Naito - Routine work :( [gazimal's Insane]"
+  },
+  "TB": {
+   "beatmap_id": 4623723,
+   "title": "Atarashii gakko no leaders - Koi no shadan-ki (feat.H ZETTRIO) [Soju]"
+  },
+  "NM1": {
+   "beatmap_id": 4416236,
+   "title": "ATARASHII GAKKO! - Tokyo Calling [Godzilla]"
+  },
+  "NM2": {
+   "beatmap_id": 3046595,
+   "title": "ATARASHII GAKKOU! - Esuenuesunijyuyoji [Asitajyugyouarunonimatayofukasisuru]"
+  },
+  "NM3": {
+   "beatmap_id": 5041152,
+   "title": "ATARASHII GAKKO! - One Heart [Preach]"
+  },
+  "NM4": {
+   "beatmap_id": 5163246,
+   "title": "BIGYUKI feat. ATARASHII GAKKO! - Free Yourself [Funk]"
+  },
+  "NM5": {
+   "beatmap_id": 3378777,
+   "title": "ATARASHII GAKKO! - Ookami no Uta [jasontime's Expert]"
+  },
+  "NM6": {
+   "beatmap_id": 5700260,
+   "title": "ATARASHII GAKKO! - HANAKO [ILLUSION (edit ver)]"
+  },
+  "HD1": {
+   "beatmap_id": 4362143,
+   "title": "ATARASHII GAKKO! - JANAINDAYO [GIVEN 9]"
+  },
+  "HD2": {
+   "beatmap_id": 5197804,
+   "title": "Sheena Ringo and ATARASHII GAKKO! - FRDP [C R 8 N C H Y]"
+  },
+  "HD3": {
+   "beatmap_id": 970048,
+   "title": "BABYMETAL - Gimme chocolate!! [BLACK CHOCOLATE!!]"
+  },
+  "HD4": {
+   "beatmap_id": 5139805,
+   "title": "Bananarama - Venus [ETHANTRIXV2'S EXTRA STAND: GOD BLESS AR8 AND AMERICA]"
+  },
+  "HR1": {
+   "beatmap_id": 5678363,
+   "title": "ATARASHII GAKKO! - Mayoeba Toutoshi [Escapism?]"
+  },
+  "HR2": {
+   "beatmap_id": 5708968,
+   "title": "ATARASHII GAKKO! - Omakase [forget everything and dance (HR edit)]"
+  },
+  "HR3": {
+   "beatmap_id": 5372031,
+   "title": "Elizabeth Rose Bloodflame - OTONABLUE [FIASCO!!]"
+  },
+  "HR4": {
+   "beatmap_id": 4176679,
+   "title": "Srgt. Moon feat. Cicadae Sillick - Lullaby [Nightmare]"
+  },
+  "DT1": {
+   "beatmap_id": 315660,
+   "title": "Perfume - MY COLOR [Extra]"
+  },
+  "DT3": {
+   "beatmap_id": 5316908,
+   "title": "Spice Girls - Wannabe [Wanpachi's Insane]"
+  },
+  "DT4": {
+   "beatmap_id": 2771933,
+   "title": "Pixel Terror - Contra (feat. Sara Skinner) (Cut Ver.) [thiev's Insane]"
+  },
+  "DT5": {
+   "beatmap_id": 2238382,
+   "title": "Dance Gavin Dance - Open Your Eyes and Look North [Insane]"
+  },
+  "DT6": {
+   "beatmap_id": 46564,
+   "title": "Barenaked Ladies - The Big Bang Theory Theme [Sheldor's Lair]"
+  },
+  "DT7": {
+   "beatmap_id": 4242659,
+   "title": "Tomoyasu Hotei - Battle Without Honour or Humanity [Bill]"
+  }
+ }
+}

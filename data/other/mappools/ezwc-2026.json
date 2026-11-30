@@ -1,0 +1,32 @@
+{
+ "Finals": {
+  "EZ": {
+   "beatmap_id": 3832921,
+   "title": "Charli XCX - Crash [Expert]"
+  }
+ },
+ "Semi Finals": {
+  "EZ": {
+   "beatmap_id": 1588830,
+   "title": "P*Light - SAY BAY [Pata-Mon's Insane]"
+  }
+ },
+ "Round of 32": {
+  "EZ": {
+   "beatmap_id": 48416,
+   "title": "Daisuke Achiwa - BASARA [BASARA]"
+  }
+ },
+ "Qualifiers": {
+  "EZ": {
+   "beatmap_id": 3879761,
+   "title": "Feryquitous feat. Aitsuki Nakuru - Kairikou [Duckblade's Extra]"
+  }
+ },
+ "Sample Tryouts Pool": {
+  "EZ": {
+   "beatmap_id": 4881930,
+   "title": "Nanahoshi Kangengakudan - Rubik's Cube [Adinda's Cube Extra]"
+  }
+ }
+}
