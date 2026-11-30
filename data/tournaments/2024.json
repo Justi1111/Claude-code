@@ -51,22 +51,30 @@
   "Argentina": {
    "code": "AR",
    "seed": 29,
-   "placement": null
+   "placement": "25th",
+   "bracket_seed": 29,
+   "final_rank": 25
   },
   "Australia": {
    "code": "AU",
    "seed": 2,
-   "placement": null
+   "placement": "3rd",
+   "bracket_seed": 2,
+   "final_rank": 3
   },
   "Austria": {
    "code": "AT",
    "seed": 31,
-   "placement": null
+   "placement": "25th",
+   "bracket_seed": 31,
+   "final_rank": 25
   },
   "Belarus": {
    "code": "BY",
    "seed": 32,
-   "placement": null
+   "placement": "25th",
+   "bracket_seed": 32,
+   "final_rank": 25
   },
   "Belgium": {
    "code": "BE",
@@ -81,7 +89,9 @@
   "Brazil": {
    "code": "BR",
    "seed": 17,
-   "placement": null
+   "placement": "17th",
+   "bracket_seed": 17,
+   "final_rank": 17
   },
   "Bulgaria": {
    "code": "BG",
@@ -96,17 +106,23 @@
   "Canada": {
    "code": "CA",
    "seed": 6,
-   "placement": null
+   "placement": "7th",
+   "bracket_seed": 6,
+   "final_rank": 7
   },
   "Chile": {
    "code": "CL",
    "seed": 7,
-   "placement": null
+   "placement": "7th",
+   "bracket_seed": 7,
+   "final_rank": 7
   },
   "China": {
    "code": "CN",
    "seed": 13,
-   "placement": null
+   "placement": "9th",
+   "bracket_seed": 13,
+   "final_rank": 9
   },
   "Colombia": {
    "code": "CO",
@@ -141,12 +157,16 @@
   "Finland": {
    "code": "FI",
    "seed": 23,
-   "placement": null
+   "placement": "17th",
+   "bracket_seed": 23,
+   "final_rank": 17
   },
   "France": {
    "code": "FR",
    "seed": 14,
-   "placement": null
+   "placement": "17th",
+   "bracket_seed": 14,
+   "final_rank": 17
   },
   "Georgia": {
    "code": "GE",
@@ -156,7 +176,9 @@
   "Germany": {
    "code": "DE",
    "seed": 5,
-   "placement": null
+   "placement": "4th",
+   "bracket_seed": 5,
+   "final_rank": 4
   },
   "Greece": {
    "code": "GR",
@@ -166,7 +188,9 @@
   "Hong Kong": {
    "code": "HK",
    "seed": 8,
-   "placement": null
+   "placement": "9th",
+   "bracket_seed": 8,
+   "final_rank": 9
   },
   "Hungary": {
    "code": "HU",
@@ -181,7 +205,9 @@
   "Indonesia": {
    "code": "ID",
    "seed": 18,
-   "placement": null
+   "placement": "17th",
+   "bracket_seed": 18,
+   "final_rank": 17
   },
   "Ireland": {
    "code": "IE",
@@ -201,12 +227,16 @@
   "Japan": {
    "code": "JP",
    "seed": 20,
-   "placement": null
+   "placement": "17th",
+   "bracket_seed": 20,
+   "final_rank": 17
   },
   "Kazakhstan": {
    "code": "KZ",
    "seed": 27,
-   "placement": null
+   "placement": "25th",
+   "bracket_seed": 27,
+   "final_rank": 25
   },
   "Latvia": {
    "code": "LV",
@@ -226,7 +256,9 @@
   "Malaysia": {
    "code": "MY",
    "seed": 24,
-   "placement": null
+   "placement": "25th",
+   "bracket_seed": 24,
+   "final_rank": 25
   },
   "Mexico": {
    "code": "MX",
@@ -251,7 +283,9 @@
   "Norway": {
    "code": "NO",
    "seed": 12,
-   "placement": null
+   "placement": "13th",
+   "bracket_seed": 12,
+   "final_rank": 13
   },
   "Panama": {
    "code": "PA",
@@ -261,17 +295,23 @@
   "Peru": {
    "code": "PE",
    "seed": 30,
-   "placement": null
+   "placement": "25th",
+   "bracket_seed": 30,
+   "final_rank": 25
   },
   "Philippines": {
    "code": "PH",
    "seed": 9,
-   "placement": null
+   "placement": "9th",
+   "bracket_seed": 9,
+   "final_rank": 9
   },
   "Poland": {
    "code": "PL",
    "seed": 11,
-   "placement": null
+   "placement": "9th",
+   "bracket_seed": 11,
+   "final_rank": 9
   },
   "Portugal": {
    "code": "PT",
@@ -281,12 +321,16 @@
   "Romania": {
    "code": "RO",
    "seed": 16,
-   "placement": null
+   "placement": "17th",
+   "bracket_seed": 16,
+   "final_rank": 17
   },
   "Russian Federation": {
    "code": "RU",
    "seed": 4,
-   "placement": null
+   "placement": "5th",
+   "bracket_seed": 4,
+   "final_rank": 5
   },
   "Serbia": {
    "code": "RS",
@@ -296,7 +340,9 @@
   "Singapore": {
    "code": "SG",
    "seed": 28,
-   "placement": null
+   "placement": "25th",
+   "bracket_seed": 28,
+   "final_rank": 25
   },
   "Slovakia": {
    "code": "SK",
@@ -311,17 +357,23 @@
   "South Korea": {
    "code": "KR",
    "seed": 1,
-   "placement": null
+   "placement": "1st",
+   "bracket_seed": 1,
+   "final_rank": 1
   },
   "Spain": {
    "code": "ES",
    "seed": 26,
-   "placement": null
+   "placement": "25th",
+   "bracket_seed": 26,
+   "final_rank": 25
   },
   "Sweden": {
    "code": "SE",
    "seed": 15,
-   "placement": null
+   "placement": "13th",
+   "bracket_seed": 15,
+   "final_rank": 13
   },
   "Switzerland": {
    "code": "CH",
@@ -331,22 +383,30 @@
   "Taiwan": {
    "code": "TW",
    "seed": 25,
-   "placement": null
+   "placement": "17th",
+   "bracket_seed": 25,
+   "final_rank": 17
   },
   "Thailand": {
    "code": "TH",
    "seed": 21,
-   "placement": null
+   "placement": "17th",
+   "bracket_seed": 21,
+   "final_rank": 17
   },
   "Türkiye": {
    "code": "TR",
    "seed": 19,
-   "placement": null
+   "placement": "13th",
+   "bracket_seed": 19,
+   "final_rank": 13
   },
   "Ukraine": {
    "code": "UA",
    "seed": 22,
-   "placement": null
+   "placement": "13th",
+   "bracket_seed": 22,
+   "final_rank": 13
   },
   "United Arab Emirates": {
    "code": "AE",
@@ -356,12 +416,16 @@
   "United Kingdom": {
    "code": "GB",
    "seed": 10,
-   "placement": null
+   "placement": "5th",
+   "bracket_seed": 10,
+   "final_rank": 5
   },
   "United States": {
    "code": "US",
    "seed": 3,
-   "placement": null
+   "placement": "2nd",
+   "bracket_seed": 3,
+   "final_rank": 2
   },
   "Uruguay": {
    "code": "UY",
@@ -389,7 +453,9 @@
    "winner": "United States",
    "date": "2024-12-07",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116420454"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116420454",
+   "challonge_round": -8,
+   "challonge_id": "BK"
   },
   {
    "match_id": 116426841,
@@ -404,7 +470,7 @@
    "score_b": 7,
    "winner": null,
    "date": "2024-12-07",
-   "showmatch": false,
+   "showmatch": true,
    "lobby_url": "https://osu.ppy.sh/community/matches/116426841"
   },
   {
@@ -421,7 +487,9 @@
    "winner": "South Korea",
    "date": "2024-12-08",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116432947"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116432947",
+   "challonge_round": 6,
+   "challonge_id": "AF"
   },
   {
    "match_id": 116353913,
@@ -437,7 +505,9 @@
    "winner": "Australia",
    "date": "2024-11-30",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116353913"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116353913",
+   "challonge_round": -6,
+   "challonge_id": "BH"
   },
   {
    "match_id": 116354840,
@@ -453,7 +523,9 @@
    "winner": "Germany",
    "date": "2024-11-30",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116354840"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116354840",
+   "challonge_round": -6,
+   "challonge_id": "BI"
   },
   {
    "match_id": 116356473,
@@ -468,7 +540,7 @@
    "score_b": 7,
    "winner": null,
    "date": "2024-11-30",
-   "showmatch": false,
+   "showmatch": true,
    "lobby_url": "https://osu.ppy.sh/community/matches/116356473"
   },
   {
@@ -485,7 +557,9 @@
    "winner": "South Korea",
    "date": "2024-12-01",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116363241"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116363241",
+   "challonge_round": 5,
+   "challonge_id": "AE"
   },
   {
    "match_id": 116366892,
@@ -501,7 +575,9 @@
    "winner": "Australia",
    "date": "2024-12-01",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116366892"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116366892",
+   "challonge_round": -7,
+   "challonge_id": "BJ"
   },
   {
    "match_id": 116281820,
@@ -517,7 +593,9 @@
    "winner": "United Kingdom",
    "date": "2024-11-23",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116281820"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116281820",
+   "challonge_round": -4,
+   "challonge_id": "BE"
   },
   {
    "match_id": 116282787,
@@ -533,7 +611,9 @@
    "winner": "Russian Federation",
    "date": "2024-11-23",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116282787"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116282787",
+   "challonge_round": -4,
+   "challonge_id": "BB"
   },
   {
    "match_id": 116283430,
@@ -549,7 +629,9 @@
    "winner": "Canada",
    "date": "2024-11-23",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116283430"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116283430",
+   "challonge_round": -4,
+   "challonge_id": "BD"
   },
   {
    "match_id": 116289775,
@@ -564,7 +646,7 @@
    "score_b": 5,
    "winner": "AZZA",
    "date": "2024-11-24",
-   "showmatch": false,
+   "showmatch": true,
    "lobby_url": "https://osu.ppy.sh/community/matches/116289775"
   },
   {
@@ -581,7 +663,9 @@
    "winner": "United States",
    "date": "2024-11-24",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116290548"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116290548",
+   "challonge_round": 4,
+   "challonge_id": "AD"
   },
   {
    "match_id": 116294240,
@@ -597,7 +681,9 @@
    "winner": "South Korea",
    "date": "2024-11-24",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116294240"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116294240",
+   "challonge_round": 4,
+   "challonge_id": "AC"
   },
   {
    "match_id": 116294921,
@@ -613,7 +699,9 @@
    "winner": "Chile",
    "date": "2024-11-24",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116294921"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116294921",
+   "challonge_round": -4,
+   "challonge_id": "BC"
   },
   {
    "match_id": 116295712,
@@ -629,7 +717,9 @@
    "winner": "Russian Federation",
    "date": "2024-11-24",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116295712"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116295712",
+   "challonge_round": -5,
+   "challonge_id": "BF"
   },
   {
    "match_id": 116296356,
@@ -645,7 +735,9 @@
    "winner": "United Kingdom",
    "date": "2024-11-24",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116296356"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116296356",
+   "challonge_round": -5,
+   "challonge_id": "BG"
   },
   {
    "match_id": 116203703,
@@ -661,7 +753,9 @@
    "winner": "Chile",
    "date": "2024-11-16",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116203703"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116203703",
+   "challonge_round": -2,
+   "challonge_id": "AR"
   },
   {
    "match_id": 116207001,
@@ -677,7 +771,9 @@
    "winner": "Australia",
    "date": "2024-11-16",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116207001"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116207001",
+   "challonge_round": 3,
+   "challonge_id": "AA"
   },
   {
    "match_id": 116207602,
@@ -693,7 +789,9 @@
    "winner": "Philippines",
    "date": "2024-11-16",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116207602"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116207602",
+   "challonge_round": -2,
+   "challonge_id": "AV"
   },
   {
    "match_id": 116207550,
@@ -709,7 +807,9 @@
    "winner": "South Korea",
    "date": "2024-11-16",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116207550"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116207550",
+   "challonge_round": 3,
+   "challonge_id": "Y"
   },
   {
    "match_id": 116208396,
@@ -725,7 +825,9 @@
    "winner": "Norway",
    "date": "2024-11-16",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116208396"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116208396",
+   "challonge_round": -2,
+   "challonge_id": "AT"
   },
   {
    "match_id": 116208371,
@@ -741,7 +843,9 @@
    "winner": "Türkiye",
    "date": "2024-11-16",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116208371"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116208371",
+   "challonge_round": -2,
+   "challonge_id": "AQ"
   },
   {
    "match_id": 116209164,
@@ -757,7 +861,9 @@
    "winner": "China",
    "date": "2024-11-16",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116209164"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116209164",
+   "challonge_round": -2,
+   "challonge_id": "AU"
   },
   {
    "match_id": 116209944,
@@ -773,7 +879,9 @@
    "winner": "Sweden",
    "date": "2024-11-16",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116209944"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116209944",
+   "challonge_round": -2,
+   "challonge_id": "AS"
   },
   {
    "match_id": 116210727,
@@ -789,7 +897,9 @@
    "winner": "Ukraine",
    "date": "2024-11-16",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116210727"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116210727",
+   "challonge_round": -2,
+   "challonge_id": "AW"
   },
   {
    "match_id": 116211493,
@@ -805,7 +915,9 @@
    "winner": "Poland",
    "date": "2024-11-16",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116211493"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116211493",
+   "challonge_round": -2,
+   "challonge_id": "AP"
   },
   {
    "match_id": 116213181,
@@ -821,7 +933,9 @@
    "winner": "Chile",
    "date": "2024-11-16",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116213181"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116213181",
+   "challonge_round": -3,
+   "challonge_id": "AY"
   },
   {
    "match_id": 116222613,
@@ -837,7 +951,9 @@
    "winner": "Philippines",
    "date": "2024-11-17",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116222613"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116222613",
+   "challonge_round": -3,
+   "challonge_id": "BA"
   },
   {
    "match_id": 116222644,
@@ -853,7 +969,9 @@
    "winner": "China",
    "date": "2024-11-17",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116222644"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116222644",
+   "challonge_round": -3,
+   "challonge_id": "AZ"
   },
   {
    "match_id": 116222608,
@@ -869,7 +987,9 @@
    "winner": "Germany",
    "date": "2024-11-17",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116222608"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116222608",
+   "challonge_round": 3,
+   "challonge_id": "Z"
   },
   {
    "match_id": 116223265,
@@ -885,7 +1005,9 @@
    "winner": "Poland",
    "date": "2024-11-17",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116223265"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116223265",
+   "challonge_round": -3,
+   "challonge_id": "AX"
   },
   {
    "match_id": 116226211,
@@ -901,7 +1023,9 @@
    "winner": "United States",
    "date": "2024-11-17",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116226211"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116226211",
+   "challonge_round": 3,
+   "challonge_id": "AB"
   },
   {
    "match_id": 116127633,
@@ -917,7 +1041,9 @@
    "winner": "Australia",
    "date": "2024-11-09",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116127633"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116127633",
+   "challonge_round": 2,
+   "challonge_id": "U"
   },
   {
    "match_id": 116131752,
@@ -933,7 +1059,9 @@
    "winner": "Germany",
    "date": "2024-11-09",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116131752"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116131752",
+   "challonge_round": 2,
+   "challonge_id": "T"
   },
   {
    "match_id": 116132554,
@@ -949,7 +1077,9 @@
    "winner": "Indonesia",
    "date": "2024-11-09",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116132554"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116132554",
+   "challonge_round": -1,
+   "challonge_id": "AL"
   },
   {
    "match_id": 116132552,
@@ -965,7 +1095,9 @@
    "winner": "South Korea",
    "date": "2024-11-09",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116132552"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116132552",
+   "challonge_round": 2,
+   "challonge_id": "Q"
   },
   {
    "match_id": 116132503,
@@ -981,7 +1113,9 @@
    "winner": "Hong Kong",
    "date": "2024-11-09",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116132503"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116132503",
+   "challonge_round": 2,
+   "challonge_id": "R"
   },
   {
    "match_id": 116133324,
@@ -997,7 +1131,9 @@
    "winner": "Romania",
    "date": "2024-11-09",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116133324"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116133324",
+   "challonge_round": -1,
+   "challonge_id": "AH"
   },
   {
    "match_id": 116133396,
@@ -1013,7 +1149,9 @@
    "winner": "Russian Federation",
    "date": "2024-11-09",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116133396"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116133396",
+   "challonge_round": 2,
+   "challonge_id": "S"
   },
   {
    "match_id": 116134127,
@@ -1029,7 +1167,9 @@
    "winner": "Ukraine",
    "date": "2024-11-09",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116134127"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116134127",
+   "challonge_round": -1,
+   "challonge_id": "AO"
   },
   {
    "match_id": 116146490,
@@ -1045,7 +1185,9 @@
    "winner": "Taiwan",
    "date": "2024-11-10",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116146490"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116146490",
+   "challonge_round": -1,
+   "challonge_id": "AI"
   },
   {
    "match_id": 116146598,
@@ -1061,7 +1203,9 @@
    "winner": "Japan",
    "date": "2024-11-10",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116146598"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116146598",
+   "challonge_round": -1,
+   "challonge_id": "AJ"
   },
   {
    "match_id": 116146589,
@@ -1077,7 +1221,9 @@
    "winner": "Thailand",
    "date": "2024-11-10",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116146589"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116146589",
+   "challonge_round": -1,
+   "challonge_id": "AK"
   },
   {
    "match_id": 116147369,
@@ -1093,7 +1239,9 @@
    "winner": "Canada",
    "date": "2024-11-10",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116147369"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116147369",
+   "challonge_round": 2,
+   "challonge_id": "X"
   },
   {
    "match_id": 116148023,
@@ -1109,7 +1257,9 @@
    "winner": "Finland",
    "date": "2024-11-10",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116148023"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116148023",
+   "challonge_round": -1,
+   "challonge_id": "AM"
   },
   {
    "match_id": 116149416,
@@ -1125,7 +1275,9 @@
    "winner": "France",
    "date": "2024-11-10",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116149416"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116149416",
+   "challonge_round": -1,
+   "challonge_id": "AN"
   },
   {
    "match_id": 116149410,
@@ -1141,7 +1293,9 @@
    "winner": "United Kingdom",
    "date": "2024-11-10",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116149410"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116149410",
+   "challonge_round": 2,
+   "challonge_id": "V"
   },
   {
    "match_id": 116149425,
@@ -1157,7 +1311,9 @@
    "winner": "United States",
    "date": "2024-11-10",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116149425"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116149425",
+   "challonge_round": 2,
+   "challonge_id": "W"
   },
   {
    "match_id": 116057233,
@@ -1173,7 +1329,9 @@
    "winner": "Hong Kong",
    "date": "2024-11-02",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116057233"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116057233",
+   "challonge_round": 1,
+   "challonge_id": "C"
   },
   {
    "match_id": 116057910,
@@ -1189,7 +1347,9 @@
    "winner": "South Korea",
    "date": "2024-11-02",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116057910"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116057910",
+   "challonge_round": 1,
+   "challonge_id": "A"
   },
   {
    "match_id": 116057902,
@@ -1205,7 +1365,9 @@
    "winner": "Philippines",
    "date": "2024-11-02",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116057902"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116057902",
+   "challonge_round": 1,
+   "challonge_id": "D"
   },
   {
    "match_id": 116058022,
@@ -1221,7 +1383,9 @@
    "winner": "Germany",
    "date": "2024-11-02",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116058022"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116058022",
+   "challonge_round": 1,
+   "challonge_id": "G"
   },
   {
    "match_id": 116058622,
@@ -1237,7 +1401,9 @@
    "winner": "China",
    "date": "2024-11-02",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116058622"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116058622",
+   "challonge_round": 1,
+   "challonge_id": "F"
   },
   {
    "match_id": 116058626,
@@ -1253,7 +1419,9 @@
    "winner": "Norway",
    "date": "2024-11-02",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116058626"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116058626",
+   "challonge_round": 1,
+   "challonge_id": "H"
   },
   {
    "match_id": 116060150,
@@ -1269,7 +1437,9 @@
    "winner": "Canada",
    "date": "2024-11-02",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116060150"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116060150",
+   "challonge_round": 1,
+   "challonge_id": "O"
   },
   {
    "match_id": 116060941,
@@ -1285,7 +1455,9 @@
    "winner": "Brazil",
    "date": "2024-11-02",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116060941"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116060941",
+   "challonge_round": 1,
+   "challonge_id": "B"
   },
   {
    "match_id": 116061001,
@@ -1301,7 +1473,9 @@
    "winner": "Poland",
    "date": "2024-11-02",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116061001"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116061001",
+   "challonge_round": 1,
+   "challonge_id": "P"
   },
   {
    "match_id": 116069060,
@@ -1317,7 +1491,9 @@
    "winner": "Australia",
    "date": "2024-11-03",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116069060"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116069060",
+   "challonge_round": 1,
+   "challonge_id": "I"
   },
   {
    "match_id": 116069498,
@@ -1333,7 +1509,9 @@
    "winner": "Sweden",
    "date": "2024-11-03",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116069498"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116069498",
+   "challonge_round": 1,
+   "challonge_id": "J"
   },
   {
    "match_id": 116072105,
@@ -1349,7 +1527,9 @@
    "winner": "United Kingdom",
    "date": "2024-11-03",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116072105"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116072105",
+   "challonge_round": 1,
+   "challonge_id": "L"
   },
   {
    "match_id": 116072808,
@@ -1365,7 +1545,9 @@
    "winner": "Russian Federation",
    "date": "2024-11-03",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116072808"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116072808",
+   "challonge_round": 1,
+   "challonge_id": "E"
   },
   {
    "match_id": 116073437,
@@ -1380,7 +1562,7 @@
    "score_b": 5,
    "winner": "Turkey",
    "date": "2024-11-03",
-   "showmatch": false,
+   "showmatch": true,
    "lobby_url": "https://osu.ppy.sh/community/matches/116073437"
   },
   {
@@ -1397,7 +1579,9 @@
    "winner": "Chile",
    "date": "2024-11-03",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116074145"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116074145",
+   "challonge_round": 1,
+   "challonge_id": "K"
   },
   {
    "match_id": 116074138,
@@ -1413,7 +1597,9 @@
    "winner": "United States",
    "date": "2024-11-03",
    "showmatch": false,
-   "lobby_url": "https://osu.ppy.sh/community/matches/116074138"
+   "lobby_url": "https://osu.ppy.sh/community/matches/116074138",
+   "challonge_round": 1,
+   "challonge_id": "M"
   }
  ],
  "qualifier_lobbies": [
@@ -1947,5 +2133,858 @@
   "Quarterfinals": 6,
   "Round of 16": 5,
   "Round of 32": 5
+ },
+ "challonge": {
+  "OWC24": {
+   "url": "https://challonge.com/OWC24",
+   "type": "double elimination",
+   "state": "complete",
+   "participants": [
+    {
+     "name": "South Korea",
+     "seed": 1,
+     "final_rank": 1
+    },
+    {
+     "name": "Australia",
+     "seed": 2,
+     "final_rank": 3
+    },
+    {
+     "name": "United States",
+     "seed": 3,
+     "final_rank": 2
+    },
+    {
+     "name": "Russian Federation",
+     "seed": 4,
+     "final_rank": 5
+    },
+    {
+     "name": "Germany",
+     "seed": 5,
+     "final_rank": 4
+    },
+    {
+     "name": "Canada",
+     "seed": 6,
+     "final_rank": 7
+    },
+    {
+     "name": "Chile",
+     "seed": 7,
+     "final_rank": 7
+    },
+    {
+     "name": "Hong Kong",
+     "seed": 8,
+     "final_rank": 9
+    },
+    {
+     "name": "Philippines",
+     "seed": 9,
+     "final_rank": 9
+    },
+    {
+     "name": "United Kingdom",
+     "seed": 10,
+     "final_rank": 5
+    },
+    {
+     "name": "Poland",
+     "seed": 11,
+     "final_rank": 9
+    },
+    {
+     "name": "Norway",
+     "seed": 12,
+     "final_rank": 13
+    },
+    {
+     "name": "China",
+     "seed": 13,
+     "final_rank": 9
+    },
+    {
+     "name": "France",
+     "seed": 14,
+     "final_rank": 17
+    },
+    {
+     "name": "Sweden",
+     "seed": 15,
+     "final_rank": 13
+    },
+    {
+     "name": "Romania",
+     "seed": 16,
+     "final_rank": 17
+    },
+    {
+     "name": "Brazil",
+     "seed": 17,
+     "final_rank": 17
+    },
+    {
+     "name": "Indonesia",
+     "seed": 18,
+     "final_rank": 17
+    },
+    {
+     "name": "Türkiye",
+     "seed": 19,
+     "final_rank": 13
+    },
+    {
+     "name": "Japan",
+     "seed": 20,
+     "final_rank": 17
+    },
+    {
+     "name": "Thailand",
+     "seed": 21,
+     "final_rank": 17
+    },
+    {
+     "name": "Ukraine",
+     "seed": 22,
+     "final_rank": 13
+    },
+    {
+     "name": "Finland",
+     "seed": 23,
+     "final_rank": 17
+    },
+    {
+     "name": "Malaysia",
+     "seed": 24,
+     "final_rank": 25
+    },
+    {
+     "name": "Taiwan",
+     "seed": 25,
+     "final_rank": 17
+    },
+    {
+     "name": "Spain",
+     "seed": 26,
+     "final_rank": 25
+    },
+    {
+     "name": "Kazakhstan",
+     "seed": 27,
+     "final_rank": 25
+    },
+    {
+     "name": "Singapore",
+     "seed": 28,
+     "final_rank": 25
+    },
+    {
+     "name": "Argentina",
+     "seed": 29,
+     "final_rank": 25
+    },
+    {
+     "name": "Peru",
+     "seed": 30,
+     "final_rank": 25
+    },
+    {
+     "name": "Austria",
+     "seed": 31,
+     "final_rank": 25
+    },
+    {
+     "name": "Belarus",
+     "seed": 32,
+     "final_rank": 25
+    }
+   ],
+   "matches": [
+    {
+     "id": 388262361,
+     "identifier": "A",
+     "round": 1,
+     "team_a": "South Korea",
+     "team_b": "Belarus",
+     "score_a": 5,
+     "score_b": 0,
+     "winner": "South Korea",
+     "state": "complete"
+    },
+    {
+     "id": 388262362,
+     "identifier": "B",
+     "round": 1,
+     "team_a": "Romania",
+     "team_b": "Brazil",
+     "score_a": 3,
+     "score_b": 5,
+     "winner": "Brazil",
+     "state": "complete"
+    },
+    {
+     "id": 388262363,
+     "identifier": "C",
+     "round": 1,
+     "team_a": "Hong Kong",
+     "team_b": "Taiwan",
+     "score_a": 5,
+     "score_b": 2,
+     "winner": "Hong Kong",
+     "state": "complete"
+    },
+    {
+     "id": 388262364,
+     "identifier": "D",
+     "round": 1,
+     "team_a": "Philippines",
+     "team_b": "Malaysia",
+     "score_a": 5,
+     "score_b": 2,
+     "winner": "Philippines",
+     "state": "complete"
+    },
+    {
+     "id": 388262365,
+     "identifier": "E",
+     "round": 1,
+     "team_a": "Russian Federation",
+     "team_b": "Argentina",
+     "score_a": 5,
+     "score_b": 0,
+     "winner": "Russian Federation",
+     "state": "complete"
+    },
+    {
+     "id": 388262366,
+     "identifier": "F",
+     "round": 1,
+     "team_a": "China",
+     "team_b": "Japan",
+     "score_a": 5,
+     "score_b": 3,
+     "winner": "China",
+     "state": "complete"
+    },
+    {
+     "id": 388262367,
+     "identifier": "G",
+     "round": 1,
+     "team_a": "Germany",
+     "team_b": "Singapore",
+     "score_a": 5,
+     "score_b": 1,
+     "winner": "Germany",
+     "state": "complete"
+    },
+    {
+     "id": 388262368,
+     "identifier": "H",
+     "round": 1,
+     "team_a": "Norway",
+     "team_b": "Thailand",
+     "score_a": 5,
+     "score_b": 2,
+     "winner": "Norway",
+     "state": "complete"
+    },
+    {
+     "id": 388262369,
+     "identifier": "I",
+     "round": 1,
+     "team_a": "Australia",
+     "team_b": "Austria",
+     "score_a": 5,
+     "score_b": 0,
+     "winner": "Australia",
+     "state": "complete"
+    },
+    {
+     "id": 388262370,
+     "identifier": "J",
+     "round": 1,
+     "team_a": "Sweden",
+     "team_b": "Indonesia",
+     "score_a": 5,
+     "score_b": 4,
+     "winner": "Sweden",
+     "state": "complete"
+    },
+    {
+     "id": 388262371,
+     "identifier": "K",
+     "round": 1,
+     "team_a": "Chile",
+     "team_b": "Spain",
+     "score_a": 5,
+     "score_b": 2,
+     "winner": "Chile",
+     "state": "complete"
+    },
+    {
+     "id": 388262372,
+     "identifier": "L",
+     "round": 1,
+     "team_a": "United Kingdom",
+     "team_b": "Finland",
+     "score_a": 5,
+     "score_b": 0,
+     "winner": "United Kingdom",
+     "state": "complete"
+    },
+    {
+     "id": 388262373,
+     "identifier": "M",
+     "round": 1,
+     "team_a": "United States",
+     "team_b": "Peru",
+     "score_a": 5,
+     "score_b": 0,
+     "winner": "United States",
+     "state": "complete"
+    },
+    {
+     "id": 388262374,
+     "identifier": "N",
+     "round": 1,
+     "team_a": "France",
+     "team_b": "Türkiye",
+     "score_a": 2,
+     "score_b": 5,
+     "winner": "Türkiye",
+     "state": "complete"
+    },
+    {
+     "id": 388262375,
+     "identifier": "O",
+     "round": 1,
+     "team_a": "Canada",
+     "team_b": "Kazakhstan",
+     "score_a": 5,
+     "score_b": 0,
+     "winner": "Canada",
+     "state": "complete"
+    },
+    {
+     "id": 388262376,
+     "identifier": "P",
+     "round": 1,
+     "team_a": "Poland",
+     "team_b": "Ukraine",
+     "score_a": 5,
+     "score_b": 0,
+     "winner": "Poland",
+     "state": "complete"
+    },
+    {
+     "id": 388262377,
+     "identifier": "Q",
+     "round": 2,
+     "team_a": "South Korea",
+     "team_b": "Brazil",
+     "score_a": 5,
+     "score_b": 0,
+     "winner": "South Korea",
+     "state": "complete"
+    },
+    {
+     "id": 388262378,
+     "identifier": "R",
+     "round": 2,
+     "team_a": "Hong Kong",
+     "team_b": "Philippines",
+     "score_a": 5,
+     "score_b": 1,
+     "winner": "Hong Kong",
+     "state": "complete"
+    },
+    {
+     "id": 388262379,
+     "identifier": "S",
+     "round": 2,
+     "team_a": "Russian Federation",
+     "team_b": "China",
+     "score_a": 5,
+     "score_b": 4,
+     "winner": "Russian Federation",
+     "state": "complete"
+    },
+    {
+     "id": 388262380,
+     "identifier": "T",
+     "round": 2,
+     "team_a": "Germany",
+     "team_b": "Norway",
+     "score_a": 5,
+     "score_b": 2,
+     "winner": "Germany",
+     "state": "complete"
+    },
+    {
+     "id": 388262381,
+     "identifier": "U",
+     "round": 2,
+     "team_a": "Australia",
+     "team_b": "Sweden",
+     "score_a": 5,
+     "score_b": 0,
+     "winner": "Australia",
+     "state": "complete"
+    },
+    {
+     "id": 388262382,
+     "identifier": "V",
+     "round": 2,
+     "team_a": "Chile",
+     "team_b": "United Kingdom",
+     "score_a": 3,
+     "score_b": 5,
+     "winner": "United Kingdom",
+     "state": "complete"
+    },
+    {
+     "id": 388262383,
+     "identifier": "W",
+     "round": 2,
+     "team_a": "United States",
+     "team_b": "Türkiye",
+     "score_a": 5,
+     "score_b": 0,
+     "winner": "United States",
+     "state": "complete"
+    },
+    {
+     "id": 388262384,
+     "identifier": "X",
+     "round": 2,
+     "team_a": "Canada",
+     "team_b": "Poland",
+     "score_a": 5,
+     "score_b": 1,
+     "winner": "Canada",
+     "state": "complete"
+    },
+    {
+     "id": 388262385,
+     "identifier": "Y",
+     "round": 3,
+     "team_a": "South Korea",
+     "team_b": "Hong Kong",
+     "score_a": 6,
+     "score_b": 0,
+     "winner": "South Korea",
+     "state": "complete"
+    },
+    {
+     "id": 388262386,
+     "identifier": "Z",
+     "round": 3,
+     "team_a": "Russian Federation",
+     "team_b": "Germany",
+     "score_a": 3,
+     "score_b": 6,
+     "winner": "Germany",
+     "state": "complete"
+    },
+    {
+     "id": 388262387,
+     "identifier": "AA",
+     "round": 3,
+     "team_a": "Australia",
+     "team_b": "United Kingdom",
+     "score_a": 6,
+     "score_b": 1,
+     "winner": "Australia",
+     "state": "complete"
+    },
+    {
+     "id": 388262388,
+     "identifier": "AB",
+     "round": 3,
+     "team_a": "United States",
+     "team_b": "Canada",
+     "score_a": 6,
+     "score_b": 2,
+     "winner": "United States",
+     "state": "complete"
+    },
+    {
+     "id": 388262389,
+     "identifier": "AC",
+     "round": 4,
+     "team_a": "South Korea",
+     "team_b": "Germany",
+     "score_a": 6,
+     "score_b": 0,
+     "winner": "South Korea",
+     "state": "complete"
+    },
+    {
+     "id": 388262390,
+     "identifier": "AD",
+     "round": 4,
+     "team_a": "Australia",
+     "team_b": "United States",
+     "score_a": 4,
+     "score_b": 6,
+     "winner": "United States",
+     "state": "complete"
+    },
+    {
+     "id": 388262391,
+     "identifier": "AE",
+     "round": 5,
+     "team_a": "South Korea",
+     "team_b": "United States",
+     "score_a": 7,
+     "score_b": 5,
+     "winner": "South Korea",
+     "state": "complete"
+    },
+    {
+     "id": 388262392,
+     "identifier": "AH",
+     "round": -1,
+     "team_a": "Belarus",
+     "team_b": "Romania",
+     "score_a": 0,
+     "score_b": 5,
+     "winner": "Romania",
+     "state": "complete"
+    },
+    {
+     "id": 388262393,
+     "identifier": "AI",
+     "round": -1,
+     "team_a": "Taiwan",
+     "team_b": "Malaysia",
+     "score_a": 5,
+     "score_b": 3,
+     "winner": "Taiwan",
+     "state": "complete"
+    },
+    {
+     "id": 388262394,
+     "identifier": "AJ",
+     "round": -1,
+     "team_a": "Argentina",
+     "team_b": "Japan",
+     "score_a": 1,
+     "score_b": 5,
+     "winner": "Japan",
+     "state": "complete"
+    },
+    {
+     "id": 388262395,
+     "identifier": "AK",
+     "round": -1,
+     "team_a": "Singapore",
+     "team_b": "Thailand",
+     "score_a": 2,
+     "score_b": 5,
+     "winner": "Thailand",
+     "state": "complete"
+    },
+    {
+     "id": 388262396,
+     "identifier": "AL",
+     "round": -1,
+     "team_a": "Austria",
+     "team_b": "Indonesia",
+     "score_a": 1,
+     "score_b": 5,
+     "winner": "Indonesia",
+     "state": "complete"
+    },
+    {
+     "id": 388262397,
+     "identifier": "AM",
+     "round": -1,
+     "team_a": "Spain",
+     "team_b": "Finland",
+     "score_a": 4,
+     "score_b": 5,
+     "winner": "Finland",
+     "state": "complete"
+    },
+    {
+     "id": 388262398,
+     "identifier": "AN",
+     "round": -1,
+     "team_a": "Peru",
+     "team_b": "France",
+     "score_a": 2,
+     "score_b": 5,
+     "winner": "France",
+     "state": "complete"
+    },
+    {
+     "id": 388262399,
+     "identifier": "AO",
+     "round": -1,
+     "team_a": "Kazakhstan",
+     "team_b": "Ukraine",
+     "score_a": 1,
+     "score_b": 5,
+     "winner": "Ukraine",
+     "state": "complete"
+    },
+    {
+     "id": 388262400,
+     "identifier": "AP",
+     "round": -2,
+     "team_a": "Poland",
+     "team_b": "Romania",
+     "score_a": 6,
+     "score_b": 0,
+     "winner": "Poland",
+     "state": "complete"
+    },
+    {
+     "id": 388262401,
+     "identifier": "AQ",
+     "round": -2,
+     "team_a": "Türkiye",
+     "team_b": "Taiwan",
+     "score_a": 6,
+     "score_b": 0,
+     "winner": "Türkiye",
+     "state": "complete"
+    },
+    {
+     "id": 388262402,
+     "identifier": "AR",
+     "round": -2,
+     "team_a": "Chile",
+     "team_b": "Japan",
+     "score_a": 6,
+     "score_b": 2,
+     "winner": "Chile",
+     "state": "complete"
+    },
+    {
+     "id": 388262403,
+     "identifier": "AS",
+     "round": -2,
+     "team_a": "Sweden",
+     "team_b": "Thailand",
+     "score_a": 6,
+     "score_b": 1,
+     "winner": "Sweden",
+     "state": "complete"
+    },
+    {
+     "id": 388262404,
+     "identifier": "AT",
+     "round": -2,
+     "team_a": "Norway",
+     "team_b": "Indonesia",
+     "score_a": 6,
+     "score_b": 1,
+     "winner": "Norway",
+     "state": "complete"
+    },
+    {
+     "id": 388262405,
+     "identifier": "AU",
+     "round": -2,
+     "team_a": "China",
+     "team_b": "Finland",
+     "score_a": 6,
+     "score_b": 1,
+     "winner": "China",
+     "state": "complete"
+    },
+    {
+     "id": 388262406,
+     "identifier": "AV",
+     "round": -2,
+     "team_a": "Philippines",
+     "team_b": "France",
+     "score_a": 6,
+     "score_b": 3,
+     "winner": "Philippines",
+     "state": "complete"
+    },
+    {
+     "id": 388262407,
+     "identifier": "AW",
+     "round": -2,
+     "team_a": "Brazil",
+     "team_b": "Ukraine",
+     "score_a": 1,
+     "score_b": 6,
+     "winner": "Ukraine",
+     "state": "complete"
+    },
+    {
+     "id": 388262408,
+     "identifier": "AX",
+     "round": -3,
+     "team_a": "Poland",
+     "team_b": "Türkiye",
+     "score_a": 6,
+     "score_b": 0,
+     "winner": "Poland",
+     "state": "complete"
+    },
+    {
+     "id": 388262409,
+     "identifier": "AY",
+     "round": -3,
+     "team_a": "Chile",
+     "team_b": "Sweden",
+     "score_a": 6,
+     "score_b": 1,
+     "winner": "Chile",
+     "state": "complete"
+    },
+    {
+     "id": 388262410,
+     "identifier": "AZ",
+     "round": -3,
+     "team_a": "Norway",
+     "team_b": "China",
+     "score_a": 0,
+     "score_b": 6,
+     "winner": "China",
+     "state": "complete"
+    },
+    {
+     "id": 388262411,
+     "identifier": "BA",
+     "round": -3,
+     "team_a": "Philippines",
+     "team_b": "Ukraine",
+     "score_a": 6,
+     "score_b": 5,
+     "winner": "Philippines",
+     "state": "complete"
+    },
+    {
+     "id": 388262412,
+     "identifier": "BB",
+     "round": -4,
+     "team_a": "Russian Federation",
+     "team_b": "Poland",
+     "score_a": 6,
+     "score_b": 1,
+     "winner": "Russian Federation",
+     "state": "complete"
+    },
+    {
+     "id": 388262413,
+     "identifier": "BC",
+     "round": -4,
+     "team_a": "Hong Kong",
+     "team_b": "Chile",
+     "score_a": 3,
+     "score_b": 6,
+     "winner": "Chile",
+     "state": "complete"
+    },
+    {
+     "id": 388262414,
+     "identifier": "BD",
+     "round": -4,
+     "team_a": "Canada",
+     "team_b": "China",
+     "score_a": 6,
+     "score_b": 5,
+     "winner": "Canada",
+     "state": "complete"
+    },
+    {
+     "id": 388262415,
+     "identifier": "BE",
+     "round": -4,
+     "team_a": "United Kingdom",
+     "team_b": "Philippines",
+     "score_a": 6,
+     "score_b": 4,
+     "winner": "United Kingdom",
+     "state": "complete"
+    },
+    {
+     "id": 388262416,
+     "identifier": "BF",
+     "round": -5,
+     "team_a": "Russian Federation",
+     "team_b": "Chile",
+     "score_a": 6,
+     "score_b": 2,
+     "winner": "Russian Federation",
+     "state": "complete"
+    },
+    {
+     "id": 388262417,
+     "identifier": "BG",
+     "round": -5,
+     "team_a": "Canada",
+     "team_b": "United Kingdom",
+     "score_a": 5,
+     "score_b": 6,
+     "winner": "United Kingdom",
+     "state": "complete"
+    },
+    {
+     "id": 388262418,
+     "identifier": "BH",
+     "round": -6,
+     "team_a": "Australia",
+     "team_b": "Russian Federation",
+     "score_a": 7,
+     "score_b": 2,
+     "winner": "Australia",
+     "state": "complete"
+    },
+    {
+     "id": 388262419,
+     "identifier": "BI",
+     "round": -6,
+     "team_a": "Germany",
+     "team_b": "United Kingdom",
+     "score_a": 7,
+     "score_b": 3,
+     "winner": "Germany",
+     "state": "complete"
+    },
+    {
+     "id": 388262420,
+     "identifier": "BJ",
+     "round": -7,
+     "team_a": "Australia",
+     "team_b": "Germany",
+     "score_a": 7,
+     "score_b": 3,
+     "winner": "Australia",
+     "state": "complete"
+    },
+    {
+     "id": 388262421,
+     "identifier": "BK",
+     "round": -8,
+     "team_a": "United States",
+     "team_b": "Australia",
+     "score_a": 7,
+     "score_b": 6,
+     "winner": "United States",
+     "state": "complete"
+    },
+    {
+     "id": 388262422,
+     "identifier": "AF",
+     "round": 6,
+     "team_a": "South Korea",
+     "team_b": "United States",
+     "score_a": 7,
+     "score_b": 4,
+     "winner": "South Korea",
+     "state": "complete"
+    }
+   ]
+  }
  }
 }

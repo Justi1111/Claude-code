@@ -16,12 +16,13 @@ def place(T):
     final=max(ms,key=lambda m:m['match_id']) if ms else None
     for n,t in T['teams'].items():
         lm=last.get(n)
+        if t.get('final_rank'): t['last_stage']=lm['stage'] if lm else None; continue
         if lm is None: t['placement']='No bracket/group match played'; t['last_stage']=None
         else:
             t['last_stage']=lm['stage']
             t['placement']=f"Lost in {lm['stage']}" if lm['winner']!=n else f"Won last match ({lm['stage']})"
     # champion only if final stage complete (final stage's max match decides)
-    if final and T['year'] not in ('2026',) and final['stage']==T['stages'][-1]:
+    if final and not any(t.get('final_rank') for t in T['teams'].values()) and T['year'] not in ('2026',) and final['stage']==T['stages'][-1]:
         T['teams'][final['winner']]['placement']='Champion'
         lo=final['team_b'] if final['winner']==final['team_a'] else final['team_a']
         T['teams'][lo]['placement']='Runner-up'

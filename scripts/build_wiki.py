@@ -102,6 +102,8 @@ def build(y):
                 T['qualifier_lobbies'].append(q)
         elif hdr[:2]==['#','Team'] and 'Wins' in hdr:
             T['groups'][lastgroup or '?']=[{'team':r[1]['text'],'rank':toint(r[0]['text']),'wins':toint(r[2]['text']),'losses':toint(r[3]['text']),'pf':toint(r[4]['text']),'pa':toint(r[5]['text']),'seed':toint(r[7]['text'])} for r in rows[1:]]
+    for m in T['matches']:
+        if m['team_a'] not in ros or m['team_b'] not in ros: m['showmatch']=True
     # upcoming stage fix
     for u in T['upcoming']: u['stage']='Finals' if y=='2026' else ''
     # stage list (page order = latest first)
