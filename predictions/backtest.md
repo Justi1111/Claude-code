@@ -55,3 +55,18 @@ Ensemble match Brier: v2+v4 0.1334 → **slots λ=5: 0.1322**; λ=15: 0.1332.
 Map-level paired bootstrap: v4+slots5 − v4 = −0.0021 (95% CI −0.0037…−0.0008), P(better) 1.00;
 v2+slots5 − v2 = −0.0015 (CI −0.0033…+0.0002), P 0.96. Gain holds on the 2026 holdout → **adopted (λ=5)**.
 Weaker shrinkage was better; λ<5 not yet tested.
+
+## Huis met benen pp prior (time-aware)
+Player skill/mod offsets shrink toward a prior learned from pp profile features (log weighted pp; aim/tap/acc/
+reading shares) built only from scores dated before each match (scripts/hmb_prior.py).
+| Config | Match acc | Match Brier | Map Brier | Map acc |
+|---|---|---|---|---|
+| v2_slot5 (OWC only) | 81.4% | 0.1388 | 0.2152 | 65.7% |
+| v2_slot5 + pp prior | 82.4% | 0.1342 | 0.2124 | 66.4% |
+| v4_slot5 (with non-OWC) | 80.5% | 0.1382 | 0.2123 | 66.9% |
+| v4_slot5 + pp prior | 80.1% | 0.1377 | 0.2121 | 66.7% |
+Maps paired bootstrap: v2+pp vs v2 −0.0028 (CI −0.0050…−0.0005), P 0.99; v4+pp vs v4 −0.0002, P 0.66.
+→ pp profiles and non-OWC tournament data carry overlapping information (both fill in thin OWC history).
+Ensembles (match Brier): v2_slot5+v4_slot5 0.1322 · **v2_slot5_pp+v4_slot5 0.1312 (adopted)** · all four 0.1314.
+Adopted vs previous: −0.0010 (CI −0.0047…+0.0025), P 0.71 — not significant; adopted because the OWC-only
+component is itself significantly better.

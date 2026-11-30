@@ -23,6 +23,8 @@ CONFIGS = {
     'v2_slot15': dict(OTHER_W=0.0, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, SLOT_LEVEL=True, LAMBDA_E=15.0),
     'v4_slot5': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, FIELD_WEIGHT=True, LAN_W=0.3, SLOT_LEVEL=True, LAMBDA_E=5.0),
     'v4_slot15': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, FIELD_WEIGHT=True, LAN_W=0.3, SLOT_LEVEL=True, LAMBDA_E=15.0),
+    'v2_slot5_pp': dict(OTHER_W=0.0, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, SLOT_LEVEL=True, LAMBDA_E=5.0, PP_PRIOR=True),
+    'v4_slot5_pp': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, FIELD_WEIGHT=True, LAN_W=0.3, SLOT_LEVEL=True, LAMBDA_E=5.0, PP_PRIOR=True),
     'v4_noblend': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={}, FIELD_WEIGHT=True, LAN_W=0.3),
 }
 SEED_K = 0.12
@@ -80,7 +82,7 @@ def run(cfg, years):
             cut = bucket(x['start'])
             if cut not in cache:
                 cache.clear()
-                cache[cut] = M.Model().fit(reweight(base, cut, year, tau), iters=20)
+                cache[cut] = M.Model().fit(reweight(base, cut, year, tau), iters=20, before=cut)
             m = cache[cut]
             a, b = x['team_a'], x['team_b']
             ra, rb = roster(year, a, cut), roster(year, b, cut)

@@ -20,7 +20,8 @@ YEAR_W = {2026: 1.0, 2025: 0.35}
 LAMBDA_A, LAMBDA_D = 3.0, 8.0
 SLOT_LEVEL = True  # player offset per pool slot (NM1, NM2, HR2, ...) — slot number as skillset label (user idea)
 LAMBDA_E = 5.0     # shrinkage of slot offsets toward the mod offset
-OTHER_SLOTS = False  # also learn slot offsets from non-OWC tournaments (their slot conventions differ)
+OTHER_SLOTS = False
+PP_PRIOR = False  # shrink skills toward a prior from Huis met benen pp profile (as of the cutoff date)  # also learn slot offsets from non-OWC tournaments (their slot conventions differ)
 TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
 SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)
 OTHER_W = 1.5  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]; backtest-chosen
@@ -128,7 +129,19 @@ def load_obs(before=None, tau=None):
 
 
 class Model:
-    def fit(self, obs, iters=30):
+    def fit(self, obs, iters=30, before=None):
+        if PP_PRIOR:
+            return self._fit_with_prior(obs, iters, before)
+        return self._fit(obs, iters)
+
+    def _fit_with_prior(self, obs, iters, before):
+        import hmb_prior
+        self._fit(obs, iters)  # stage 1: zero prior, to learn the feature→skill mapping
+        feats = hmb_prior.features(before or dt.datetime.now(dt.timezone.utc).strftime('%Y-%m-%d'))
+        pa, pd = hmb_prior.learn_priors(self, feats)
+        return self._fit(obs, iters, pa, pd)
+
+    def _fit(self, obs, iters=30, prior_a=None, prior_d=None):
         self.players = sorted({o[0] for o in obs})
         self.maps = sorted({o[1] for o in obs}, key=str)
         pi = {p: i for i, p in enumerate(self.players)}
@@ -143,6 +156,8 @@ class Model:
         NS = max(len(self.slots), 1)
         a = np.zeros(len(self.players)); d = np.zeros((len(self.players), len(CATS))); m = np.zeros(len(self.maps))
         e = np.zeros((len(self.players), NS))
+        A0 = np.array([(prior_a or {}).get(u, 0.0) for u in self.players])
+        D0 = np.array([(prior_d or {}).get(u, np.zeros(len(CATS))) for u in self.players]) if prior_d else np.zeros((len(self.players), len(CATS)))
         def E():
             return np.where(has, e[P, np.maximum(S, 0)], 0.0)
         for _ in range(iters):
@@ -150,11 +165,11 @@ class Model:
             r = Y - a[P] - d[P, C] - ev
             m = np.bincount(M, W * r, len(self.maps)) / np.maximum(np.bincount(M, W, len(self.maps)), 1e-9)
             r = Y - m[M] - d[P, C] - ev
-            a = np.bincount(P, W * r, len(self.players)) / (np.bincount(P, W, len(self.players)) + LAMBDA_A)
+            a = (np.bincount(P, W * r, len(self.players)) + LAMBDA_A * A0) / (np.bincount(P, W, len(self.players)) + LAMBDA_A)
             r = Y - m[M] - a[P] - ev
             k = P * len(CATS) + C
             n = len(self.players) * len(CATS)
-            d = (np.bincount(k, W * r, n) / (np.bincount(k, W, n) + LAMBDA_D)).reshape(-1, len(CATS))
+            d = ((np.bincount(k, W * r, n) + LAMBDA_D * D0.ravel()) / (np.bincount(k, W, n) + LAMBDA_D)).reshape(-1, len(CATS))
             if self.slots:
                 r = (Y - m[M] - a[P] - d[P, C])[has]
                 k2 = P[has] * NS + S[has]
@@ -163,6 +178,8 @@ class Model:
         res = Y - m[M] - a[P] - d[P, C] - E()
         self.sigma = {c: float(np.sqrt(np.average(res[C == ci[c]] ** 2, weights=W[C == ci[c]]))) for c in CATS}
         self.a, self.d, self.e, self.pi, self.ci, self.si = a, d, e, pi, ci, si
+        self.n_obs_all = collections.Counter(o[0] for o in obs)
+        self.prior_a = prior_a or {}
         self.n_obs = collections.Counter()
         for o in obs:
             if o[1][0] == max(YEAR_W) and o[5] is not None:
@@ -172,7 +189,7 @@ class Model:
     def skill(self, uid, c, slot=None):
         i = self.pi.get(uid)
         if i is None:
-            return -0.6  # unseen player: well below average OWC player
+            return self.prior_a.get(uid, -0.6) if getattr(self, 'prior_a', None) else -0.6  # unseen player
         v = self.a[i] + self.d[i, self.ci[c]]
         k = slot_key(slot) if slot else None
         if k in self.si:
@@ -284,9 +301,11 @@ def predict(a, b, stage='Finals', first_to=7, bans=2):
     ra, rb = active_roster(a), active_roster(b)
     # Ensemble (backtest 2023-26, 307 matches): mean of OWC-only model and model with non-OWC data.
     # Brier 0.133 vs 0.139/0.140 for either alone and 0.155 for seeding.
-    ow = OTHER_W
-    OTHER_W = 0.0
+    global PP_PRIOR
+    ow, pp = OTHER_W, PP_PRIOR
+    OTHER_W, PP_PRIOR = 0.0, True  # OWC-only part uses the Huis met benen pp prior (map Brier P=0.99 vs without)
     m_owc = Model().fit(load_obs())
+    PP_PRIOR = pp
     wp_owc, sc_owc, p_owc = simulate_match(m_owc, ra, rb, pool_slots(stage), first_to, bans)
     OTHER_W = ow
     model = Model().fit(load_obs())
