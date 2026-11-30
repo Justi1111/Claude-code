@@ -1,0 +1,402 @@
+{
+ "Grand Finals": {
+  "NM1": {
+   "beatmap_id": 5054932,
+   "title": "Loading..."
+  },
+  "NM2": {
+   "beatmap_id": 5001548,
+   "title": "Loading..."
+  },
+  "NM3": {
+   "beatmap_id": 2779983,
+   "title": "Loading..."
+  },
+  "NM4": {
+   "beatmap_id": 2779983,
+   "title": "Loading..."
+  },
+  "NM5": {
+   "beatmap_id": 4534347,
+   "title": "Loading..."
+  },
+  "NM6": {
+   "beatmap_id": 4242756,
+   "title": "Loading..."
+  },
+  "HD1": {
+   "beatmap_id": 2733108,
+   "title": "Loading..."
+  },
+  "HD2": {
+   "beatmap_id": 5267579,
+   "title": "Loading..."
+  },
+  "HD3": {
+   "beatmap_id": 3672497,
+   "title": "Loading..."
+  },
+  "HR1": {
+   "beatmap_id": 5124803,
+   "title": "Loading..."
+  },
+  "HR2": {
+   "beatmap_id": 2895987,
+   "title": "Loading..."
+  },
+  "HR3": {
+   "beatmap_id": 4321432,
+   "title": "Loading..."
+  },
+  "DT1": {
+   "beatmap_id": 735021,
+   "title": "Loading..."
+  },
+  "DT2": {
+   "beatmap_id": 3095034,
+   "title": "Loading..."
+  },
+  "DT3": {
+   "beatmap_id": 4713870,
+   "title": "Loading..."
+  },
+  "DT4": {
+   "beatmap_id": 4886865,
+   "title": "Loading..."
+  },
+  "EZ1": {
+   "beatmap_id": 3390747,
+   "title": "Loading..."
+  },
+  "EZ2": {
+   "beatmap_id": 2809623,
+   "title": "Loading..."
+  },
+  "TB1": {
+   "beatmap_id": 4390731,
+   "title": "Loading..."
+  }
+ },
+ "Finals": {
+  "NM1": {
+   "beatmap_id": 1820639,
+   "title": "Loading..."
+  },
+  "NM2": {
+   "beatmap_id": 4892121,
+   "title": "Loading..."
+  },
+  "NM3": {
+   "beatmap_id": 4831441,
+   "title": "Loading..."
+  },
+  "NM4": {
+   "beatmap_id": 4592063,
+   "title": "Loading..."
+  },
+  "NM5": {
+   "beatmap_id": 5137489,
+   "title": "Loading..."
+  },
+  "NM6": {
+   "beatmap_id": 5174601,
+   "title": "Loading..."
+  },
+  "HD1": {
+   "beatmap_id": 4871645,
+   "title": "Loading..."
+  },
+  "HD2": {
+   "beatmap_id": 1566379,
+   "title": "Loading..."
+  },
+  "HD3": {
+   "beatmap_id": 4823625,
+   "title": "Loading..."
+  },
+  "HR1": {
+   "beatmap_id": 4809371,
+   "title": "Loading..."
+  },
+  "HR2": {
+   "beatmap_id": 1387177,
+   "title": "Loading..."
+  },
+  "HR3": {
+   "beatmap_id": 2533431,
+   "title": "Loading..."
+  },
+  "DT1": {
+   "beatmap_id": 93947,
+   "title": "Loading..."
+  },
+  "DT2": {
+   "beatmap_id": 3838790,
+   "title": "Loading..."
+  },
+  "DT3": {
+   "beatmap_id": 1709004,
+   "title": "Loading..."
+  },
+  "DT4": {
+   "beatmap_id": 4206249,
+   "title": "Loading..."
+  },
+  "EZ1": {
+   "beatmap_id": 3860846,
+   "title": "Loading..."
+  },
+  "EZ2": {
+   "beatmap_id": 3970238,
+   "title": "Loading..."
+  },
+  "TB1": {
+   "beatmap_id": 4925296,
+   "title": "Loading..."
+  }
+ },
+ "Semifinals": {
+  "NM1": {
+   "beatmap_id": 4847546,
+   "title": "Loading..."
+  },
+  "NM2": {
+   "beatmap_id": 5168112,
+   "title": "Loading..."
+  },
+  "NM3": {
+   "beatmap_id": 2220885,
+   "title": "Loading..."
+  },
+  "NM4": {
+   "beatmap_id": 4883206,
+   "title": "Loading..."
+  },
+  "NM5": {
+   "beatmap_id": 3523040,
+   "title": "Loading..."
+  },
+  "NM6": {
+   "beatmap_id": 3880946,
+   "title": "Loading..."
+  },
+  "HD1": {
+   "beatmap_id": 3059149,
+   "title": "Loading..."
+  },
+  "HD2": {
+   "beatmap_id": 4855234,
+   "title": "Loading..."
+  },
+  "HD3": {
+   "beatmap_id": 3072686,
+   "title": "Loading..."
+  },
+  "HR1": {
+   "beatmap_id": 4421686,
+   "title": "Loading..."
+  },
+  "HR2": {
+   "beatmap_id": 3278517,
+   "title": "Loading..."
+  },
+  "HR3": {
+   "beatmap_id": 2656166,
+   "title": "Loading..."
+  },
+  "DT1": {
+   "beatmap_id": 4350139,
+   "title": "Loading..."
+  },
+  "DT2": {
+   "beatmap_id": 4880511,
+   "title": "Loading..."
+  },
+  "DT3": {
+   "beatmap_id": 1766514,
+   "title": "Loading..."
+  },
+  "EZ1": {
+   "beatmap_id": 4872652,
+   "title": "Loading..."
+  },
+  "EZ2": {
+   "beatmap_id": 4107645,
+   "title": "Loading..."
+  },
+  "TB1": {
+   "beatmap_id": 1042794,
+   "title": "Loading..."
+  }
+ },
+ "Quarterfinals": {
+  "NM1": {
+   "beatmap_id": 4521697,
+   "title": "Loading..."
+  },
+  "NM2": {
+   "beatmap_id": 856743,
+   "title": "Loading..."
+  },
+  "NM3": {
+   "beatmap_id": 1049018,
+   "title": "Loading..."
+  },
+  "NM4": {
+   "beatmap_id": 3648062,
+   "title": "Loading..."
+  },
+  "NM5": {
+   "beatmap_id": 4989677,
+   "title": "Loading..."
+  },
+  "HD1": {
+   "beatmap_id": 4555393,
+   "title": "Loading..."
+  },
+  "HD2": {
+   "beatmap_id": 1921396,
+   "title": "Loading..."
+  },
+  "HD3": {
+   "beatmap_id": 4012643,
+   "title": "Loading..."
+  },
+  "HR1": {
+   "beatmap_id": 4360360,
+   "title": "Loading..."
+  },
+  "HR2": {
+   "beatmap_id": 2219980,
+   "title": "Loading..."
+  },
+  "HR3": {
+   "beatmap_id": 4666977,
+   "title": "Loading..."
+  },
+  "DT1": {
+   "beatmap_id": 2649587,
+   "title": "Loading..."
+  },
+  "DT2": {
+   "beatmap_id": 722587,
+   "title": "Loading..."
+  },
+  "DT3": {
+   "beatmap_id": 2540955,
+   "title": "Loading..."
+  },
+  "EZ1": {
+   "beatmap_id": 248991,
+   "title": "Loading..."
+  },
+  "TB1": {
+   "beatmap_id": 3481674,
+   "title": "Loading..."
+  }
+ },
+ "Round Of 16": {
+  "NM1": {
+   "beatmap_id": 4168976,
+   "title": "Loading..."
+  },
+  "NM2": {
+   "beatmap_id": 263900,
+   "title": "Loading..."
+  },
+  "NM3": {
+   "beatmap_id": 3172579,
+   "title": "Loading..."
+  },
+  "NM4": {
+   "beatmap_id": 4276882,
+   "title": "Loading..."
+  },
+  "NM5": {
+   "beatmap_id": 2126494,
+   "title": "Loading..."
+  },
+  "HD1": {
+   "beatmap_id": 3345667,
+   "title": "Loading..."
+  },
+  "HD2": {
+   "beatmap_id": 3529084,
+   "title": "Loading..."
+  },
+  "HR1": {
+   "beatmap_id": 4816704,
+   "title": "Loading..."
+  },
+  "HR2": {
+   "beatmap_id": 3186236,
+   "title": "Loading..."
+  },
+  "DT1": {
+   "beatmap_id": 3507814,
+   "title": "Loading..."
+  },
+  "DT2": {
+   "beatmap_id": 4338125,
+   "title": "Loading..."
+  },
+  "DT3": {
+   "beatmap_id": 3964749,
+   "title": "Loading..."
+  },
+  "EZ1": {
+   "beatmap_id": 3774322,
+   "title": "Loading..."
+  },
+  "TB1": {
+   "beatmap_id": 3244097,
+   "title": "Loading..."
+  }
+ },
+ "Qualifiers": {
+  "NM1": {
+   "beatmap_id": 3287767,
+   "title": "Loading..."
+  },
+  "NM2": {
+   "beatmap_id": 865102,
+   "title": "Loading..."
+  },
+  "NM3": {
+   "beatmap_id": 4286851,
+   "title": "Loading..."
+  },
+  "NM4": {
+   "beatmap_id": 3169568,
+   "title": "Loading..."
+  },
+  "HD1": {
+   "beatmap_id": 4368093,
+   "title": "Loading..."
+  },
+  "HD2": {
+   "beatmap_id": 64267,
+   "title": "Loading..."
+  },
+  "HR1": {
+   "beatmap_id": 3069924,
+   "title": "Loading..."
+  },
+  "HR2": {
+   "beatmap_id": 3625142,
+   "title": "Loading..."
+  },
+  "DT1": {
+   "beatmap_id": 1491793,
+   "title": "Loading..."
+  },
+  "DT2": {
+   "beatmap_id": 3995918,
+   "title": "Loading..."
+  },
+  "EZ1": {
+   "beatmap_id": 4333021,
+   "title": "Loading..."
+  }
+ }
+}

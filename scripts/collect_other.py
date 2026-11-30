@@ -279,6 +279,8 @@ def build(cfg, owc_ids):
         pk,pool=stage_pool(pools,stage,cfg.get('stage_alias'))
         if cfg.get('pool_by_overlap') and pools and games_probe(d,pools):
             pk,pool=games_probe(d,pools)
+            if cfg.get('stage_from_pool') and pk and not re.search(r'qualif',stage,re.I):
+                m['sheet_stage']=stage; stage=pk
         pid={}
         if pool:
             for slot,v in pool.items():
@@ -305,6 +307,7 @@ def build(cfg, owc_ids):
                 if g['slot']: g['slot_inferred']=True
         # sides
         rec['pool_stage']=pk
+        if m.get('sheet_stage'): rec['sheet_stage']=m['sheet_stage']
         tt=collections.Counter(g['team_type'] for g in games)
         gtype=tt.most_common(1)[0][0] if tt else None
         rec['team_type']=gtype
@@ -396,7 +399,9 @@ def build(cfg, owc_ids):
     if pools: json.dump(pools,open(wd(f'other/mappools/{slug}.json'),'w'),indent=1,ensure_ascii=False)
     if not mode:
         cnt=collections.Counter()
+        has_tv=any(r['team_type']=='team-vs' for r in out)
         for r in out:
+            if has_tv and r['team_type']!='team-vs': continue   # qualifier / head-to-head lobbies would count as 1v1
             for g in r['games']:
                 if g.get('possible_warmup'): continue
                 k=collections.Counter(row[1] for row in g['scores'])
@@ -419,6 +424,7 @@ def build(cfg, owc_ids):
          'n_games_non_warmup':sum(1 for r in out for g in r['games'] if not g.get('possible_warmup')),
          'n_owc_players_seen':len(seen_owc),'n_owc_player_game_obs':owc_obs,'pool_found':bool(pools),'failed':fail,
          'notes':cfg.get('notes','')}
+    if cfg.get('online_stable'): idx['online_stable']=True
     return idx
 
 def owc_roster_ids():

@@ -1,0 +1,444 @@
+{
+ "Grand Finals": {
+  "NM1": {
+   "beatmap_id": 3822204,
+   "title": "Utsu-P - Jigoku Pops [Ultra]"
+  },
+  "NM2": {
+   "beatmap_id": 3946158,
+   "title": "Twilight Force - Valley of the Vale [Ascending from Fallen Elegance, the Reign of the Kingdom Roams Free Forevermore]"
+  },
+  "NM3": {
+   "beatmap_id": 4081860,
+   "title": "e-ZUKA - Assailant in the Night [Relentlessness]"
+  },
+  "NM4": {
+   "beatmap_id": 4493247,
+   "title": "Project-G - Chronokinesia (Xykrome) (Cut Ver.) [nooj x feiri Zhonya's Hourglass]"
+  },
+  "NM5": {
+   "beatmap_id": 4872589,
+   "title": "Demon King - Bound To Madness [Descending Sanity]"
+  },
+  "NM6": {
+   "beatmap_id": 4676943,
+   "title": "OMFG - Hello [Nostalgic but doinkus ass song also ikaenia mode]"
+  },
+  "HD1": {
+   "beatmap_id": 3625849,
+   "title": "-45 - Reishiki [zero]"
+  },
+  "HD2": {
+   "beatmap_id": 5007627,
+   "title": "Giga - I GOT YOU! [HD2 sweet 4 u]"
+  },
+  "HD3": {
+   "beatmap_id": 3879769,
+   "title": "majiko - Koe [Delhi and Marrakesh's Tragic Distant Love [Travel to Azerbaijan]]"
+  },
+  "HR1": {
+   "beatmap_id": 3350946,
+   "title": "Marmalade butcher - Amanita [X]"
+  },
+  "HR2": {
+   "beatmap_id": 4864380,
+   "title": "Coaltar of the Deepers - Cell [The Trip]"
+  },
+  "HR3": {
+   "beatmap_id": 4724340,
+   "title": "Umiai - Hana no Shuuraku, Aki no o Todoke [KKip's osu beatmap]"
+  },
+  "DT1": {
+   "beatmap_id": 4392966,
+   "title": "liz triangle - Necrogicalize [dwaeji bulgogi collab]"
+  },
+  "DT2": {
+   "beatmap_id": 5007601,
+   "title": "Sohn Minsoo - Fierce Yeti's Burrow [chic choc]"
+  },
+  "DT3": {
+   "beatmap_id": 3381471,
+   "title": "Diao Ye Zong feat. Meramipop - Fuujin \"Brave Girl\" [Extra Stage]"
+  },
+  "DT4": {
+   "beatmap_id": 4094655,
+   "title": "Ichita feat. Kasane Teto - DARUMA [kimchi's insane.]"
+  },
+  "FM1": {
+   "beatmap_id": 5008502,
+   "title": "wowaka - Toosenbo feat. Hatsune Miku [COOKIENINE]"
+  },
+  "FM2": {
+   "beatmap_id": 4692616,
+   "title": "Yunosuke - PaIII.AGITATION (feat. Hatsune Miku & GUMI & Kagamine Rin) [AR8]"
+  },
+  "FM3": {
+   "beatmap_id": 5008291,
+   "title": "SiLiS - awa~awa~AWESOMENESS OVEDRIVE!!! [GINGER BREAD BLITZ!!!!]"
+  },
+  "TB": {
+   "beatmap_id": 4693118,
+   "title": "Krimek - Coeval Era [Age of Contradiction]"
+  }
+ },
+ "Finals": {
+  "NM1": {
+   "beatmap_id": 3229006,
+   "title": "Kawada Mami - Serment [DepthFlame's Eternal Blaze]"
+  },
+  "NM2": {
+   "beatmap_id": 4226271,
+   "title": "Mechina - Imperialus [Empyrean]"
+  },
+  "NM3": {
+   "beatmap_id": 3971313,
+   "title": "Fujikawa Chiai - Watashi ni nite inai Kanojo [nikita govnof]"
+  },
+  "NM4": {
+   "beatmap_id": 4278109,
+   "title": "Silentroom - Nhelv [Disruption of Ataraxia]"
+  },
+  "NM5": {
+   "beatmap_id": 3204596,
+   "title": "Irreversible Mechanism - The Agony [Murder]"
+  },
+  "NM6": {
+   "beatmap_id": 4673550,
+   "title": "Tiny Tim - Livin' in the Sunlight, Lovin' in the Moon Light [a]"
+  },
+  "HD1": {
+   "beatmap_id": 2740609,
+   "title": "IZ*ONE - Secret Story of the Swan [baekjo]"
+  },
+  "HD2": {
+   "beatmap_id": 4622520,
+   "title": "saaa + kei_iwata + stuv + *wakadori - New York Back Raise [Blacky's Extra]"
+  },
+  "HD3": {
+   "beatmap_id": 2651787,
+   "title": "steelplus - Event Horizon [Beyond Corsace]"
+  },
+  "HR1": {
+   "beatmap_id": 3693433,
+   "title": "Rise Against - Drones [Slurp's Extreme]"
+  },
+  "HR2": {
+   "beatmap_id": 4994298,
+   "title": "Sohn Minsoo - POPPIN' 4 U [Dadada Dada]"
+  },
+  "HR3": {
+   "beatmap_id": 4145556,
+   "title": "Iyowa feat. Kasane Teto - BABEL [Drill]"
+  },
+  "DT1": {
+   "beatmap_id": 3989633,
+   "title": "Dannie May - Eejanaika [Airin's Extra]"
+  },
+  "DT2": {
+   "beatmap_id": 3216912,
+   "title": "BlackY - KITTY FOILED [Insane]"
+  },
+  "DT3": {
+   "beatmap_id": 4565798,
+   "title": "Lotus Juice, Azumi Takahashi - It's Going Down Now [Thanatos]"
+  },
+  "DT4": {
+   "beatmap_id": 4407061,
+   "title": "Psychedelic Porn Crumpets - Marmalade March [Insane]"
+  },
+  "FM1": {
+   "beatmap_id": 4140510,
+   "title": "sky_delta - Lazy Addiction [kilometers]"
+  },
+  "FM2": {
+   "beatmap_id": 2260268,
+   "title": "eisyo-kobu - Faithtival [Yokes' Extra]"
+  },
+  "FM3": {
+   "beatmap_id": 4531744,
+   "title": "Psychedelic Porn Crumpets - Hymn For A Droid [vastly's hallucinatory extreme]"
+  },
+  "TB": {
+   "beatmap_id": 3532071,
+   "title": "SOOOO - Akuou [Dehuman]"
+  }
+ },
+ "Semifinals": {
+  "NM1": {
+   "beatmap_id": 3836604,
+   "title": "Wagakki Band - Kagerou Days [Heaven]"
+  },
+  "NM2": {
+   "beatmap_id": 4275129,
+   "title": "cosMo@BousouP feat. GUMI - Bamboo Sword Girl [Bamboo]"
+  },
+  "NM3": {
+   "beatmap_id": 4786716,
+   "title": "Kairiki Bear - Kanzen Chouaku Lolita Complex [Extreme]"
+  },
+  "NM4": {
+   "beatmap_id": 4851947,
+   "title": "Kagetora. - Tenchi-Kaibyaku [acnozei's extra]"
+  },
+  "NM5": {
+   "beatmap_id": 4336670,
+   "title": "Rabbit House - Randa no Hen feat. Mitchell [Chaos]"
+  },
+  "HD1": {
+   "beatmap_id": 4714624,
+   "title": "32ki feat. Hatsune Miku & Kasane Teto - Mesmerizer [Recommend this tourney edit to all your friends!]"
+  },
+  "HD2": {
+   "beatmap_id": 4983785,
+   "title": "Sohn Minsoo - Blazing Sand Desert [Scorching Sands]"
+  },
+  "HR1": {
+   "beatmap_id": 4984058,
+   "title": "ATARASHII GAKKO! - SEISHUN WO KIRISAKU HADO [YOUTH]"
+  },
+  "HR2": {
+   "beatmap_id": 4983831,
+   "title": "sakuzyo - ChaiN De/structioN (siilento's solid remix) [An/otheR+]"
+  },
+  "DT1": {
+   "beatmap_id": 4252903,
+   "title": "S3RL - Friendzoned (feat. Mixie Moon & MC Offside) [heartbroken]"
+  },
+  "DT2": {
+   "beatmap_id": 1889137,
+   "title": "IOSYS - Club Ibuki in Break All [Insane]"
+  },
+  "DT3": {
+   "beatmap_id": 4225815,
+   "title": "-45 - KOLOKOL51 [SKOL'KO ZHMESH?]"
+  },
+  "DT4": {
+   "beatmap_id": 4726069,
+   "title": "Halozy - Crystal Snow [Frigid Birth]"
+  },
+  "FM1": {
+   "beatmap_id": 4855553,
+   "title": "Shoebill - top40kore [oh no wait, shoebill on owc]"
+  },
+  "FM2": {
+   "beatmap_id": 4385160,
+   "title": "Tanchiky - ENERGY SYNERGY MATRIX (Extended) [Fir's ANOTHER]"
+  },
+  "FM3": {
+   "beatmap_id": 4502085,
+   "title": "The Mars Volta - Cotopaxi [Ruminahui]"
+  },
+  "TB": {
+   "beatmap_id": 3924754,
+   "title": "Camellia - Nacreous Snowmelt [Iridescence]"
+  }
+ },
+ "Quarterfinals": {
+  "NM1": {
+   "beatmap_id": 4972948,
+   "title": "Usada Pekora - Saikyou Megami + Usa Pekora [PEKORA PEKORA]"
+  },
+  "NM2": {
+   "beatmap_id": 4722272,
+   "title": "EBIMAYO - GOODRUSH [GOODTEK]"
+  },
+  "NM3": {
+   "beatmap_id": 2846548,
+   "title": "Utsu-P - Imperfect Animals [Expert]"
+  },
+  "NM4": {
+   "beatmap_id": 4025418,
+   "title": "katagiri - Urushi [collab]"
+  },
+  "NM5": {
+   "beatmap_id": 4871419,
+   "title": "Kommisar - AKARI BEAM CANNON LAST BOSS [MEGAFAN'S MASTER]"
+  },
+  "HD1": {
+   "beatmap_id": 3169941,
+   "title": "Des-ROW with Kumi - Hipuurokku [Messatsu]"
+  },
+  "HD2": {
+   "beatmap_id": 4944351,
+   "title": "konoco - uranosoko [It hurts.]"
+  },
+  "HR1": {
+   "beatmap_id": 4888717,
+   "title": "nihosika feat. Kasane Teto - S.A.D. [extremely anxious]"
+  },
+  "HR2": {
+   "beatmap_id": 4113668,
+   "title": "OutKast - B.O.B. (Bombs Over Baghdad) (Cut Ver.) [bomb @mas]"
+  },
+  "DT1": {
+   "beatmap_id": 4877969,
+   "title": "Kendrick Lamar - reincarnated [second chance]"
+  },
+  "DT2": {
+   "beatmap_id": 3651829,
+   "title": "Jun.A - Kawaii Daisensou no Refrain [Little Nature Deity]"
+  },
+  "DT3": {
+   "beatmap_id": 3716003,
+   "title": "BlackY - Babylon [Seiioh's Insane]"
+  },
+  "DT4": {
+   "beatmap_id": 3379930,
+   "title": "Sheena Ringo - Yami ni Furu Ame [ScubDomino's Insane]"
+  },
+  "FM1": {
+   "beatmap_id": 4672937,
+   "title": "isonosuke - Baka Tsuushin (feat. Chis-A) [Extreme]"
+  },
+  "FM2": {
+   "beatmap_id": 4973230,
+   "title": "Kim Suhyun - Sound of Ivory Keys [Creme brulee]"
+  },
+  "FM3": {
+   "beatmap_id": 4312256,
+   "title": "BACO - Manmachine chases you [Danger]"
+  },
+  "TB": {
+   "beatmap_id": 4002050,
+   "title": "CROSS VEIN - Eternal Dream [Destiny]"
+  }
+ },
+ "Round Of 16": {
+  "NM1": {
+   "beatmap_id": 104229,
+   "title": "Team Nekokan - Can't Defeat Airman [Holy Shit! It's Airman!!]"
+  },
+  "NM2": {
+   "beatmap_id": 4021669,
+   "title": "Len - Kiri Kakaru Mei Yoru ~ Foggy Night ~ [Strange Tale of Avarice]"
+  },
+  "NM3": {
+   "beatmap_id": 4253482,
+   "title": "MAISONdes - Tokyo Shandy Rendez-vous feat. KAF, Tsumiki [Take on me!!]"
+  },
+  "NM4": {
+   "beatmap_id": 3851585,
+   "title": "Reku Mochizuki - VEZZELiX [DELUXE]"
+  },
+  "NM5": {
+   "beatmap_id": 4001061,
+   "title": "Loli in early 20s - Shihandu Takenu Des [-- . --- .--]"
+  },
+  "HD1": {
+   "beatmap_id": 4806126,
+   "title": "Utsu-P - P-PANDA feat. Kasane Teto [Purity]"
+  },
+  "HD2": {
+   "beatmap_id": 4682422,
+   "title": "Tatsuya Kitani - Night Routine (feat. suis from Yorushika) [Remember]"
+  },
+  "HR1": {
+   "beatmap_id": 4964159,
+   "title": "Kwak Kilmun - Rockstar Cookie's Flaming Guitar [rockstar cookie my beloved]"
+  },
+  "HR2": {
+   "beatmap_id": 3800166,
+   "title": "inabakumori - Lost Umbrella (yuigot Remix) [the rain won't stop]"
+  },
+  "DT1": {
+   "beatmap_id": 3845565,
+   "title": "Cascada - A Never Ending Dream (Nightcore Mix) [I Believe in a Dream]"
+  },
+  "DT2": {
+   "beatmap_id": 4289455,
+   "title": "pan - Pastel Sprinkles [Insane]"
+  },
+  "DT3": {
+   "beatmap_id": 1542756,
+   "title": "Red Velvet - Peek-A-Boo [Kaine x Jace's Insane]"
+  },
+  "FM1": {
+   "beatmap_id": 2325984,
+   "title": "Katakiri Rekka - Answer [FGSky's Extra]"
+  },
+  "FM2": {
+   "beatmap_id": 3660762,
+   "title": "Doomsday - Length of Location [bursts buff sr way too much]"
+  },
+  "TB": {
+   "beatmap_id": 4964222,
+   "title": "takamatt feat. GUMI - TOKIO FUNKA [enormous]"
+  }
+ },
+ "Round Of 32": {
+  "NM1": {
+   "beatmap_id": 4942907,
+   "title": "Kwak Kilmun - Escape From the Oven [Cookie Extreme]"
+  },
+  "NM2": {
+   "beatmap_id": 4529450,
+   "title": "Lime / Kankitsu - Pixel Princess [Collab Extreme]"
+  },
+  "NM3": {
+   "beatmap_id": 4454352,
+   "title": "NewJeans - ETA [T24:00:00.000Z]"
+  },
+  "NM4": {
+   "beatmap_id": 4673315,
+   "title": "Sasuke Haraguchi feat. Kasane Teto - Igaku [bIG data's Extra]"
+  },
+  "NM5": {
+   "beatmap_id": 3169031,
+   "title": "goreshit - Satori De Pon! [Terror]"
+  },
+  "HD1": {
+   "beatmap_id": 2485993,
+   "title": "BAND-MAID - RINNE [REINCARNATION]"
+  },
+  "HD2": {
+   "beatmap_id": 4636031,
+   "title": "Mae Stephens - If We Ever Broke Up [rkgk]"
+  },
+  "HR1": {
+   "beatmap_id": 4564348,
+   "title": "Nashimoto Ui - Zekkyou Mob B [Dayno's Extra]"
+  },
+  "HR2": {
+   "beatmap_id": 4123907,
+   "title": "Kairiki bear feat. Hatsune Miku - Starry Start [Starstruck]"
+  },
+  "DT1": {
+   "beatmap_id": 693966,
+   "title": "Annabel - Signal Graph [Insane]"
+  },
+  "DT2": {
+   "beatmap_id": 1435453,
+   "title": "tofubeats - CANDYYYLAND feat. LIZ (Pa's Lam System Remix) [Plaubbes' Light Insane]"
+  },
+  "DT3": {
+   "beatmap_id": 3238838,
+   "title": "*NSYNC - Pop [Insane]"
+  },
+  "FM1": {
+   "beatmap_id": 4258136,
+   "title": "Bring Me The Horizon - LosT [TerRibLy LosT]"
+  },
+  "FM2": {
+   "beatmap_id": 3195490,
+   "title": "Hiina - Aishite [Special]"
+  },
+  "TB": {
+   "beatmap_id": 2422388,
+   "title": "KISIDA KYODAN & THE AKEBOSI ROCKETS - Jiyuu e no Sanka [Be \"Free\"]"
+  }
+ },
+ "Qualifiers": {
+  "NM1": {
+   "beatmap_id": 3247007,
+   "title": "Cookie Run - Meet Lime Cookie! [LAIMU KUKI [angry]]"
+  },
+  "HD1": {
+   "beatmap_id": 4836403,
+   "title": "Shintani Ryo - As Usual [Mihato's Kanonyan]"
+  },
+  "DT1": {
+   "beatmap_id": 4871837,
+   "title": "Actiol - skibidi skibidi hawk 2 uh hawk [Merry Rizzmas]"
+  }
+ }
+}

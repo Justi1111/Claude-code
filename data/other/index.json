@@ -36,7 +36,7 @@
   "slug": "blind-matchup-cup-4",
   "name": "Blind Matchup Cup 4: Duos",
   "year": 2026,
-  "mode": "1v1",
+  "mode": "2v2",
   "rank_range": "open rank? 2v2",
   "scoring": "ScoreV2",
   "sources": [
@@ -62,7 +62,9 @@
   "n_owc_player_game_obs": 2176,
   "pool_found": true,
   "failed": [],
-  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage."
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 53
  },
  {
   "slug": "ezwc-2026",
@@ -94,7 +96,9 @@
   "n_owc_player_game_obs": 1544,
   "pool_found": false,
   "failed": [],
-  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage."
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 37
  },
  {
   "slug": "gus-cup-2",
@@ -125,13 +129,15 @@
   "n_owc_player_game_obs": 745,
   "pool_found": true,
   "failed": [],
-  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage."
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 31
  },
  {
   "slug": "interstellar-challengers-2026",
   "name": "Interstellar Challengers 2026 (ISC I)",
   "year": 2026,
-  "mode": "1v1",
+  "mode": "2v2",
   "rank_range": "open (4v4? teams + free agents)",
   "scoring": "ScoreV2",
   "sources": [
@@ -156,7 +162,9 @@
   "n_owc_player_game_obs": 859,
   "pool_found": true,
   "failed": [],
-  "notes": "Online stable lobbies (mp ids); sheet links via xlsx export."
+  "notes": "Online stable lobbies (mp ids); sheet links via xlsx export.",
+  "online_stable": true,
+  "top_players_seen": 28
  },
  {
   "slug": "lebron-james-suiji-2026",
@@ -173,7 +181,11 @@
   "lan_stages": [],
   "stages": [
    "Grand Finals",
-   "Finals"
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round Of 16",
+   "Group Stage"
   ],
   "n_lobbies": 72,
   "n_lobbies_failed": 0,
@@ -183,13 +195,15 @@
   "n_owc_player_game_obs": 2236,
   "pool_found": true,
   "failed": [],
-  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage."
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 59
  },
  {
   "slug": "lelas-tech-cup-3",
   "name": "Lela's Tech Cup 3",
   "year": 2026,
-  "mode": "1v1",
+  "mode": "2v2",
   "rank_range": "open rank 2v2 (badged)",
   "scoring": "ScoreV2",
   "sources": [
@@ -199,7 +213,13 @@
   "lan": false,
   "lan_stages": [],
   "stages": [
+   "Round Of 32",
    "winner",
+   "Round Of 16",
+   "Quarterfinals",
+   "Semifinals",
+   "Finals",
+   "Grand Finals",
    "Qualifiers"
   ],
   "n_lobbies": 100,
@@ -210,7 +230,38 @@
   "n_owc_player_game_obs": 1937,
   "pool_found": true,
   "failed": [],
-  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage."
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 57
+ },
+ {
+  "slug": "mavo-blitz-brawl-x",
+  "name": "Mavo's Blitz Brawl X",
+  "year": 2026,
+  "mode": "2v2",
+  "rank_range": "open rank 2v2",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1gnb8uiwxDAtv9tqRF1dERkEA_r7jAbp0b-CqhhtUouk",
+   "https://osu.ppy.sh/community/forums/topics/2182745"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Qualifiers",
+   "Bracket Schedule"
+  ],
+  "n_lobbies": 56,
+  "n_lobbies_failed": 0,
+  "n_games": 470,
+  "n_games_non_warmup": 402,
+  "n_owc_players_seen": 43,
+  "n_owc_player_game_obs": 862,
+  "pool_found": true,
+  "failed": [],
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 25
  },
  {
   "slug": "ndc-2026",
@@ -447,7 +498,9 @@
   "n_owc_player_game_obs": 600,
   "pool_found": true,
   "failed": [],
-  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage."
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 15
  },
  {
   "slug": "ezwc-2025",
@@ -474,7 +527,9 @@
   "n_owc_player_game_obs": 1788,
   "pool_found": false,
   "failed": [],
-  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage."
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 47
  },
  {
   "slug": "fantastic-age-2025",
@@ -491,6 +546,11 @@
   "lan_stages": [],
   "stages": [
    "Bracket Schedule",
+   "Round Of 16",
+   "Quarterfinals",
+   "Semifinals",
+   "Finals",
+   "Grand Finals",
    "Qualifiers"
   ],
   "n_lobbies": 89,
@@ -501,7 +561,9 @@
   "n_owc_player_game_obs": 2613,
   "pool_found": true,
   "failed": [],
-  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage."
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 70
  },
  {
   "slug": "fdc-2025",
@@ -704,6 +766,35 @@
   "top_players_seen": 74
  },
  {
+  "slug": "summer-scuffed-3",
+  "name": "Summer Scuffed Tournament 3",
+  "year": 2025,
+  "mode": "2v2",
+  "rank_range": "open rank 2v2",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1CG9X281DBecs-5QbgOjkmuFQgNSgmq52XLR1hitqVpA",
+   "https://osu.ppy.sh/community/forums/topics/2085972"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Qualifiers",
+   "Bracket Schedule"
+  ],
+  "n_lobbies": 51,
+  "n_lobbies_failed": 0,
+  "n_games": 496,
+  "n_games_non_warmup": 434,
+  "n_owc_players_seen": 34,
+  "n_owc_player_game_obs": 727,
+  "pool_found": true,
+  "failed": [],
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 18
+ },
+ {
   "slug": "wgmrt-1",
   "name": "We Go March! retot's Tournament",
   "year": 2025,
@@ -773,6 +864,39 @@
   "top_players_seen": 47
  },
  {
+  "slug": "cookierhyme-tour-2024",
+  "name": "CookieRhyme: Tour of Awesomeness (Dec 2024)",
+  "year": 2024,
+  "mode": "2v2",
+  "rank_range": "open rank",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1Z5G4V_h-TrHvw1y60bANRoC09Y70xpRJYkyJBsKLeXg",
+   "https://osu.ppy.sh/community/forums/topics/2017591"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round Of 16",
+   "Round Of 32"
+  ],
+  "n_lobbies": 57,
+  "n_lobbies_failed": 0,
+  "n_games": 388,
+  "n_games_non_warmup": 388,
+  "n_owc_players_seen": 47,
+  "n_owc_player_game_obs": 766,
+  "pool_found": true,
+  "failed": [],
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 30
+ },
+ {
   "slug": "corsace-closed-2024",
   "name": "Corsace Closed 2024",
   "year": 2024,
@@ -810,7 +934,7 @@
   "slug": "corsace-open-2024",
   "name": "Corsace Open 2024",
   "year": 2024,
-  "mode": "1v1",
+  "mode": "4v4",
   "rank_range": "open (4v4, teams of 6-8, international)",
   "scoring": "ScoreV2",
   "sources": [
@@ -836,7 +960,51 @@
   "pool_found": false,
   "failed": [],
   "notes": "Online stable (scoreV2). Matchups/mp ids/rosters from open.corsace.io JSON API; mappool not available via API -> slots inferred from mods.",
+  "online_stable": true,
   "top_players_seen": 70
+ },
+ {
+  "slug": "dios-holiday-singles-2024",
+  "name": "Dio's Bizarre Holiday Singles (Dec 2024)",
+  "year": 2024,
+  "mode": "1v1",
+  "rank_range": "open rank multi-tier 1v1",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1Oo-MZARmunvsJa9tcDjcJ1DK5os9x0ODYlBO3HCQTgc",
+   "https://osu.ppy.sh/community/forums/topics/2011668"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Round of 32",
+   "Loser's Round 1",
+   "Round of 16",
+   "Loser's Round 2",
+   "Losers Round 3",
+   "Quarterfinals",
+   "Losers Round 4",
+   "Losers Round 5",
+   "Semifinals",
+   "Losers Round 6",
+   "Losers Round 7",
+   "Finals",
+   "Grand Finals",
+   "Bracket Reset",
+   "Losers Final",
+   "Group Stage"
+  ],
+  "n_lobbies": 253,
+  "n_lobbies_failed": 0,
+  "n_games": 1790,
+  "n_games_non_warmup": 1694,
+  "n_owc_players_seen": 55,
+  "n_owc_player_game_obs": 1929,
+  "pool_found": true,
+  "failed": [],
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 36
  },
  {
   "slug": "donut-cup-2024",
@@ -871,6 +1039,34 @@
   "n_owc_player_obs_lan": 0,
   "slots_inferred_games": 0,
   "top_players_seen": 19
+ },
+ {
+  "slug": "duck-cup-open-2024",
+  "name": "Duck Cup Open (Dec 2024)",
+  "year": 2024,
+  "mode": "1v1",
+  "rank_range": "open rank",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1j5gF8Mizrl747c7fcWSVptGRrPwN4p9uarx7qO4pOs8",
+   "https://osu.ppy.sh/community/forums/topics/2016942"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Qualifiers"
+  ],
+  "n_lobbies": 27,
+  "n_lobbies_failed": 0,
+  "n_games": 298,
+  "n_games_non_warmup": 298,
+  "n_owc_players_seen": 74,
+  "n_owc_player_game_obs": 531,
+  "pool_found": true,
+  "failed": [],
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 50
  },
  {
   "slug": "hrs-2024",
@@ -1166,7 +1362,9 @@
   "n_owc_player_game_obs": 2468,
   "pool_found": true,
   "failed": [],
-  "notes": "Online stable (osu!, scoreV2) group stage + double-elimination bracket; sheet links via xlsx export."
+  "notes": "Online stable (osu!, scoreV2) group stage + double-elimination bracket; sheet links via xlsx export.",
+  "online_stable": true,
+  "top_players_seen": 67
  },
  {
   "slug": "resc-2024",
@@ -1238,10 +1436,42 @@
   "top_players_seen": 6
  },
  {
+  "slug": "terrific-name-2024",
+  "name": "Terrific Name Tournament (2024)",
+  "year": 2024,
+  "mode": "3v3",
+  "rank_range": "open rank 3v3",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1jr8YLV6HX-jxiRw_tDKCLFds5gl6-aEVpvqdD1nFJfw",
+   "https://osu.ppy.sh/community/forums/topics/1965304"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Bracket Schedule",
+   "Finals",
+   "Ro16",
+   "Ro32",
+   "Qualifiers"
+  ],
+  "n_lobbies": 109,
+  "n_lobbies_failed": 0,
+  "n_games": 1018,
+  "n_games_non_warmup": 696,
+  "n_owc_players_seen": 99,
+  "n_owc_player_game_obs": 2180,
+  "pool_found": true,
+  "failed": [],
+  "notes": "Online stable (mp lobbies). Sheet links via xlsx export; stage = sheet label, see pool_stage for the real pool stage.",
+  "online_stable": true,
+  "top_players_seen": 57
+ },
+ {
   "slug": "corsace-open-2023",
   "name": "Corsace Open 2023 (outside 2024-26)",
   "year": 2023,
-  "mode": "1v1",
+  "mode": "4v4",
   "rank_range": "open (4v4, international)",
   "scoring": "ScoreV2",
   "sources": [
@@ -1264,6 +1494,7 @@
   "pool_found": false,
   "failed": [],
   "notes": "Edition before the requested range; same API. Slots inferred from mods.",
+  "online_stable": true,
   "top_players_seen": 77
  },
  {
@@ -1294,6 +1525,8 @@
   "n_owc_player_game_obs": 401,
   "pool_found": true,
   "failed": [],
-  "notes": "Only edition found (no 2024-26 edition on forum/wiki). Qualifier lobby links are not hyperlinked in the sheet; bracket only."
+  "notes": "Only edition found (no 2024-26 edition on forum/wiki). Qualifier lobby links are not hyperlinked in the sheet; bracket only.",
+  "online_stable": true,
+  "top_players_seen": 13
  }
 ]

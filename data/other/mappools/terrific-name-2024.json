@@ -1,0 +1,228 @@
+{
+ "Mappools": {
+  "NM1": {
+   "beatmap_id": 2813160,
+   "title": "Blueberry Sunshine - Act My Age [Empathogenic]"
+  },
+  "NM2": {
+   "beatmap_id": 2624022,
+   "title": "Yousei Teikoku - Zetsu [Chaos]"
+  },
+  "NM3": {
+   "beatmap_id": 4841211,
+   "title": "Void_Chords feat. Yui Mugino - LIES & TIES [a]"
+  },
+  "NM4": {
+   "beatmap_id": 4841278,
+   "title": "tn-shi - Heart Factorisation [Square Resonance]"
+  },
+  "NM5": {
+   "beatmap_id": 4697635,
+   "title": "DJ Sharpnel - Entangle Night [Entangle Stream -240-]"
+  },
+  "NM6": {
+   "beatmap_id": 3310130,
+   "title": "callasoiled - Altitude Remix [Outer Space]"
+  },
+  "HD1": {
+   "beatmap_id": 4731418,
+   "title": "Kendrick Lamar - i [cs4ar9.6]"
+  },
+  "HD2": {
+   "beatmap_id": 4072324,
+   "title": "daniwell-P - Nyanyanyanyanyanyanya! DIVA Version [yippee nyanfare]"
+  },
+  "HD3": {
+   "beatmap_id": 4570430,
+   "title": "DJ TECHNORCH fw. GUHROOVY - KAMAITACHI [LEGGENDARIA]"
+  },
+  "HR1": {
+   "beatmap_id": 460513,
+   "title": "dj TAKA meets DJ YOSHITAKA - Elemental Creation [DoKo]"
+  },
+  "HR2": {
+   "beatmap_id": 4692559,
+   "title": "Cocteau Twins - I wear your ring [Cherry-coloured ring]"
+  },
+  "HR3": {
+   "beatmap_id": 4687858,
+   "title": "Rhode & IMANU - Of Two Minds [azrulk & ishtiaq's divergent echoes]"
+  },
+  "DT1": {
+   "beatmap_id": 86324,
+   "title": "Dark PHOENiX - Taketori Hishou [Extra]"
+  },
+  "DT2": {
+   "beatmap_id": 4841030,
+   "title": "A-One feat. Aki - Wanna Be My Dream [Lunatic]"
+  },
+  "DT3": {
+   "beatmap_id": 904566,
+   "title": "Chata - enn [Collab Lunatic]"
+  },
+  "DT4": {
+   "beatmap_id": 1360583,
+   "title": "dj TAKA - Colors -sasakure.UK Futurelogic Remix- [Insane]"
+  },
+  "FM1": {
+   "beatmap_id": 4384671,
+   "title": "wowaka - Toosenbo feat. Hatsune Miku [funny & fooders' Blind Obsession]"
+  },
+  "FM2": {
+   "beatmap_id": 4259049,
+   "title": "METAROOM - JITTER FANTA [LOLOLOLOLOLOL]"
+  },
+  "FM3": {
+   "beatmap_id": 2220546,
+   "title": "BEMANI Sound Team \"Nekomata Master\" - The last of world music [Expert]"
+  },
+  "TB": {
+   "beatmap_id": 4647017,
+   "title": "Us4KKi - Aria for Lepus [Alpha Leporis]"
+  }
+ },
+ "Finals": {
+  "NM1": {
+   "beatmap_id": 4814128,
+   "title": "Lon - Yuru Fuwa Jukai Girl [Extreme]"
+  },
+  "NM2": {
+   "beatmap_id": 3845870,
+   "title": "Zekk - Opal [Whale]"
+  },
+  "NM3": {
+   "beatmap_id": 2499534,
+   "title": "Stormzy - Big For Your Boots [#Merky]"
+  },
+  "NM4": {
+   "beatmap_id": 2388944,
+   "title": "Let's Eat Grandma - Hot Pink [Expert]"
+  },
+  "NM5": {
+   "beatmap_id": 1177658,
+   "title": "FLESHGOD APOCALYPSE - The Fool / Thru Our Scars [The Fool]"
+  },
+  "NM6": {
+   "beatmap_id": 4721192,
+   "title": "Chopin - Nocturne in E-flat major, Op. 9, No. 2 [steep steps]"
+  },
+  "HD1": {
+   "beatmap_id": 3557206,
+   "title": "I.W. - 4/19/2004 (Cut Ver.) [Dysphoria]"
+  },
+  "HD2": {
+   "beatmap_id": 2709014,
+   "title": "BAND-MAID - Spirit!! [Expert!!]"
+  },
+  "HD3": {
+   "beatmap_id": 4813250,
+   "title": "Rintaro Soma - Cyber Space 4-3: Rumble Rave [Constructure]"
+  },
+  "HR1": {
+   "beatmap_id": 3459525,
+   "title": "aran - Mazy Metroplex [Routing]"
+  },
+  "HR2": {
+   "beatmap_id": 323907,
+   "title": "Nekomata Master+ - squall [Extra]"
+  },
+  "HR3": {
+   "beatmap_id": 3262862,
+   "title": "DJ Sharpnel - Gate Openerz [SRPC-0200]"
+  },
+  "DT1": {
+   "beatmap_id": 4812115,
+   "title": "8686m - Akogare [Lunatic]"
+  },
+  "DT2": {
+   "beatmap_id": 4762076,
+   "title": "TAMAONSEN - Gensou Kappa Koushinkyoku feat. ytr [Lunatic Kappa]"
+  },
+  "DT3": {
+   "beatmap_id": 1744010,
+   "title": "PSYQUI - Hype feat. Such (lapix Remix) [Reform's Insane]"
+  },
+  "DT4": {
+   "beatmap_id": 2741533,
+   "title": "Dua Lipa - Levitating [Moonlight]"
+  },
+  "FM1": {
+   "beatmap_id": 2103267,
+   "title": "Uinyasu, Occhoko Bunny - Aa Kenran no Yume ga Gotoku (Epsilon Remix) [Flower Dance]"
+  },
+  "FM2": {
+   "beatmap_id": 4682422,
+   "title": "Tatsuya Kitani - Night Routine (feat. suis from Yorushika) [Remember]"
+  },
+  "FM3": {
+   "beatmap_id": 4787228,
+   "title": "Hoshina Yuko - Toki no Morito [Archemia [VNOC EDIT]]"
+  },
+  "TB": {
+   "beatmap_id": 2797998,
+   "title": "Angel Vivaldi - . _ _ _ _ [The Road to Achieve Peace]"
+  }
+ },
+ "Ro": {
+  "NM1": {
+   "beatmap_id": 4266525,
+   "title": "Shade - Rebirth the edge [Brute Attack]"
+  },
+  "NM2": {
+   "beatmap_id": 2658705,
+   "title": "P4koo - Forbidden Light [ak74 & Garden's Ultra]"
+  },
+  "NM3": {
+   "beatmap_id": 2367232,
+   "title": "S.F.A - Dienos Advento [Luscent's Extra]"
+  },
+  "NM4": {
+   "beatmap_id": 3930382,
+   "title": "polysha - ILL-STARRED Diver [Abyssal]"
+  },
+  "NM5": {
+   "beatmap_id": 3968917,
+   "title": "x0o0x_ -  [....]"
+  },
+  "HD1": {
+   "beatmap_id": 4645970,
+   "title": "sanwari - snow stars [Expert]"
+  },
+  "HD2": {
+   "beatmap_id": 4567617,
+   "title": "Sasuke Haraguchi feat. Kasane Teto - Igaku [Yup]"
+  },
+  "HR1": {
+   "beatmap_id": 4534067,
+   "title": "JYOCHO - Michibiki, Sasagete [Guidance]"
+  },
+  "HR2": {
+   "beatmap_id": 4332927,
+   "title": "A.SAKA - Fuuga [Extra]"
+  },
+  "DT1": {
+   "beatmap_id": 632127,
+   "title": "cosMo@BousouP - Oceanus [Asagi's Insane]"
+  },
+  "DT2": {
+   "beatmap_id": 3258973,
+   "title": "Rina Sawayama - XS [yaspo's XS]"
+  },
+  "DT3": {
+   "beatmap_id": 4122934,
+   "title": "yak_won - wind tales [Insane]"
+  },
+  "FM1": {
+   "beatmap_id": 3287758,
+   "title": "Sougetsu Eli - Aoi Chou [Transient]"
+  },
+  "FM2": {
+   "beatmap_id": 4713820,
+   "title": "Giga-P - Okochama Sensou [Childish]"
+  },
+  "TB": {
+   "beatmap_id": 2176942,
+   "title": "Diao Ye Zong feat. Meramipop - Karakurenai no Kage [Bon Odori]"
+  }
+ }
+}

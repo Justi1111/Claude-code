@@ -1,0 +1,84 @@
+{
+ "Mappool": {
+  "NM1": {
+   "beatmap_id": 3591499,
+   "title": "Roselia - Break your desire [Confrontation with Limit]"
+  },
+  "NM2": {
+   "beatmap_id": 3242494,
+   "title": "Gram - THE END [Goodbye]"
+  },
+  "NM3": {
+   "beatmap_id": 5209054,
+   "title": "qfeileadh feat. Risa Kodaka - Tendou Musou no Homura [Empyrean Duality]"
+  },
+  "NM4": {
+   "beatmap_id": 2250833,
+   "title": "TryHardNinja feat. CaptainSparklez - Revenge (ReeK's \"Dude, What's A Genre?\" Remix) [You could use a 1-up]"
+  },
+  "NM5": {
+   "beatmap_id": 2222880,
+   "title": "Nekrogoblikon - The Skin Thief [Murder]"
+  },
+  "NM6": {
+   "beatmap_id": 4375719,
+   "title": "Teniwoha feat. flower - Villain [xxxxxxx]"
+  },
+  "HD1": {
+   "beatmap_id": 5411663,
+   "title": "Long Vacation - BABY GO ROUND 1993 [Wyzwanie+]"
+  },
+  "HD2": {
+   "beatmap_id": 4855234,
+   "title": "Harunaba feat. GUMI - Coffee no Aji to [Tragic Coffee Extra]"
+  },
+  "HD3": {
+   "beatmap_id": 3107406,
+   "title": "siromaru + cranky - conflict [Intersection]"
+  },
+  "HR1": {
+   "beatmap_id": 5127115,
+   "title": "linear ring - enchanted love [owo]"
+  },
+  "HR2": {
+   "beatmap_id": 2287856,
+   "title": "Atsushi - Kessen [Cub's Expert]"
+  },
+  "HR3": {
+   "beatmap_id": 4333329,
+   "title": "Hakushi Hasegawa + Yukichikasaku/men - Sukuinote [-]"
+  },
+  "DT1": {
+   "beatmap_id": 559448,
+   "title": "senya - Akatsuki no Suiheisen ni [Zweib's Insane]"
+  },
+  "DT2": {
+   "beatmap_id": 4532793,
+   "title": "ZUN - Kagayaku Hari no Kobitozoku ~ Little Princess [Satellite's Lunatic]"
+  },
+  "DT3": {
+   "beatmap_id": 3931035,
+   "title": "Rina Sawayama - We Out Here [Premeditation]"
+  },
+  "DT4": {
+   "beatmap_id": 4975302,
+   "title": "sakuraburst - AETHERSONG [X]"
+  },
+  "FM1": {
+   "beatmap_id": 5044591,
+   "title": "UNDEAD CORPORATION - Everything will freeze [VASTLY'S TEMPORAL STASIS]"
+  },
+  "FM2": {
+   "beatmap_id": 5094896,
+   "title": "Hiiragi Magnetite ft. Aitsuki Nakuru - Tetoris [probably int'd]"
+  },
+  "FM3": {
+   "beatmap_id": 3890911,
+   "title": "Tokyo Jihen - Jusui Negai [Drowned]"
+  },
+  "TB1": {
+   "beatmap_id": 3491545,
+   "title": "HyuN - Duplicity Shade (feat. Sennzai) [Salvation]"
+  }
+ }
+}
