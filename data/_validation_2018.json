@@ -1,0 +1,56 @@
+[
+{
+"match_id": 47967031,
+"stage": "Finals week 1",
+"teams": "Russian Federation v Canada",
+"wiki": "7-5",
+"lobby": "6-6",
+"n_games": 14,
+"n_warmup": 2
+},
+{
+"match_id": 47795151,
+"stage": "Semifinals",
+"teams": "Hong Kong v Taiwan",
+"wiki": "3-7",
+"lobby": "3-6",
+"n_games": 12,
+"n_warmup": 3
+},
+{
+"match_id": 47799551,
+"stage": "Semifinals",
+"teams": "South Korea v Brazil",
+"wiki": "4-7",
+"lobby": "3-7",
+"n_games": 13,
+"n_warmup": 3
+},
+{
+"match_id": 47822484,
+"stage": "Semifinals",
+"teams": "Japan v United States",
+"wiki": "2-7",
+"lobby": "2-6",
+"n_games": 11,
+"n_warmup": 3
+},
+{
+"match_id": 47830929,
+"stage": "Semifinals",
+"teams": "Taiwan v Russian Federation",
+"wiki": "2-7",
+"lobby": "2-6",
+"n_games": 11,
+"n_warmup": 3
+},
+{
+"match_id": 47336601,
+"stage": "Group stage",
+"teams": "Romania v Denmark",
+"wiki": "2-5",
+"lobby": "1-6",
+"n_games": 9,
+"n_warmup": 2
+}
+]
