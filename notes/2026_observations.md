@@ -34,3 +34,8 @@
   Model disagrees (Ivaxa DT3 +0.76, 10th among finalists) but has little data: Ivaxa = global #3 (peak #2,
   30,165 pp) yet only ~40 OWC maps, 1–4 per slot (DT3 n=3). In non-OWC tournaments his DT is +0.26 vs lobby
   (n=32). Likely underrated by the model where tournament data is thin → argument for a rank/pp prior.
+- Verified from Ivaxa's public top-50 plays (osu.ppy.sh/users/15406985/scores/best, works without API v2):
+  50/50 are DT, median effective BPM 348, many 375–405 BPM plays (The Violation 405, MEGALOMANIA 405,
+  Sweets Holic 405, Anemone 384). User: his strength is short streams at extreme speed. Chicony (on stream)
+  also says Ivaxa will clear DT3. → Override model on DT3: Poland strong favourite there; Russia's best map gone.
+  POL vs RUS adjusted 0.79 → 0.82.
