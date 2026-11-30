@@ -21,7 +21,9 @@ LAMBDA_A, LAMBDA_D = 3.0, 8.0
 SLOT_LEVEL = True  # player offset per pool slot (NM1, NM2, HR2, ...) — slot number as skillset label (user idea)
 LAMBDA_E = 5.0     # shrinkage of slot offsets toward the mod offset
 OTHER_SLOTS = False
-PP_PRIOR = False  # shrink skills toward a prior from Huis met benen pp profile (as of the cutoff date)  # also learn slot offsets from non-OWC tournaments (their slot conventions differ)
+PP_PRIOR = False
+PICK_TEMP = 0.0   # 0 = greedy picks; >0 = softmax over picker's map win prob (real picks are far from greedy)
+PICK_BONUS = 0.0  # logit bonus for the picking team on its own pick (teams know their maps better than the model)  # shrink skills toward a prior from Huis met benen pp profile (as of the cutoff date)  # also learn slot offsets from non-OWC tournaments (their slot conventions differ)
 TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
 SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)
 OTHER_W = 1.5  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]; backtest-chosen
@@ -233,10 +235,39 @@ def pool_slots(stage, year=None):
     return list(pools[stage].keys())
 
 
-def simulate_match(model, ra, rb, slots, first_to, bans, n=4000, seed=1):
+def bans_for(year, stage):
+    """Bans per team from OWC rules: 2026 — 1 in groups, 2 from R16; 2023–25 — 1 until R16, 2 from QF."""
+    early = {'Group stage', 'Round of 32'} if year >= 2026 else {'Group stage', 'Round of 32', 'Round of 16'}
+    return 1 if stage in early else 2
+
+
+def _logit(p):
+    p = min(max(p, 1e-4), 1 - 1e-4)
+    return math.log(p / (1 - p))
+
+
+def simulate_match(model, ra, rb, slots, first_to, bans, n=4000, seed=1, ps=None):
     rng = random.Random(seed)
     cats = {s: cat_of(s) for s in slots}
-    ps = {s: model.map_p(ra, rb, cats[s], slot=s) for s in slots}  # per slot (equal per mod unless SLOT_LEVEL)
+    if ps is None:
+        ps = {s: model.map_p(ra, rb, cats[s], slot=s) for s in slots}  # per slot (equal per mod unless SLOT_LEVEL)
+    if PICK_BONUS:
+        pa_pick = {s: 1 / (1 + math.exp(-(_logit(ps[s]) + PICK_BONUS))) for s in slots}
+        pb_pick = {s: 1 / (1 + math.exp(-(_logit(ps[s]) - PICK_BONUS))) for s in slots}
+    else:
+        pa_pick = pb_pick = ps
+
+    def choose(pool, a_picks):
+        if not PICK_TEMP:
+            return max(pool, key=lambda s: ps[s]) if a_picks else min(pool, key=lambda s: ps[s])
+        v = [(ps[s] if a_picks else 1 - ps[s]) / PICK_TEMP for s in pool]
+        mx = max(v); w = [math.exp(x - mx) for x in v]
+        r = rng.random() * sum(w)
+        for s, wi in zip(pool, w):
+            r -= wi
+            if r <= 0:
+                return s
+        return pool[-1]
     p = {c: float(np.mean([ps[s] for s in slots if cats[s] == c])) for c in set(cats.values())}
     tb = [s for s in slots if cats[s] == 'TB']
     scores = collections.Counter()
@@ -255,9 +286,9 @@ def simulate_match(model, ra, rb, slots, first_to, bans, n=4000, seed=1):
             if sa == sb == first_to - 1 or not pool:
                 pa = ps[tb[0]] if tb else 0.5
             else:
-                pick = max(pool, key=lambda s: ps[s]) if turn else min(pool, key=lambda s: ps[s])
+                pick = choose(pool, turn)
                 pool.remove(pick)
-                pa = ps[pick]
+                pa = pa_pick[pick] if turn else pb_pick[pick]
                 turn = not turn
             if rng.random() < pa:
                 sa += 1

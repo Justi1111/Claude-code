@@ -70,3 +70,17 @@ Maps paired bootstrap: v2+pp vs v2 −0.0028 (CI −0.0050…−0.0005), P 0.99;
 Ensembles (match Brier): v2_slot5+v4_slot5 0.1322 · **v2_slot5_pp+v4_slot5 0.1312 (adopted)** · all four 0.1314.
 Adopted vs previous: −0.0010 (CI −0.0047…+0.0025), P 0.71 — not significant; adopted because the OWC-only
 component is itself significantly better.
+
+## Picks and bans (2026-11-30)
+Rules from the OWC wiki: bans per team — 2023–25: 1 in Group stage/R32/R16, 2 from QF (ABBA); 2026: 1 in groups,
+2 from R16. Picks alternate, roll winner chooses first picker. Implemented as `model.bans_for(year, stage)`.
+Real pick behaviour (scripts/pick_analysis.py, 2256 picks 2023–26; picker inferred from alternation):
+- mean rank of the picked map among available ones from the picker's view (model probabilities): 0.400;
+  random-pick null with the same inference: 0.432; greedy model assumption: 0.0 → teams pick only slightly
+  better than random by the model's measure.
+- picking team wins its own pick 57.7% vs 53.0% model-expected → teams know which maps suit them (+4.7 pp).
+Simulation variants (ensemble, stored per-slot probabilities, re-simulated): softmax pick temperature
+{0, .05, .1, .2} × own-pick logit bonus {0, .15, .3}: match Brier 0.1310–0.1317 (all; tune 0.1327–0.1336;
+2026 0.1259–0.1275) vs 0.1313 greedy with correct bans vs 0.1312 before the ban fix. → No measurable effect at
+match level: the own-pick edge applies to both teams and largely cancels; picks shift single maps, not winners.
+Decision: keep greedy picks, rule-based bans; record the +4.7 pp own-pick edge as a known effect.

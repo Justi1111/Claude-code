@@ -25,6 +25,8 @@ CONFIGS = {
     'v4_slot15': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, FIELD_WEIGHT=True, LAN_W=0.3, SLOT_LEVEL=True, LAMBDA_E=15.0),
     'v2_slot5_pp': dict(OTHER_W=0.0, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, SLOT_LEVEL=True, LAMBDA_E=5.0, PP_PRIOR=True),
     'v4_slot5_pp': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, FIELD_WEIGHT=True, LAN_W=0.3, SLOT_LEVEL=True, LAMBDA_E=5.0, PP_PRIOR=True),
+    'v2pp_bans': dict(OTHER_W=0.0, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, SLOT_LEVEL=True, LAMBDA_E=5.0, PP_PRIOR=True),
+    'v4_bans': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, FIELD_WEIGHT=True, LAN_W=0.3, SLOT_LEVEL=True, LAMBDA_E=5.0),
     'v4_noblend': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={}, FIELD_WEIGHT=True, LAN_W=0.3),
 }
 SEED_K = 0.12
@@ -87,12 +89,13 @@ def run(cfg, years):
             a, b = x['team_a'], x['team_b']
             ra, rb = roster(year, a, cut), roster(year, b, cut)
             first_to = ft.get(x['stage']) or max(x['wiki_score_a'], x['wiki_score_b'])
-            bans = 2 if first_to >= 7 else 1
+            bans = M.bans_for(year, x['stage'])
             try:
                 slots = M.pool_slots(x['stage'], year)
             except KeyError:
                 continue
-            wp, _, _ = M.simulate_match(m, ra, rb, slots, first_to, bans, n=1500)
+            sp = {s_: m.map_p(ra, rb, M.cat_of(s_), n=1500, slot=s_) for s_ in slots}
+            wp, _, _ = M.simulate_match(m, ra, rb, slots, first_to, bans, n=1500, ps=sp)
             sa, sb = seed.get(a), seed.get(b)
             ps = 1 / (1 + math.exp(-SEED_K * (sb - sa))) if sa and sb else 0.5
             bl = M.SEED_BLEND.get(x['stage'], 0)
@@ -105,6 +108,7 @@ def run(cfg, years):
                     continue
                 maps.append([round(m.map_p(ra, rb, c, n=1500, slot=g.get('slot')), 4), int((g['winner'] == 'red') == a_red)])
             rec = dict(year=year, match_id=x['match_id'], stage=x['stage'], a=a, b=b, p=round(p, 4), p_seed=round(ps, 4),
+                       ps={k: round(v, 4) for k, v in sp.items()}, first_to=first_to, bans=bans, bl=bl,
                        y=int(x['wiki_score_a'] > x['wiki_score_b']), score=[x['wiki_score_a'], x['wiki_score_b']], maps=maps)
             f.write(json.dumps(rec) + '\n'); f.flush()
             print(year, x['stage'], a, b, f'p={p:.2f} seed={ps:.2f} y={rec["y"]}', flush=True)
