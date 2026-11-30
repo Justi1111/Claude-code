@@ -1,0 +1,2486 @@
+{
+ "year": "2022",
+ "teams": {
+  "Argentina": {
+   "country": "Argentina",
+   "code": "AR",
+   "captain": 9393446,
+   "players": [
+    {
+     "user_id": 9393446,
+     "username": "Zydan",
+     "captain": true
+    },
+    {
+     "user_id": 7119659,
+     "username": "Amuro",
+     "captain": false
+    },
+    {
+     "user_id": 7081596,
+     "username": "Bomilk",
+     "captain": false
+    },
+    {
+     "user_id": 11238108,
+     "username": "GastonGL",
+     "captain": false
+    },
+    {
+     "user_id": 3272902,
+     "username": "juliancala",
+     "captain": false
+    },
+    {
+     "user_id": 13065919,
+     "username": "R1cho",
+     "captain": false
+    },
+    {
+     "user_id": 11566624,
+     "username": "rouds",
+     "captain": false
+    },
+    {
+     "user_id": 9336886,
+     "username": "zeta",
+     "captain": false
+    }
+   ]
+  },
+  "Australia": {
+   "country": "Australia",
+   "code": "AU",
+   "captain": 11652827,
+   "players": [
+    {
+     "user_id": 11652827,
+     "username": "jordanlr7",
+     "captain": true
+    },
+    {
+     "user_id": 7562902,
+     "username": "mrekk",
+     "captain": false
+    },
+    {
+     "user_id": 3068044,
+     "username": "Dumii",
+     "captain": false
+    },
+    {
+     "user_id": 3698691,
+     "username": "Vivace",
+     "captain": false
+    },
+    {
+     "user_id": 8181420,
+     "username": "Milo Milkshake",
+     "captain": false
+    },
+    {
+     "user_id": 2922853,
+     "username": "suffix",
+     "captain": false
+    },
+    {
+     "user_id": 11469447,
+     "username": "Arbusion",
+     "captain": false
+    },
+    {
+     "user_id": 11076938,
+     "username": "Mavs",
+     "captain": false
+    }
+   ]
+  },
+  "Austria": {
+   "country": "Austria",
+   "code": "AT",
+   "captain": 10981997,
+   "players": [
+    {
+     "user_id": 10981997,
+     "username": "Nekoyase",
+     "captain": true
+    },
+    {
+     "user_id": 4601608,
+     "username": "Sparkxei",
+     "captain": false
+    },
+    {
+     "user_id": 8576721,
+     "username": "Alparabel",
+     "captain": false
+    },
+    {
+     "user_id": 13057699,
+     "username": "z9a",
+     "captain": false
+    },
+    {
+     "user_id": 21811804,
+     "username": "Akuma no Tenshi",
+     "captain": false
+    },
+    {
+     "user_id": 11260055,
+     "username": "GDCloud",
+     "captain": false
+    },
+    {
+     "user_id": 7026521,
+     "username": "Leertaste21",
+     "captain": false
+    },
+    {
+     "user_id": 18153252,
+     "username": "Kitsumiya",
+     "captain": false
+    }
+   ]
+  },
+  "Belarus": {
+   "country": "Belarus",
+   "code": "BY",
+   "captain": 6433474,
+   "players": [
+    {
+     "user_id": 6433474,
+     "username": "KortezR",
+     "captain": true
+    },
+    {
+     "user_id": 5510197,
+     "username": "TemaZpro",
+     "captain": false
+    },
+    {
+     "user_id": 15803625,
+     "username": "flover1ss",
+     "captain": false
+    },
+    {
+     "user_id": 15406353,
+     "username": "Nuwo",
+     "captain": false
+    },
+    {
+     "user_id": 8816345,
+     "username": "Vudek",
+     "captain": false
+    },
+    {
+     "user_id": 20758820,
+     "username": "triplesssiixx",
+     "captain": false
+    },
+    {
+     "user_id": 14165370,
+     "username": "Vasteri",
+     "captain": false
+    },
+    {
+     "user_id": 6892711,
+     "username": "LoPij",
+     "captain": false
+    }
+   ]
+  },
+  "Belgium": {
+   "country": "Belgium",
+   "code": "BE",
+   "captain": 7078544,
+   "players": [
+    {
+     "user_id": 7078544,
+     "username": "Hanori",
+     "captain": true
+    },
+    {
+     "user_id": 10760701,
+     "username": "Hexikey",
+     "captain": false
+    },
+    {
+     "user_id": 4279650,
+     "username": "5joshi",
+     "captain": false
+    },
+    {
+     "user_id": 6479616,
+     "username": "Mornis",
+     "captain": false
+    },
+    {
+     "user_id": 6311605,
+     "username": "Meersu",
+     "captain": false
+    },
+    {
+     "user_id": 8509247,
+     "username": "Vinnie741",
+     "captain": false
+    },
+    {
+     "user_id": 17201929,
+     "username": "Ramfie",
+     "captain": false
+    },
+    {
+     "user_id": 9184180,
+     "username": "iblue",
+     "captain": false
+    }
+   ]
+  },
+  "Brazil": {
+   "country": "Brazil",
+   "code": "BR",
+   "captain": 4253615,
+   "players": [
+    {
+     "user_id": 4253615,
+     "username": "zubs",
+     "captain": true
+    },
+    {
+     "user_id": 3149577,
+     "username": "Coreanmaluco",
+     "captain": false
+    },
+    {
+     "user_id": 10157694,
+     "username": "Checha",
+     "captain": false
+    },
+    {
+     "user_id": 11919665,
+     "username": "httd",
+     "captain": false
+    },
+    {
+     "user_id": 10223298,
+     "username": "VitorSkull",
+     "captain": false
+    },
+    {
+     "user_id": 6667041,
+     "username": "Dafonz",
+     "captain": false
+    },
+    {
+     "user_id": 4687701,
+     "username": "xxluizxx47",
+     "captain": false
+    },
+    {
+     "user_id": 4018079,
+     "username": "xKirito",
+     "captain": false
+    }
+   ]
+  },
+  "Bulgaria": {
+   "country": "Bulgaria",
+   "code": "BG",
+   "captain": 7211425,
+   "players": [
+    {
+     "user_id": 7211425,
+     "username": "- Frane-",
+     "captain": true
+    },
+    {
+     "user_id": 6486469,
+     "username": "_2K",
+     "captain": false
+    },
+    {
+     "user_id": 4934554,
+     "username": "hlanden",
+     "captain": false
+    },
+    {
+     "user_id": 2599255,
+     "username": "Ophilion",
+     "captain": false
+    },
+    {
+     "user_id": 9717848,
+     "username": "Ted",
+     "captain": false
+    },
+    {
+     "user_id": 7847997,
+     "username": "yun",
+     "captain": false
+    },
+    {
+     "user_id": 6211654,
+     "username": "- ZenitH -",
+     "captain": false
+    },
+    {
+     "user_id": 9518027,
+     "username": "ivdim",
+     "captain": false
+    }
+   ]
+  },
+  "Canada": {
+   "country": "Canada",
+   "code": "CA",
+   "captain": 5033077,
+   "players": [
+    {
+     "user_id": 5033077,
+     "username": "Zylice",
+     "captain": true
+    },
+    {
+     "user_id": 3717598,
+     "username": "xootynator",
+     "captain": false
+    },
+    {
+     "user_id": 6304246,
+     "username": "RyuK",
+     "captain": false
+    },
+    {
+     "user_id": 5774823,
+     "username": "Rupertion",
+     "captain": false
+    },
+    {
+     "user_id": 612898,
+     "username": "nick1324",
+     "captain": false
+    },
+    {
+     "user_id": 5177569,
+     "username": "Yip",
+     "captain": false
+    },
+    {
+     "user_id": 5477343,
+     "username": "kurtis-",
+     "captain": false
+    },
+    {
+     "user_id": 10051720,
+     "username": "Saryi",
+     "captain": false
+    }
+   ]
+  },
+  "Chile": {
+   "country": "Chile",
+   "code": "CL",
+   "captain": 7701428,
+   "players": [
+    {
+     "user_id": 7701428,
+     "username": "Eunha",
+     "captain": true
+    },
+    {
+     "user_id": 12434652,
+     "username": "Gonzah",
+     "captain": false
+    },
+    {
+     "user_id": 5252968,
+     "username": "mocaccino",
+     "captain": false
+    },
+    {
+     "user_id": 4653583,
+     "username": "NO37",
+     "captain": false
+    },
+    {
+     "user_id": 11305398,
+     "username": "Pancho",
+     "captain": false
+    },
+    {
+     "user_id": 19998548,
+     "username": "suntan",
+     "captain": false
+    },
+    {
+     "user_id": 1958549,
+     "username": "uNable",
+     "captain": false
+    },
+    {
+     "user_id": 7748891,
+     "username": "xXChokgamerXx",
+     "captain": false
+    }
+   ]
+  },
+  "China": {
+   "country": "China",
+   "code": "CN",
+   "captain": 6090175,
+   "players": [
+    {
+     "user_id": 6090175,
+     "username": "lolol235",
+     "captain": true
+    },
+    {
+     "user_id": 5791401,
+     "username": "lolol234",
+     "captain": false
+    },
+    {
+     "user_id": 11375105,
+     "username": "lolol233",
+     "captain": false
+    },
+    {
+     "user_id": 1646397,
+     "username": "Crystal",
+     "captain": false
+    },
+    {
+     "user_id": 3139364,
+     "username": "[Joseph Jostar]",
+     "captain": false
+    },
+    {
+     "user_id": 4896825,
+     "username": "My Angel Anzu",
+     "captain": false
+    },
+    {
+     "user_id": 5242158,
+     "username": "[Crz]Makii",
+     "captain": false
+    },
+    {
+     "user_id": 1269067,
+     "username": "Fia",
+     "captain": false
+    }
+   ]
+  },
+  "Colombia": {
+   "country": "Colombia",
+   "code": "CO",
+   "captain": 3291562,
+   "players": [
+    {
+     "user_id": 3291562,
+     "username": "Ninther4",
+     "captain": true
+    },
+    {
+     "user_id": 11083194,
+     "username": "501312",
+     "captain": false
+    },
+    {
+     "user_id": 10510143,
+     "username": "Black Astro",
+     "captain": false
+    },
+    {
+     "user_id": 12502593,
+     "username": "ElMick32",
+     "captain": false
+    },
+    {
+     "user_id": 17117482,
+     "username": "Ither",
+     "captain": false
+    },
+    {
+     "user_id": 11727492,
+     "username": "Jekuru",
+     "captain": false
+    },
+    {
+     "user_id": 10676766,
+     "username": "Naylicia",
+     "captain": false
+    },
+    {
+     "user_id": 5281857,
+     "username": "Rushy",
+     "captain": false
+    }
+   ]
+  },
+  "Croatia": {
+   "country": "Croatia",
+   "code": "HR",
+   "captain": 9283403,
+   "players": [
+    {
+     "user_id": 9283403,
+     "username": "rs -b",
+     "captain": true
+    },
+    {
+     "user_id": 10978106,
+     "username": "StrawFrog",
+     "captain": false
+    },
+    {
+     "user_id": 4334103,
+     "username": "DragonCroc",
+     "captain": false
+    },
+    {
+     "user_id": 8552735,
+     "username": "NakanoAzusa",
+     "captain": false
+    },
+    {
+     "user_id": 7289538,
+     "username": "Suki007",
+     "captain": false
+    },
+    {
+     "user_id": 10192756,
+     "username": "zvonimir",
+     "captain": false
+    },
+    {
+     "user_id": 14898728,
+     "username": "cempresi",
+     "captain": false
+    },
+    {
+     "user_id": 8541186,
+     "username": "-Milky",
+     "captain": false
+    }
+   ]
+  },
+  "Czech Republic": {
+   "country": "Czech Republic",
+   "code": "CZ",
+   "captain": 3198446,
+   "players": [
+    {
+     "user_id": 3198446,
+     "username": "PoggersCZ",
+     "captain": true
+    },
+    {
+     "user_id": 7125675,
+     "username": "Ev1dent",
+     "captain": false
+    },
+    {
+     "user_id": 3574151,
+     "username": "Orbi",
+     "captain": false
+    },
+    {
+     "user_id": 5155680,
+     "username": "VilaZ",
+     "captain": false
+    },
+    {
+     "user_id": 3121234,
+     "username": "NitroM_",
+     "captain": false
+    },
+    {
+     "user_id": 9303599,
+     "username": "MrNobady",
+     "captain": false
+    },
+    {
+     "user_id": 9422204,
+     "username": "mnbvcxy12345678",
+     "captain": false
+    },
+    {
+     "user_id": 3853840,
+     "username": "LaBron Jayms",
+     "captain": false
+    }
+   ]
+  },
+  "Denmark": {
+   "country": "Denmark",
+   "code": "DK",
+   "captain": 13218204,
+   "players": [
+    {
+     "user_id": 13218204,
+     "username": "Polle",
+     "captain": true
+    },
+    {
+     "user_id": 6295380,
+     "username": "iamVill",
+     "captain": false
+    },
+    {
+     "user_id": 7050754,
+     "username": "Vandabe",
+     "captain": false
+    },
+    {
+     "user_id": 11380904,
+     "username": "cat burger",
+     "captain": false
+    },
+    {
+     "user_id": 10650901,
+     "username": "Marco Poio",
+     "captain": false
+    },
+    {
+     "user_id": 9125328,
+     "username": "Zeezus",
+     "captain": false
+    },
+    {
+     "user_id": 12762744,
+     "username": "Toilet Player",
+     "captain": false
+    },
+    {
+     "user_id": 11547643,
+     "username": "mahisuru",
+     "captain": false
+    }
+   ]
+  },
+  "Estonia": {
+   "country": "Estonia",
+   "code": "EE",
+   "captain": 4479041,
+   "players": [
+    {
+     "user_id": 4479041,
+     "username": "Ancenthe",
+     "captain": true
+    },
+    {
+     "user_id": 5527745,
+     "username": "Abyssal",
+     "captain": false
+    },
+    {
+     "user_id": 10162611,
+     "username": "cedru",
+     "captain": false
+    },
+    {
+     "user_id": 10346185,
+     "username": "Rev0",
+     "captain": false
+    },
+    {
+     "user_id": 7093124,
+     "username": "Slay",
+     "captain": false
+    },
+    {
+     "user_id": 12974032,
+     "username": "grexx",
+     "captain": false
+    },
+    {
+     "user_id": 13733307,
+     "username": "makux",
+     "captain": false
+    },
+    {
+     "user_id": 3974292,
+     "username": "blourgh",
+     "captain": false
+    }
+   ]
+  },
+  "Finland": {
+   "country": "Finland",
+   "code": "FI",
+   "captain": 6524603,
+   "players": [
+    {
+     "user_id": 6524603,
+     "username": "Freezd",
+     "captain": true
+    },
+    {
+     "user_id": 11479551,
+     "username": "XEPEI",
+     "captain": false
+    },
+    {
+     "user_id": 9505131,
+     "username": "Dezku",
+     "captain": false
+    },
+    {
+     "user_id": 11375251,
+     "username": "Amasetic",
+     "captain": false
+    },
+    {
+     "user_id": 6236248,
+     "username": "jamin",
+     "captain": false
+    },
+    {
+     "user_id": 8702650,
+     "username": "Isak-",
+     "captain": false
+    },
+    {
+     "user_id": 7005392,
+     "username": "kadzackzz",
+     "captain": false
+    },
+    {
+     "user_id": 7341081,
+     "username": "tikkanen",
+     "captain": false
+    }
+   ]
+  },
+  "France": {
+   "country": "France",
+   "code": "FR",
+   "captain": 251683,
+   "players": [
+    {
+     "user_id": 251683,
+     "username": "Musty",
+     "captain": true
+    },
+    {
+     "user_id": 284905,
+     "username": "Ekoro",
+     "captain": false
+    },
+    {
+     "user_id": 2831793,
+     "username": "filsdelama",
+     "captain": false
+    },
+    {
+     "user_id": 8443945,
+     "username": "FlasTEH",
+     "captain": false
+    },
+    {
+     "user_id": 4301976,
+     "username": "Hifkil",
+     "captain": false
+    },
+    {
+     "user_id": 7657831,
+     "username": "justman",
+     "captain": false
+    },
+    {
+     "user_id": 4141918,
+     "username": "Thundur",
+     "captain": false
+    },
+    {
+     "user_id": 7630971,
+     "username": "VROUM CV VITE",
+     "captain": false
+    }
+   ]
+  },
+  "Germany": {
+   "country": "Germany",
+   "code": "DE",
+   "captain": 8116659,
+   "players": [
+    {
+     "user_id": 8116659,
+     "username": "criller",
+     "captain": true
+    },
+    {
+     "user_id": 4504101,
+     "username": "WhiteCat",
+     "captain": false
+    },
+    {
+     "user_id": 2282047,
+     "username": "Risiing",
+     "captain": false
+    },
+    {
+     "user_id": 11684622,
+     "username": "Sh4rq_",
+     "captain": false
+    },
+    {
+     "user_id": 4780986,
+     "username": "Smarteyy",
+     "captain": false
+    },
+    {
+     "user_id": 3765989,
+     "username": "okinamo",
+     "captain": false
+    },
+    {
+     "user_id": 4633724,
+     "username": "Neox",
+     "captain": false
+    },
+    {
+     "user_id": 12952320,
+     "username": "forsen",
+     "captain": false
+    }
+   ]
+  },
+  "Greece": {
+   "country": "Greece",
+   "code": "GR",
+   "captain": 3638005,
+   "players": [
+    {
+     "user_id": 3638005,
+     "username": "Riven",
+     "captain": true
+    },
+    {
+     "user_id": 12145220,
+     "username": "Nekkid",
+     "captain": false
+    },
+    {
+     "user_id": 15427656,
+     "username": "MyAimPeeps",
+     "captain": false
+    },
+    {
+     "user_id": 3478000,
+     "username": "HR sketos",
+     "captain": false
+    },
+    {
+     "user_id": 10398348,
+     "username": "GaxL",
+     "captain": false
+    },
+    {
+     "user_id": 3423454,
+     "username": "Leftie",
+     "captain": false
+    },
+    {
+     "user_id": 8195972,
+     "username": "kwotaq",
+     "captain": false
+    },
+    {
+     "user_id": 9315355,
+     "username": "SkroutzRekd",
+     "captain": false
+    }
+   ]
+  },
+  "Hong Kong": {
+   "country": "Hong Kong",
+   "code": "HK",
+   "captain": 10829419,
+   "players": [
+    {
+     "user_id": 10829419,
+     "username": "Shiraha Yuki",
+     "captain": true
+    },
+    {
+     "user_id": 11198996,
+     "username": "A21",
+     "captain": false
+    },
+    {
+     "user_id": 2165650,
+     "username": "mcy4",
+     "captain": false
+    },
+    {
+     "user_id": 9313951,
+     "username": "Tsuwagi",
+     "captain": false
+    },
+    {
+     "user_id": 126144,
+     "username": "Nezzar",
+     "captain": false
+    },
+    {
+     "user_id": 2110845,
+     "username": "Rlsc",
+     "captain": false
+    },
+    {
+     "user_id": 16227745,
+     "username": "F2X",
+     "captain": false
+    },
+    {
+     "user_id": 8005579,
+     "username": "iRedi",
+     "captain": false
+    }
+   ]
+  },
+  "Hungary": {
+   "country": "Hungary",
+   "code": "HU",
+   "captain": 5271371,
+   "players": [
+    {
+     "user_id": 5271371,
+     "username": "Lexion",
+     "captain": true
+    },
+    {
+     "user_id": 8698024,
+     "username": "defii",
+     "captain": false
+    },
+    {
+     "user_id": 15213139,
+     "username": "gecseboti",
+     "captain": false
+    },
+    {
+     "user_id": 5442931,
+     "username": "Glasswave",
+     "captain": false
+    },
+    {
+     "user_id": 7668715,
+     "username": "Gamanoid",
+     "captain": false
+    },
+    {
+     "user_id": 10762622,
+     "username": "JezusNE",
+     "captain": false
+    },
+    {
+     "user_id": 10240089,
+     "username": "Kelathis",
+     "captain": false
+    },
+    {
+     "user_id": 6905038,
+     "username": "LexionMyMommy",
+     "captain": false
+    }
+   ]
+  },
+  "Indonesia": {
+   "country": "Indonesia",
+   "code": "ID",
+   "captain": 1501956,
+   "players": [
+    {
+     "user_id": 1501956,
+     "username": "Fuma",
+     "captain": true
+    },
+    {
+     "user_id": 10717635,
+     "username": "-Reuto-",
+     "captain": false
+    },
+    {
+     "user_id": 1629553,
+     "username": "rHO",
+     "captain": false
+    },
+    {
+     "user_id": 12159899,
+     "username": "MineFrostID",
+     "captain": false
+    },
+    {
+     "user_id": 11983229,
+     "username": "D E L O N",
+     "captain": false
+    },
+    {
+     "user_id": 10069909,
+     "username": "DEETO",
+     "captain": false
+    },
+    {
+     "user_id": 1987591,
+     "username": "Rexeez",
+     "captain": false
+    },
+    {
+     "user_id": 11091594,
+     "username": "ThatNOOBguy",
+     "captain": false
+    }
+   ]
+  },
+  "Israel": {
+   "country": "Israel",
+   "code": "IL",
+   "captain": 10056419,
+   "players": [
+    {
+     "user_id": 10056419,
+     "username": "PaintedKoala",
+     "captain": true
+    },
+    {
+     "user_id": 2787415,
+     "username": "MrPotato",
+     "captain": false
+    },
+    {
+     "user_id": 12083446,
+     "username": "cihp",
+     "captain": false
+    },
+    {
+     "user_id": 7799629,
+     "username": "Galog",
+     "captain": false
+    },
+    {
+     "user_id": 15389454,
+     "username": "tyty5180",
+     "captain": false
+    },
+    {
+     "user_id": 10822717,
+     "username": "Accelerator",
+     "captain": false
+    },
+    {
+     "user_id": 12327038,
+     "username": "FxxyX",
+     "captain": false
+    },
+    {
+     "user_id": 7082242,
+     "username": "Caution",
+     "captain": false
+    }
+   ]
+  },
+  "Italy": {
+   "country": "Italy",
+   "code": "IT",
+   "captain": 7165477,
+   "players": [
+    {
+     "user_id": 7165477,
+     "username": "Ryuzaki",
+     "captain": true
+    },
+    {
+     "user_id": 11215030,
+     "username": "oh my gah",
+     "captain": false
+    },
+    {
+     "user_id": 13757181,
+     "username": "_Ecly",
+     "captain": false
+    },
+    {
+     "user_id": 11409111,
+     "username": "giulio",
+     "captain": false
+    },
+    {
+     "user_id": 6387149,
+     "username": "kiirochii",
+     "captain": false
+    },
+    {
+     "user_id": 11795963,
+     "username": "leoanto",
+     "captain": false
+    },
+    {
+     "user_id": 11903030,
+     "username": "Rejax",
+     "captain": false
+    },
+    {
+     "user_id": 12790479,
+     "username": "shadow modico",
+     "captain": false
+    }
+   ]
+  },
+  "Japan": {
+   "country": "Japan",
+   "code": "JP",
+   "captain": 5326197,
+   "players": [
+    {
+     "user_id": 5326197,
+     "username": "Invoker",
+     "captain": true
+    },
+    {
+     "user_id": 7178423,
+     "username": "Teacchyyy",
+     "captain": false
+    },
+    {
+     "user_id": 1504556,
+     "username": "L4plus1",
+     "captain": false
+    },
+    {
+     "user_id": 3162741,
+     "username": "Aotoleen",
+     "captain": false
+    },
+    {
+     "user_id": 4796794,
+     "username": "Vento",
+     "captain": false
+    },
+    {
+     "user_id": 2845904,
+     "username": "dectopia",
+     "captain": false
+    },
+    {
+     "user_id": 4733185,
+     "username": "KonKonKinakoN",
+     "captain": false
+    },
+    {
+     "user_id": 5645667,
+     "username": "YaMaDarknesss",
+     "captain": false
+    }
+   ]
+  },
+  "Kazakhstan": {
+   "country": "Kazakhstan",
+   "code": "KZ",
+   "captain": 15656399,
+   "players": [
+    {
+     "user_id": 15656399,
+     "username": "Plombire",
+     "captain": true
+    },
+    {
+     "user_id": 16817965,
+     "username": "Kamensh1k",
+     "captain": false
+    },
+    {
+     "user_id": 5175726,
+     "username": "Calideon",
+     "captain": false
+    },
+    {
+     "user_id": 1330619,
+     "username": "Akira",
+     "captain": false
+    },
+    {
+     "user_id": 12474947,
+     "username": "hayakawa yuiko",
+     "captain": false
+    },
+    {
+     "user_id": 13297978,
+     "username": "ace1ng",
+     "captain": false
+    },
+    {
+     "user_id": 11012589,
+     "username": "juststrx",
+     "captain": false
+    },
+    {
+     "user_id": 10863249,
+     "username": "TabletBoii",
+     "captain": false
+    }
+   ]
+  },
+  "Latvia": {
+   "country": "Latvia",
+   "code": "LV",
+   "captain": 5870453,
+   "players": [
+    {
+     "user_id": 5870453,
+     "username": "waywern2012",
+     "captain": true
+    },
+    {
+     "user_id": 7453024,
+     "username": "Piparkuucinsh",
+     "captain": false
+    },
+    {
+     "user_id": 12000193,
+     "username": "Murzikk",
+     "captain": false
+    },
+    {
+     "user_id": 4958135,
+     "username": "Shining Star",
+     "captain": false
+    },
+    {
+     "user_id": 9533316,
+     "username": "Ayaero",
+     "captain": false
+    },
+    {
+     "user_id": 9269034,
+     "username": "Akolibed",
+     "captain": false
+    }
+   ]
+  },
+  "Lithuania": {
+   "country": "Lithuania",
+   "code": "LT",
+   "captain": 4360718,
+   "players": [
+    {
+     "user_id": 4360718,
+     "username": "shineroo",
+     "captain": true
+    },
+    {
+     "user_id": 10569535,
+     "username": "Nitram",
+     "captain": false
+    },
+    {
+     "user_id": 4095562,
+     "username": "bze",
+     "captain": false
+    },
+    {
+     "user_id": 7225339,
+     "username": "fybeth",
+     "captain": false
+    },
+    {
+     "user_id": 9455803,
+     "username": "ZdefLT",
+     "captain": false
+    },
+    {
+     "user_id": 6046092,
+     "username": "rxbass1337",
+     "captain": false
+    },
+    {
+     "user_id": 6391852,
+     "username": "Ignas",
+     "captain": false
+    },
+    {
+     "user_id": 9074446,
+     "username": "shiuw",
+     "captain": false
+    }
+   ]
+  },
+  "Malaysia": {
+   "country": "Malaysia",
+   "code": "MY",
+   "captain": 8226107,
+   "players": [
+    {
+     "user_id": 8226107,
+     "username": "Chiyuu",
+     "captain": true
+    },
+    {
+     "user_id": 3995630,
+     "username": "Rampax",
+     "captain": false
+    },
+    {
+     "user_id": 14290988,
+     "username": "shxn",
+     "captain": false
+    },
+    {
+     "user_id": 6088976,
+     "username": "Tzero",
+     "captain": false
+    },
+    {
+     "user_id": 3677251,
+     "username": "Zygody",
+     "captain": false
+    },
+    {
+     "user_id": 16436446,
+     "username": "Lunasa",
+     "captain": false
+    },
+    {
+     "user_id": 5414124,
+     "username": "Auxuelus",
+     "captain": false
+    },
+    {
+     "user_id": 3645490,
+     "username": "Agagak",
+     "captain": false
+    }
+   ]
+  },
+  "Mexico": {
+   "country": "Mexico",
+   "code": "MX",
+   "captain": 4497582,
+   "players": [
+    {
+     "user_id": 4497582,
+     "username": "-Wolfy-",
+     "captain": true
+    },
+    {
+     "user_id": 4256461,
+     "username": "Riot",
+     "captain": false
+    },
+    {
+     "user_id": 14970132,
+     "username": "SaintSFT",
+     "captain": false
+    },
+    {
+     "user_id": 7940696,
+     "username": "pundice",
+     "captain": false
+    },
+    {
+     "user_id": 2553519,
+     "username": "Camberos",
+     "captain": false
+    },
+    {
+     "user_id": 8429128,
+     "username": "-Karu",
+     "captain": false
+    },
+    {
+     "user_id": 7341086,
+     "username": "Jalepers",
+     "captain": false
+    },
+    {
+     "user_id": 3787685,
+     "username": "Siros",
+     "captain": false
+    }
+   ]
+  },
+  "Netherlands": {
+   "country": "Netherlands",
+   "code": "NL",
+   "captain": 1540807,
+   "players": [
+    {
+     "user_id": 1540807,
+     "username": "jackylam5",
+     "captain": true
+    },
+    {
+     "user_id": 4696315,
+     "username": "Skyrovania",
+     "captain": false
+    },
+    {
+     "user_id": 6744123,
+     "username": "Manievat",
+     "captain": false
+    },
+    {
+     "user_id": 11604978,
+     "username": "LUCIANO",
+     "captain": false
+    },
+    {
+     "user_id": 7361815,
+     "username": "cavoeboy",
+     "captain": false
+    },
+    {
+     "user_id": 6920104,
+     "username": "Dolter",
+     "captain": false
+    },
+    {
+     "user_id": 14919428,
+     "username": "Aheo",
+     "captain": false
+    },
+    {
+     "user_id": 14390731,
+     "username": "Niqht",
+     "captain": false
+    }
+   ]
+  },
+  "New Zealand": {
+   "country": "New Zealand",
+   "code": "NZ",
+   "captain": 6600930,
+   "players": [
+    {
+     "user_id": 6600930,
+     "username": "Zoomer",
+     "captain": true
+    },
+    {
+     "user_id": 13767572,
+     "username": "Saiyku",
+     "captain": false
+    },
+    {
+     "user_id": 9803745,
+     "username": "rumii",
+     "captain": false
+    },
+    {
+     "user_id": 11141578,
+     "username": "Emilbus",
+     "captain": false
+    },
+    {
+     "user_id": 15293080,
+     "username": "Yoon My Beloved",
+     "captain": false
+    },
+    {
+     "user_id": 1266102,
+     "username": "shortpotato",
+     "captain": false
+    },
+    {
+     "user_id": 5394938,
+     "username": "Pigssaymoo",
+     "captain": false
+    },
+    {
+     "user_id": 8641416,
+     "username": "Big Z",
+     "captain": false
+    }
+   ]
+  },
+  "Norway": {
+   "country": "Norway",
+   "code": "NO",
+   "captain": 6399568,
+   "players": [
+    {
+     "user_id": 6399568,
+     "username": "YokesPai",
+     "captain": true
+    },
+    {
+     "user_id": 895581,
+     "username": "-GN",
+     "captain": false
+    },
+    {
+     "user_id": 12959983,
+     "username": "antonyw",
+     "captain": false
+    },
+    {
+     "user_id": 10773960,
+     "username": "Jompa Tormann",
+     "captain": false
+    },
+    {
+     "user_id": 8414284,
+     "username": "Markus",
+     "captain": false
+    },
+    {
+     "user_id": 9211924,
+     "username": "Melvr",
+     "captain": false
+    },
+    {
+     "user_id": 10549880,
+     "username": "nindrake",
+     "captain": false
+    },
+    {
+     "user_id": 9414229,
+     "username": "Pinguinzi",
+     "captain": false
+    }
+   ]
+  },
+  "Peru": {
+   "country": "Peru",
+   "code": "PE",
+   "captain": 2291265,
+   "players": [
+    {
+     "user_id": 2291265,
+     "username": "[MG]HatsuneMiku",
+     "captain": true
+    },
+    {
+     "user_id": 10509043,
+     "username": "P r a h",
+     "captain": false
+    },
+    {
+     "user_id": 12728547,
+     "username": "Zuk",
+     "captain": false
+    },
+    {
+     "user_id": 8102140,
+     "username": "Yeva",
+     "captain": false
+    },
+    {
+     "user_id": 7421892,
+     "username": "_momo3o",
+     "captain": false
+    },
+    {
+     "user_id": 11574286,
+     "username": "iamMaFeR",
+     "captain": false
+    },
+    {
+     "user_id": 9037054,
+     "username": "Hasaki",
+     "captain": false
+    },
+    {
+     "user_id": 13684411,
+     "username": "Nkiad",
+     "captain": false
+    }
+   ]
+  },
+  "Philippines": {
+   "country": "Philippines",
+   "code": "PH",
+   "captain": 1492995,
+   "players": [
+    {
+     "user_id": 1492995,
+     "username": "zonelouise",
+     "captain": true
+    },
+    {
+     "user_id": 8640970,
+     "username": "enri",
+     "captain": false
+    },
+    {
+     "user_id": 4734703,
+     "username": "NathanRam1918",
+     "captain": false
+    },
+    {
+     "user_id": 10652837,
+     "username": "Rammu",
+     "captain": false
+    },
+    {
+     "user_id": 7246165,
+     "username": "Kageno",
+     "captain": false
+    },
+    {
+     "user_id": 10807597,
+     "username": "-Ke15",
+     "captain": false
+    },
+    {
+     "user_id": 12040280,
+     "username": "Xyloz",
+     "captain": false
+    },
+    {
+     "user_id": 16702873,
+     "username": "distant_waves",
+     "captain": false
+    }
+   ]
+  },
+  "Poland": {
+   "country": "Poland",
+   "code": "PL",
+   "captain": 12408961,
+   "players": [
+    {
+     "user_id": 12408961,
+     "username": "maliszewski",
+     "captain": true
+    },
+    {
+     "user_id": 6404027,
+     "username": "Bartek22830",
+     "captain": false
+    },
+    {
+     "user_id": 2558286,
+     "username": "Rafis",
+     "captain": false
+    },
+    {
+     "user_id": 3543130,
+     "username": "Michni",
+     "captain": false
+    },
+    {
+     "user_id": 1876565,
+     "username": "Mastasz",
+     "captain": false
+    },
+    {
+     "user_id": 7787629,
+     "username": "ypan",
+     "captain": false
+    },
+    {
+     "user_id": 4981809,
+     "username": "BMG_",
+     "captain": false
+    },
+    {
+     "user_id": 12779141,
+     "username": "gnahus",
+     "captain": false
+    }
+   ]
+  },
+  "Portugal": {
+   "country": "Portugal",
+   "code": "PT",
+   "captain": 799218,
+   "players": [
+    {
+     "user_id": 799218,
+     "username": "Big Yikes",
+     "captain": true
+    },
+    {
+     "user_id": 11610772,
+     "username": "MakiDonalds",
+     "captain": false
+    },
+    {
+     "user_id": 16509171,
+     "username": "uatzap",
+     "captain": false
+    },
+    {
+     "user_id": 7772622,
+     "username": "TamamoLover",
+     "captain": false
+    },
+    {
+     "user_id": 4357340,
+     "username": "Konam",
+     "captain": false
+    },
+    {
+     "user_id": 4430263,
+     "username": "Just2Bad",
+     "captain": false
+    },
+    {
+     "user_id": 3256745,
+     "username": "Netizz",
+     "captain": false
+    },
+    {
+     "user_id": 1052349,
+     "username": "AlfredTheSalmon",
+     "captain": false
+    }
+   ]
+  },
+  "Romania": {
+   "country": "Romania",
+   "code": "RO",
+   "captain": 1473890,
+   "players": [
+    {
+     "user_id": 1473890,
+     "username": "badeu",
+     "captain": true
+    },
+    {
+     "user_id": 4581069,
+     "username": "eternum",
+     "captain": false
+    },
+    {
+     "user_id": 12366071,
+     "username": "SatonoDiamond",
+     "captain": false
+    },
+    {
+     "user_id": 9719351,
+     "username": "Lucrise",
+     "captain": false
+    },
+    {
+     "user_id": 9578404,
+     "username": "roliy",
+     "captain": false
+    },
+    {
+     "user_id": 10778261,
+     "username": "Razei",
+     "captain": false
+    },
+    {
+     "user_id": 6145000,
+     "username": "Kehest",
+     "captain": false
+    },
+    {
+     "user_id": 15995105,
+     "username": "HowlPleb",
+     "captain": false
+    }
+   ]
+  },
+  "Russian Federation": {
+   "country": "Russian Federation",
+   "code": "RU",
+   "captain": 5199332,
+   "players": [
+    {
+     "user_id": 5199332,
+     "username": "Chicony",
+     "captain": true
+    },
+    {
+     "user_id": 5981005,
+     "username": "VACman",
+     "captain": false
+    },
+    {
+     "user_id": 4346274,
+     "username": "Vitya1437",
+     "captain": false
+    },
+    {
+     "user_id": 9961301,
+     "username": "TESTER PIVKA",
+     "captain": false
+    },
+    {
+     "user_id": 11552867,
+     "username": "Welter",
+     "captain": false
+    },
+    {
+     "user_id": 7972980,
+     "username": "-Din-",
+     "captain": false
+    },
+    {
+     "user_id": 9902255,
+     "username": "Apostol",
+     "captain": false
+    },
+    {
+     "user_id": 6524092,
+     "username": "VoProSSoFF",
+     "captain": false
+    }
+   ]
+  },
+  "Singapore": {
+   "country": "Singapore",
+   "code": "SG",
+   "captain": 7537133,
+   "players": [
+    {
+     "user_id": 7537133,
+     "username": "megumic",
+     "captain": true
+    },
+    {
+     "user_id": 5144534,
+     "username": "Dawnwing",
+     "captain": false
+    },
+    {
+     "user_id": 5447609,
+     "username": "Demonical",
+     "captain": false
+    },
+    {
+     "user_id": 11987104,
+     "username": "Eagle5324",
+     "captain": false
+    },
+    {
+     "user_id": 2312106,
+     "username": "GSBlank",
+     "captain": false
+    },
+    {
+     "user_id": 5104320,
+     "username": "SeeL",
+     "captain": false
+    },
+    {
+     "user_id": 5407620,
+     "username": "Tebi",
+     "captain": false
+    },
+    {
+     "user_id": 3215487,
+     "username": "Yellow-",
+     "captain": false
+    }
+   ]
+  },
+  "Slovakia": {
+   "country": "Slovakia",
+   "code": "SK",
+   "captain": 9149213,
+   "players": [
+    {
+     "user_id": 9149213,
+     "username": "Tikef",
+     "captain": true
+    },
+    {
+     "user_id": 1285945,
+     "username": "PeteX",
+     "captain": false
+    },
+    {
+     "user_id": 6149947,
+     "username": "Hranolka",
+     "captain": false
+    },
+    {
+     "user_id": 11383358,
+     "username": "DogeDrxvmik",
+     "captain": false
+    },
+    {
+     "user_id": 12111972,
+     "username": "Plokosko",
+     "captain": false
+    },
+    {
+     "user_id": 5128334,
+     "username": "Deafilamor",
+     "captain": false
+    },
+    {
+     "user_id": 7358639,
+     "username": "Igor156",
+     "captain": false
+    },
+    {
+     "user_id": 14269506,
+     "username": "nevqr",
+     "captain": false
+    }
+   ]
+  },
+  "South Korea": {
+   "country": "South Korea",
+   "code": "KR",
+   "captain": 4585186,
+   "players": [
+    {
+     "user_id": 4585186,
+     "username": "Nopekjk",
+     "captain": true
+    },
+    {
+     "user_id": 11443437,
+     "username": "[Karcher]",
+     "captain": false
+    },
+    {
+     "user_id": 14106450,
+     "username": "worst hr player",
+     "captain": false
+    },
+    {
+     "user_id": 2511839,
+     "username": "Amamya Kokoro",
+     "captain": false
+    },
+    {
+     "user_id": 9052194,
+     "username": "Allegrissimo",
+     "captain": false
+    },
+    {
+     "user_id": 7027766,
+     "username": "Peresia",
+     "captain": false
+    },
+    {
+     "user_id": 7892320,
+     "username": "Zeisen-",
+     "captain": false
+    },
+    {
+     "user_id": 2572468,
+     "username": "Nongsa",
+     "captain": false
+    }
+   ]
+  },
+  "Spain": {
+   "country": "Spain",
+   "code": "ES",
+   "captain": 12296128,
+   "players": [
+    {
+     "user_id": 12296128,
+     "username": "M A N O L O",
+     "captain": true
+    },
+    {
+     "user_id": 12760743,
+     "username": "A N T O N I O",
+     "captain": false
+    },
+    {
+     "user_id": 13962152,
+     "username": "V I C E N T E",
+     "captain": false
+    },
+    {
+     "user_id": 9582556,
+     "username": "NHarmonia",
+     "captain": false
+    },
+    {
+     "user_id": 6216284,
+     "username": "AbejaIvan",
+     "captain": false
+    },
+    {
+     "user_id": 15346564,
+     "username": "Bairechuu",
+     "captain": false
+    },
+    {
+     "user_id": 6735738,
+     "username": "mario bro",
+     "captain": false
+    },
+    {
+     "user_id": 6333166,
+     "username": "AlvaroYL",
+     "captain": false
+    }
+   ]
+  },
+  "Sweden": {
+   "country": "Sweden",
+   "code": "SE",
+   "captain": 2012039,
+   "players": [
+    {
+     "user_id": 2012039,
+     "username": "nautzz",
+     "captain": true
+    },
+    {
+     "user_id": 9405745,
+     "username": "scylla",
+     "captain": false
+    },
+    {
+     "user_id": 9818947,
+     "username": "turbob",
+     "captain": false
+    },
+    {
+     "user_id": 3673083,
+     "username": "Felrion",
+     "captain": false
+    },
+    {
+     "user_id": 8150535,
+     "username": "Fejlan",
+     "captain": false
+    },
+    {
+     "user_id": 7338010,
+     "username": "TOnyrino",
+     "captain": false
+    },
+    {
+     "user_id": 4859699,
+     "username": "[ Blue ]",
+     "captain": false
+    },
+    {
+     "user_id": 10903510,
+     "username": "trumpatino69",
+     "captain": false
+    }
+   ]
+  },
+  "Switzerland": {
+   "country": "Switzerland",
+   "code": "CH",
+   "captain": 7225922,
+   "players": [
+    {
+     "user_id": 7225922,
+     "username": "Baluhga",
+     "captain": true
+    },
+    {
+     "user_id": 13062430,
+     "username": "marcel7",
+     "captain": false
+    },
+    {
+     "user_id": 10316438,
+     "username": "J ]",
+     "captain": false
+    },
+    {
+     "user_id": 7924600,
+     "username": "Sil",
+     "captain": false
+    },
+    {
+     "user_id": 2323137,
+     "username": "Akani",
+     "captain": false
+    },
+    {
+     "user_id": 5783061,
+     "username": "-Spartan",
+     "captain": false
+    },
+    {
+     "user_id": 16829517,
+     "username": "Not very fast",
+     "captain": false
+    },
+    {
+     "user_id": 4025457,
+     "username": "McK",
+     "captain": false
+    }
+   ]
+  },
+  "Taiwan": {
+   "country": "Taiwan",
+   "code": "TW",
+   "captain": 2537924,
+   "players": [
+    {
+     "user_id": 2537924,
+     "username": "DazzLE_Wind",
+     "captain": true
+    },
+    {
+     "user_id": 1860489,
+     "username": "_Shield",
+     "captain": false
+    },
+    {
+     "user_id": 3517706,
+     "username": "[ Zane ]",
+     "captain": false
+    },
+    {
+     "user_id": 959763,
+     "username": "Flask",
+     "captain": false
+    },
+    {
+     "user_id": 5155973,
+     "username": "Rizer",
+     "captain": false
+    },
+    {
+     "user_id": 10613549,
+     "username": "Shirosora",
+     "captain": false
+    },
+    {
+     "user_id": 4519494,
+     "username": "Spinesnight",
+     "captain": false
+    },
+    {
+     "user_id": 8660293,
+     "username": "willy0214",
+     "captain": false
+    }
+   ]
+  },
+  "Thailand": {
+   "country": "Thailand",
+   "code": "TH",
+   "captain": 1427407,
+   "players": [
+    {
+     "user_id": 1427407,
+     "username": "- Phantasma -",
+     "captain": true
+    },
+    {
+     "user_id": 7280590,
+     "username": "InBefore",
+     "captain": false
+    },
+    {
+     "user_id": 4782236,
+     "username": "ithi",
+     "captain": false
+    },
+    {
+     "user_id": 9723127,
+     "username": "ChaiPhukChep",
+     "captain": false
+    },
+    {
+     "user_id": 3504692,
+     "username": "Chorus",
+     "captain": false
+    },
+    {
+     "user_id": 12147277,
+     "username": "-Kedama",
+     "captain": false
+    },
+    {
+     "user_id": 9389213,
+     "username": "minecrafter",
+     "captain": false
+    },
+    {
+     "user_id": 3394696,
+     "username": "Salvotore",
+     "captain": false
+    }
+   ]
+  },
+  "Turkey": {
+   "country": "Turkey",
+   "code": "TR",
+   "captain": 5642779,
+   "players": [
+    {
+     "user_id": 5642779,
+     "username": "heyronii",
+     "captain": true
+    },
+    {
+     "user_id": 6093148,
+     "username": "Shinkiro",
+     "captain": false
+    },
+    {
+     "user_id": 9321674,
+     "username": "Orkay",
+     "captain": false
+    },
+    {
+     "user_id": 9256771,
+     "username": "Gilraen",
+     "captain": false
+    },
+    {
+     "user_id": 6612642,
+     "username": "Mikatsu",
+     "captain": false
+    },
+    {
+     "user_id": 13596160,
+     "username": "gheanfoil",
+     "captain": false
+    },
+    {
+     "user_id": 14958380,
+     "username": "Clutchx",
+     "captain": false
+    },
+    {
+     "user_id": 11236262,
+     "username": "Zeforex",
+     "captain": false
+    }
+   ]
+  },
+  "Ukraine": {
+   "country": "Ukraine",
+   "code": "UA",
+   "captain": 9920144,
+   "players": [
+    {
+     "user_id": 9920144,
+     "username": "Kryterion",
+     "captain": true
+    },
+    {
+     "user_id": 10073635,
+     "username": "dench",
+     "captain": false
+    },
+    {
+     "user_id": 7587763,
+     "username": "DJ VAC",
+     "captain": false
+    },
+    {
+     "user_id": 11794209,
+     "username": "POMAH",
+     "captain": false
+    },
+    {
+     "user_id": 9830628,
+     "username": "gusniki",
+     "captain": false
+    },
+    {
+     "user_id": 11653711,
+     "username": "1Max",
+     "captain": false
+    },
+    {
+     "user_id": 13705417,
+     "username": "RafGPio",
+     "captain": false
+    },
+    {
+     "user_id": 11078815,
+     "username": "CRIMEA",
+     "captain": false
+    }
+   ]
+  },
+  "United Kingdom": {
+   "country": "United Kingdom",
+   "code": "GB",
+   "captain": 11042418,
+   "players": [
+    {
+     "user_id": 11042418,
+     "username": "lystia",
+     "captain": true
+    },
+    {
+     "user_id": 6778877,
+     "username": "bloo",
+     "captain": false
+    },
+    {
+     "user_id": 10077431,
+     "username": "Plasma",
+     "captain": false
+    },
+    {
+     "user_id": 5218178,
+     "username": "Malteser",
+     "captain": false
+    },
+    {
+     "user_id": 7627844,
+     "username": "Mahmood",
+     "captain": false
+    },
+    {
+     "user_id": 11592896,
+     "username": "rudj",
+     "captain": false
+    },
+    {
+     "user_id": 7959222,
+     "username": "majoreh",
+     "captain": false
+    },
+    {
+     "user_id": 7010761,
+     "username": "Kingling",
+     "captain": false
+    }
+   ]
+  },
+  "United States": {
+   "country": "United States",
+   "code": "US",
+   "captain": 4908650,
+   "players": [
+    {
+     "user_id": 4908650,
+     "username": "im a fancy lad",
+     "captain": true
+    },
+    {
+     "user_id": 7512553,
+     "username": "Utami",
+     "captain": false
+    },
+    {
+     "user_id": 7075211,
+     "username": "tekkito",
+     "captain": false
+    },
+    {
+     "user_id": 7813296,
+     "username": "Rektygon",
+     "captain": false
+    },
+    {
+     "user_id": 4852013,
+     "username": "Monko2k",
+     "captain": false
+    },
+    {
+     "user_id": 4830687,
+     "username": "BoshyMan741",
+     "captain": false
+    },
+    {
+     "user_id": 8198848,
+     "username": "Sawada",
+     "captain": false
+    },
+    {
+     "user_id": 5645231,
+     "username": "Decaten",
+     "captain": false
+    }
+   ]
+  },
+  "Uruguay": {
+   "country": "Uruguay",
+   "code": "UY",
+   "captain": 6159669,
+   "players": [
+    {
+     "user_id": 6159669,
+     "username": "daanit",
+     "captain": true
+    },
+    {
+     "user_id": 12264918,
+     "username": "El Milanga",
+     "captain": false
+    },
+    {
+     "user_id": 6942259,
+     "username": "Rebo",
+     "captain": false
+    },
+    {
+     "user_id": 6407282,
+     "username": "Kazuki K",
+     "captain": false
+    },
+    {
+     "user_id": 5522789,
+     "username": "Athenai",
+     "captain": false
+    },
+    {
+     "user_id": 5382216,
+     "username": "Shikke",
+     "captain": false
+    },
+    {
+     "user_id": 11113213,
+     "username": "Melxdy",
+     "captain": false
+    },
+    {
+     "user_id": 5243536,
+     "username": "etterna in osu",
+     "captain": false
+    }
+   ]
+  },
+  "Vietnam": {
+   "country": "Vietnam",
+   "code": "VN",
+   "captain": 8006029,
+   "players": [
+    {
+     "user_id": 8006029,
+     "username": "realshin",
+     "captain": true
+    },
+    {
+     "user_id": 11021073,
+     "username": "[sin]",
+     "captain": false
+    },
+    {
+     "user_id": 14953642,
+     "username": "Phoeni_",
+     "captain": false
+    },
+    {
+     "user_id": 14977562,
+     "username": "mizumi_a",
+     "captain": false
+    },
+    {
+     "user_id": 8431549,
+     "username": "walle",
+     "captain": false
+    },
+    {
+     "user_id": 9256803,
+     "username": "waifaii",
+     "captain": false
+    },
+    {
+     "user_id": 3999831,
+     "username": "_ Freedom _",
+     "captain": false
+    },
+    {
+     "user_id": 4039647,
+     "username": "SkyArrow",
+     "captain": false
+    }
+   ]
+  }
+ }
+}

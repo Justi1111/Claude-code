@@ -1,4 +1,5 @@
 """Download all lobbies (with pagination) for match ids found in data/tournaments/<year>.json. Usage: fetch_lobbies.py [years...]"""
+import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import sys, json, os
 from common import *
 def fetch_lobby(mid):

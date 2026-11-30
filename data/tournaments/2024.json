@@ -1,0 +1,1951 @@
+{
+ "year": "2024",
+ "source": "https://osu.ppy.sh/wiki/en/Tournaments/OWC/2024",
+ "schedule": [
+  {
+   "event": "Registration phase",
+   "when": "2024-09-26 (13:00 UTC)/2024-10-10 (23:59 UTC)"
+  },
+  {
+   "event": "Qualifier showcase",
+   "when": "2024-10-20 (18:00 UTC)"
+  },
+  {
+   "event": "Qualifier stage",
+   "when": "2024-10-26/2024-10-27"
+  },
+  {
+   "event": "Round of 32",
+   "when": "2024-11-02/2024-11-03"
+  },
+  {
+   "event": "Round of 16",
+   "when": "2024-11-09/2024-11-10"
+  },
+  {
+   "event": "Quarterfinals",
+   "when": "2024-11-16/2024-11-17"
+  },
+  {
+   "event": "Semifinals",
+   "when": "2024-11-23/2024-11-24"
+  },
+  {
+   "event": "Finals",
+   "when": "2024-11-30/2024-12-01"
+  },
+  {
+   "event": "Grand Finals",
+   "when": "2024-12-07/2024-12-08"
+  }
+ ],
+ "stages": [
+  "Round of 32",
+  "Round of 16",
+  "Quarterfinals",
+  "Semifinals",
+  "Finals",
+  "Grand Finals"
+ ],
+ "teams": {
+  "Argentina": {
+   "code": "AR",
+   "seed": 29,
+   "placement": null
+  },
+  "Australia": {
+   "code": "AU",
+   "seed": 2,
+   "placement": null
+  },
+  "Austria": {
+   "code": "AT",
+   "seed": 31,
+   "placement": null
+  },
+  "Belarus": {
+   "code": "BY",
+   "seed": 32,
+   "placement": null
+  },
+  "Belgium": {
+   "code": "BE",
+   "seed": 41,
+   "placement": null
+  },
+  "Bosnia and Herzegovina": {
+   "code": "BA",
+   "seed": 65,
+   "placement": null
+  },
+  "Brazil": {
+   "code": "BR",
+   "seed": 17,
+   "placement": null
+  },
+  "Bulgaria": {
+   "code": "BG",
+   "seed": 53,
+   "placement": null
+  },
+  "Cambodia": {
+   "code": "KH",
+   "seed": 59,
+   "placement": null
+  },
+  "Canada": {
+   "code": "CA",
+   "seed": 6,
+   "placement": null
+  },
+  "Chile": {
+   "code": "CL",
+   "seed": 7,
+   "placement": null
+  },
+  "China": {
+   "code": "CN",
+   "seed": 13,
+   "placement": null
+  },
+  "Colombia": {
+   "code": "CO",
+   "seed": 38,
+   "placement": null
+  },
+  "Croatia": {
+   "code": "HR",
+   "seed": 62,
+   "placement": null
+  },
+  "Czechia": {
+   "code": "CZ",
+   "seed": 51,
+   "placement": null
+  },
+  "Denmark": {
+   "code": "DK",
+   "seed": 39,
+   "placement": null
+  },
+  "Dominican Republic": {
+   "code": "DO",
+   "seed": 54,
+   "placement": null
+  },
+  "Estonia": {
+   "code": "EE",
+   "seed": 48,
+   "placement": null
+  },
+  "Finland": {
+   "code": "FI",
+   "seed": 23,
+   "placement": null
+  },
+  "France": {
+   "code": "FR",
+   "seed": 14,
+   "placement": null
+  },
+  "Georgia": {
+   "code": "GE",
+   "seed": 64,
+   "placement": null
+  },
+  "Germany": {
+   "code": "DE",
+   "seed": 5,
+   "placement": null
+  },
+  "Greece": {
+   "code": "GR",
+   "seed": 46,
+   "placement": null
+  },
+  "Hong Kong": {
+   "code": "HK",
+   "seed": 8,
+   "placement": null
+  },
+  "Hungary": {
+   "code": "HU",
+   "seed": 40,
+   "placement": null
+  },
+  "India": {
+   "code": "IN",
+   "seed": 52,
+   "placement": null
+  },
+  "Indonesia": {
+   "code": "ID",
+   "seed": 18,
+   "placement": null
+  },
+  "Ireland": {
+   "code": "IE",
+   "seed": 61,
+   "placement": null
+  },
+  "Israel": {
+   "code": "IL",
+   "seed": 43,
+   "placement": null
+  },
+  "Italy": {
+   "code": "IT",
+   "seed": 35,
+   "placement": null
+  },
+  "Japan": {
+   "code": "JP",
+   "seed": 20,
+   "placement": null
+  },
+  "Kazakhstan": {
+   "code": "KZ",
+   "seed": 27,
+   "placement": null
+  },
+  "Latvia": {
+   "code": "LV",
+   "seed": 42,
+   "placement": null
+  },
+  "Lithuania": {
+   "code": "LT",
+   "seed": 47,
+   "placement": null
+  },
+  "Macau": {
+   "code": "MO",
+   "seed": 63,
+   "placement": null
+  },
+  "Malaysia": {
+   "code": "MY",
+   "seed": 24,
+   "placement": null
+  },
+  "Mexico": {
+   "code": "MX",
+   "seed": 34,
+   "placement": null
+  },
+  "Mongolia": {
+   "code": "MN",
+   "seed": 58,
+   "placement": null
+  },
+  "Netherlands": {
+   "code": "NL",
+   "seed": 37,
+   "placement": null
+  },
+  "New Zealand": {
+   "code": "NZ",
+   "seed": 44,
+   "placement": null
+  },
+  "Norway": {
+   "code": "NO",
+   "seed": 12,
+   "placement": null
+  },
+  "Panama": {
+   "code": "PA",
+   "seed": 49,
+   "placement": null
+  },
+  "Peru": {
+   "code": "PE",
+   "seed": 30,
+   "placement": null
+  },
+  "Philippines": {
+   "code": "PH",
+   "seed": 9,
+   "placement": null
+  },
+  "Poland": {
+   "code": "PL",
+   "seed": 11,
+   "placement": null
+  },
+  "Portugal": {
+   "code": "PT",
+   "seed": 45,
+   "placement": null
+  },
+  "Romania": {
+   "code": "RO",
+   "seed": 16,
+   "placement": null
+  },
+  "Russian Federation": {
+   "code": "RU",
+   "seed": 4,
+   "placement": null
+  },
+  "Serbia": {
+   "code": "RS",
+   "seed": 56,
+   "placement": null
+  },
+  "Singapore": {
+   "code": "SG",
+   "seed": 28,
+   "placement": null
+  },
+  "Slovakia": {
+   "code": "SK",
+   "seed": 57,
+   "placement": null
+  },
+  "Slovenia": {
+   "code": "SI",
+   "seed": 60,
+   "placement": null
+  },
+  "South Korea": {
+   "code": "KR",
+   "seed": 1,
+   "placement": null
+  },
+  "Spain": {
+   "code": "ES",
+   "seed": 26,
+   "placement": null
+  },
+  "Sweden": {
+   "code": "SE",
+   "seed": 15,
+   "placement": null
+  },
+  "Switzerland": {
+   "code": "CH",
+   "seed": 55,
+   "placement": null
+  },
+  "Taiwan": {
+   "code": "TW",
+   "seed": 25,
+   "placement": null
+  },
+  "Thailand": {
+   "code": "TH",
+   "seed": 21,
+   "placement": null
+  },
+  "Türkiye": {
+   "code": "TR",
+   "seed": 19,
+   "placement": null
+  },
+  "Ukraine": {
+   "code": "UA",
+   "seed": 22,
+   "placement": null
+  },
+  "United Arab Emirates": {
+   "code": "AE",
+   "seed": 50,
+   "placement": null
+  },
+  "United Kingdom": {
+   "code": "GB",
+   "seed": 10,
+   "placement": null
+  },
+  "United States": {
+   "code": "US",
+   "seed": 3,
+   "placement": null
+  },
+  "Uruguay": {
+   "code": "UY",
+   "seed": 33,
+   "placement": null
+  },
+  "Vietnam": {
+   "code": "VN",
+   "seed": 36,
+   "placement": null
+  }
+ },
+ "matches": [
+  {
+   "match_id": 116420454,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Grand Finals",
+   "team_a": "United States",
+   "team_b": "Australia",
+   "code_a": "US",
+   "code_b": "AU",
+   "score_a": 7,
+   "score_b": 6,
+   "winner": "United States",
+   "date": "2024-12-07",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116420454"
+  },
+  {
+   "match_id": 116426841,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Grand Finals",
+   "team_a": "BLEM",
+   "team_b": "BAZM",
+   "code_a": "",
+   "code_b": "",
+   "score_a": 7,
+   "score_b": 7,
+   "winner": null,
+   "date": "2024-12-07",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116426841"
+  },
+  {
+   "match_id": 116432947,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Grand Finals",
+   "team_a": "South Korea",
+   "team_b": "United States",
+   "code_a": "KR",
+   "code_b": "US",
+   "score_a": 7,
+   "score_b": 4,
+   "winner": "South Korea",
+   "date": "2024-12-08",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116432947"
+  },
+  {
+   "match_id": 116353913,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Finals",
+   "team_a": "Australia",
+   "team_b": "Russian Federation",
+   "code_a": "AU",
+   "code_b": "RU",
+   "score_a": 7,
+   "score_b": 2,
+   "winner": "Australia",
+   "date": "2024-11-30",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116353913"
+  },
+  {
+   "match_id": 116354840,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Finals",
+   "team_a": "Germany",
+   "team_b": "United Kingdom",
+   "code_a": "DE",
+   "code_b": "GB",
+   "score_a": 7,
+   "score_b": 3,
+   "winner": "Germany",
+   "date": "2024-11-30",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116354840"
+  },
+  {
+   "match_id": 116356473,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Finals",
+   "team_a": "All-stars Red",
+   "team_b": "All-stars Blue",
+   "code_a": "",
+   "code_b": "",
+   "score_a": 7,
+   "score_b": 7,
+   "winner": null,
+   "date": "2024-11-30",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116356473"
+  },
+  {
+   "match_id": 116363241,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Finals",
+   "team_a": "South Korea",
+   "team_b": "United States",
+   "code_a": "KR",
+   "code_b": "US",
+   "score_a": 7,
+   "score_b": 5,
+   "winner": "South Korea",
+   "date": "2024-12-01",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116363241"
+  },
+  {
+   "match_id": 116366892,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Finals",
+   "team_a": "Australia",
+   "team_b": "Germany",
+   "code_a": "AU",
+   "code_b": "DE",
+   "score_a": 7,
+   "score_b": 3,
+   "winner": "Australia",
+   "date": "2024-12-01",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116366892"
+  },
+  {
+   "match_id": 116281820,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Semifinals",
+   "team_a": "United Kingdom",
+   "team_b": "Philippines",
+   "code_a": "GB",
+   "code_b": "PH",
+   "score_a": 6,
+   "score_b": 4,
+   "winner": "United Kingdom",
+   "date": "2024-11-23",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116281820"
+  },
+  {
+   "match_id": 116282787,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Semifinals",
+   "team_a": "Russian Federation",
+   "team_b": "Poland",
+   "code_a": "RU",
+   "code_b": "PL",
+   "score_a": 6,
+   "score_b": 1,
+   "winner": "Russian Federation",
+   "date": "2024-11-23",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116282787"
+  },
+  {
+   "match_id": 116283430,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Semifinals",
+   "team_a": "Canada",
+   "team_b": "China",
+   "code_a": "CA",
+   "code_b": "CN",
+   "score_a": 6,
+   "score_b": 5,
+   "winner": "Canada",
+   "date": "2024-11-23",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116283430"
+  },
+  {
+   "match_id": 116289775,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Semifinals",
+   "team_a": "AZZA",
+   "team_b": "BLEM",
+   "code_a": "",
+   "code_b": "",
+   "score_a": 6,
+   "score_b": 5,
+   "winner": "AZZA",
+   "date": "2024-11-24",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116289775"
+  },
+  {
+   "match_id": 116290548,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Semifinals",
+   "team_a": "Australia",
+   "team_b": "United States",
+   "code_a": "AU",
+   "code_b": "US",
+   "score_a": 4,
+   "score_b": 6,
+   "winner": "United States",
+   "date": "2024-11-24",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116290548"
+  },
+  {
+   "match_id": 116294240,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Semifinals",
+   "team_a": "South Korea",
+   "team_b": "Germany",
+   "code_a": "KR",
+   "code_b": "DE",
+   "score_a": 6,
+   "score_b": 0,
+   "winner": "South Korea",
+   "date": "2024-11-24",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116294240"
+  },
+  {
+   "match_id": 116294921,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Semifinals",
+   "team_a": "Hong Kong",
+   "team_b": "Chile",
+   "code_a": "HK",
+   "code_b": "CL",
+   "score_a": 3,
+   "score_b": 6,
+   "winner": "Chile",
+   "date": "2024-11-24",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116294921"
+  },
+  {
+   "match_id": 116295712,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Semifinals",
+   "team_a": "Russian Federation",
+   "team_b": "Chile",
+   "code_a": "RU",
+   "code_b": "CL",
+   "score_a": 6,
+   "score_b": 2,
+   "winner": "Russian Federation",
+   "date": "2024-11-24",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116295712"
+  },
+  {
+   "match_id": 116296356,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Semifinals",
+   "team_a": "Canada",
+   "team_b": "United Kingdom",
+   "code_a": "CA",
+   "code_b": "GB",
+   "score_a": 5,
+   "score_b": 6,
+   "winner": "United Kingdom",
+   "date": "2024-11-24",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116296356"
+  },
+  {
+   "match_id": 116203703,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Chile",
+   "team_b": "Japan",
+   "code_a": "CL",
+   "code_b": "JP",
+   "score_a": 6,
+   "score_b": 2,
+   "winner": "Chile",
+   "date": "2024-11-16",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116203703"
+  },
+  {
+   "match_id": 116207001,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Australia",
+   "team_b": "United Kingdom",
+   "code_a": "AU",
+   "code_b": "GB",
+   "score_a": 6,
+   "score_b": 1,
+   "winner": "Australia",
+   "date": "2024-11-16",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116207001"
+  },
+  {
+   "match_id": 116207602,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Philippines",
+   "team_b": "France",
+   "code_a": "PH",
+   "code_b": "FR",
+   "score_a": 6,
+   "score_b": 3,
+   "winner": "Philippines",
+   "date": "2024-11-16",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116207602"
+  },
+  {
+   "match_id": 116207550,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "South Korea",
+   "team_b": "Hong Kong",
+   "code_a": "KR",
+   "code_b": "HK",
+   "score_a": 6,
+   "score_b": 0,
+   "winner": "South Korea",
+   "date": "2024-11-16",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116207550"
+  },
+  {
+   "match_id": 116208396,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Norway",
+   "team_b": "Indonesia",
+   "code_a": "NO",
+   "code_b": "ID",
+   "score_a": 6,
+   "score_b": 1,
+   "winner": "Norway",
+   "date": "2024-11-16",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116208396"
+  },
+  {
+   "match_id": 116208371,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Türkiye",
+   "team_b": "Taiwan",
+   "code_a": "TR",
+   "code_b": "TW",
+   "score_a": 6,
+   "score_b": 0,
+   "winner": "Türkiye",
+   "date": "2024-11-16",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116208371"
+  },
+  {
+   "match_id": 116209164,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "China",
+   "team_b": "Finland",
+   "code_a": "CN",
+   "code_b": "FI",
+   "score_a": 6,
+   "score_b": 1,
+   "winner": "China",
+   "date": "2024-11-16",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116209164"
+  },
+  {
+   "match_id": 116209944,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Sweden",
+   "team_b": "Thailand",
+   "code_a": "SE",
+   "code_b": "TH",
+   "score_a": 6,
+   "score_b": 1,
+   "winner": "Sweden",
+   "date": "2024-11-16",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116209944"
+  },
+  {
+   "match_id": 116210727,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Brazil",
+   "team_b": "Ukraine",
+   "code_a": "BR",
+   "code_b": "UA",
+   "score_a": 1,
+   "score_b": 6,
+   "winner": "Ukraine",
+   "date": "2024-11-16",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116210727"
+  },
+  {
+   "match_id": 116211493,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Poland",
+   "team_b": "Romania",
+   "code_a": "PL",
+   "code_b": "RO",
+   "score_a": 6,
+   "score_b": 0,
+   "winner": "Poland",
+   "date": "2024-11-16",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116211493"
+  },
+  {
+   "match_id": 116213181,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Chile",
+   "team_b": "Sweden",
+   "code_a": "CL",
+   "code_b": "SE",
+   "score_a": 6,
+   "score_b": 1,
+   "winner": "Chile",
+   "date": "2024-11-16",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116213181"
+  },
+  {
+   "match_id": 116222613,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Philippines",
+   "team_b": "Ukraine",
+   "code_a": "PH",
+   "code_b": "UA",
+   "score_a": 6,
+   "score_b": 5,
+   "winner": "Philippines",
+   "date": "2024-11-17",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116222613"
+  },
+  {
+   "match_id": 116222644,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Norway",
+   "team_b": "China",
+   "code_a": "NO",
+   "code_b": "CN",
+   "score_a": 0,
+   "score_b": 6,
+   "winner": "China",
+   "date": "2024-11-17",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116222644"
+  },
+  {
+   "match_id": 116222608,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Russian Federation",
+   "team_b": "Germany",
+   "code_a": "RU",
+   "code_b": "DE",
+   "score_a": 3,
+   "score_b": 6,
+   "winner": "Germany",
+   "date": "2024-11-17",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116222608"
+  },
+  {
+   "match_id": 116223265,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "Poland",
+   "team_b": "Türkiye",
+   "code_a": "PL",
+   "code_b": "TR",
+   "score_a": 6,
+   "score_b": 0,
+   "winner": "Poland",
+   "date": "2024-11-17",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116223265"
+  },
+  {
+   "match_id": 116226211,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Quarterfinals",
+   "team_a": "United States",
+   "team_b": "Canada",
+   "code_a": "US",
+   "code_b": "CA",
+   "score_a": 6,
+   "score_b": 2,
+   "winner": "United States",
+   "date": "2024-11-17",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116226211"
+  },
+  {
+   "match_id": 116127633,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Australia",
+   "team_b": "Sweden",
+   "code_a": "AU",
+   "code_b": "SE",
+   "score_a": 5,
+   "score_b": 0,
+   "winner": "Australia",
+   "date": "2024-11-09",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116127633"
+  },
+  {
+   "match_id": 116131752,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Germany",
+   "team_b": "Norway",
+   "code_a": "DE",
+   "code_b": "NO",
+   "score_a": 5,
+   "score_b": 2,
+   "winner": "Germany",
+   "date": "2024-11-09",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116131752"
+  },
+  {
+   "match_id": 116132554,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Austria",
+   "team_b": "Indonesia",
+   "code_a": "AT",
+   "code_b": "ID",
+   "score_a": 1,
+   "score_b": 5,
+   "winner": "Indonesia",
+   "date": "2024-11-09",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116132554"
+  },
+  {
+   "match_id": 116132552,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "South Korea",
+   "team_b": "Brazil",
+   "code_a": "KR",
+   "code_b": "BR",
+   "score_a": 5,
+   "score_b": 0,
+   "winner": "South Korea",
+   "date": "2024-11-09",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116132552"
+  },
+  {
+   "match_id": 116132503,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Hong Kong",
+   "team_b": "Philippines",
+   "code_a": "HK",
+   "code_b": "PH",
+   "score_a": 5,
+   "score_b": 1,
+   "winner": "Hong Kong",
+   "date": "2024-11-09",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116132503"
+  },
+  {
+   "match_id": 116133324,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Belarus",
+   "team_b": "Romania",
+   "code_a": "BY",
+   "code_b": "RO",
+   "score_a": 0,
+   "score_b": 5,
+   "winner": "Romania",
+   "date": "2024-11-09",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116133324"
+  },
+  {
+   "match_id": 116133396,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Russian Federation",
+   "team_b": "China",
+   "code_a": "RU",
+   "code_b": "CN",
+   "score_a": 5,
+   "score_b": 4,
+   "winner": "Russian Federation",
+   "date": "2024-11-09",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116133396"
+  },
+  {
+   "match_id": 116134127,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Kazakhstan",
+   "team_b": "Ukraine",
+   "code_a": "KZ",
+   "code_b": "UA",
+   "score_a": 1,
+   "score_b": 5,
+   "winner": "Ukraine",
+   "date": "2024-11-09",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116134127"
+  },
+  {
+   "match_id": 116146490,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Taiwan",
+   "team_b": "Malaysia",
+   "code_a": "TW",
+   "code_b": "MY",
+   "score_a": 5,
+   "score_b": 3,
+   "winner": "Taiwan",
+   "date": "2024-11-10",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116146490"
+  },
+  {
+   "match_id": 116146598,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Argentina",
+   "team_b": "Japan",
+   "code_a": "AR",
+   "code_b": "JP",
+   "score_a": 1,
+   "score_b": 5,
+   "winner": "Japan",
+   "date": "2024-11-10",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116146598"
+  },
+  {
+   "match_id": 116146589,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Singapore",
+   "team_b": "Thailand",
+   "code_a": "SG",
+   "code_b": "TH",
+   "score_a": 2,
+   "score_b": 5,
+   "winner": "Thailand",
+   "date": "2024-11-10",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116146589"
+  },
+  {
+   "match_id": 116147369,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Canada",
+   "team_b": "Poland",
+   "code_a": "CA",
+   "code_b": "PL",
+   "score_a": 5,
+   "score_b": 1,
+   "winner": "Canada",
+   "date": "2024-11-10",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116147369"
+  },
+  {
+   "match_id": 116148023,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Spain",
+   "team_b": "Finland",
+   "code_a": "ES",
+   "code_b": "FI",
+   "score_a": 4,
+   "score_b": 5,
+   "winner": "Finland",
+   "date": "2024-11-10",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116148023"
+  },
+  {
+   "match_id": 116149416,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Peru",
+   "team_b": "France",
+   "code_a": "PE",
+   "code_b": "FR",
+   "score_a": 2,
+   "score_b": 5,
+   "winner": "France",
+   "date": "2024-11-10",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116149416"
+  },
+  {
+   "match_id": 116149410,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "Chile",
+   "team_b": "United Kingdom",
+   "code_a": "CL",
+   "code_b": "GB",
+   "score_a": 3,
+   "score_b": 5,
+   "winner": "United Kingdom",
+   "date": "2024-11-10",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116149410"
+  },
+  {
+   "match_id": 116149425,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 16",
+   "team_a": "United States",
+   "team_b": "Türkiye",
+   "code_a": "US",
+   "code_b": "TR",
+   "score_a": 5,
+   "score_b": 0,
+   "winner": "United States",
+   "date": "2024-11-10",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116149425"
+  },
+  {
+   "match_id": 116057233,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "Hong Kong",
+   "team_b": "Taiwan",
+   "code_a": "HK",
+   "code_b": "TW",
+   "score_a": 5,
+   "score_b": 2,
+   "winner": "Hong Kong",
+   "date": "2024-11-02",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116057233"
+  },
+  {
+   "match_id": 116057910,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "South Korea",
+   "team_b": "Belarus",
+   "code_a": "KR",
+   "code_b": "BY",
+   "score_a": 5,
+   "score_b": 0,
+   "winner": "South Korea",
+   "date": "2024-11-02",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116057910"
+  },
+  {
+   "match_id": 116057902,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "Philippines",
+   "team_b": "Malaysia",
+   "code_a": "PH",
+   "code_b": "MY",
+   "score_a": 5,
+   "score_b": 2,
+   "winner": "Philippines",
+   "date": "2024-11-02",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116057902"
+  },
+  {
+   "match_id": 116058022,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "Germany",
+   "team_b": "Singapore",
+   "code_a": "DE",
+   "code_b": "SG",
+   "score_a": 5,
+   "score_b": 1,
+   "winner": "Germany",
+   "date": "2024-11-02",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116058022"
+  },
+  {
+   "match_id": 116058622,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "China",
+   "team_b": "Japan",
+   "code_a": "CN",
+   "code_b": "JP",
+   "score_a": 5,
+   "score_b": 3,
+   "winner": "China",
+   "date": "2024-11-02",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116058622"
+  },
+  {
+   "match_id": 116058626,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "Norway",
+   "team_b": "Thailand",
+   "code_a": "NO",
+   "code_b": "TH",
+   "score_a": 5,
+   "score_b": 2,
+   "winner": "Norway",
+   "date": "2024-11-02",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116058626"
+  },
+  {
+   "match_id": 116060150,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "Canada",
+   "team_b": "Kazakhstan",
+   "code_a": "CA",
+   "code_b": "KZ",
+   "score_a": 5,
+   "score_b": 0,
+   "winner": "Canada",
+   "date": "2024-11-02",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116060150"
+  },
+  {
+   "match_id": 116060941,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "Romania",
+   "team_b": "Brazil",
+   "code_a": "RO",
+   "code_b": "BR",
+   "score_a": 3,
+   "score_b": 5,
+   "winner": "Brazil",
+   "date": "2024-11-02",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116060941"
+  },
+  {
+   "match_id": 116061001,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "Poland",
+   "team_b": "Ukraine",
+   "code_a": "PL",
+   "code_b": "UA",
+   "score_a": 5,
+   "score_b": 0,
+   "winner": "Poland",
+   "date": "2024-11-02",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116061001"
+  },
+  {
+   "match_id": 116069060,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "Australia",
+   "team_b": "Austria",
+   "code_a": "AU",
+   "code_b": "AT",
+   "score_a": 5,
+   "score_b": 0,
+   "winner": "Australia",
+   "date": "2024-11-03",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116069060"
+  },
+  {
+   "match_id": 116069498,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "Sweden",
+   "team_b": "Indonesia",
+   "code_a": "SE",
+   "code_b": "ID",
+   "score_a": 5,
+   "score_b": 4,
+   "winner": "Sweden",
+   "date": "2024-11-03",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116069498"
+  },
+  {
+   "match_id": 116072105,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "United Kingdom",
+   "team_b": "Finland",
+   "code_a": "GB",
+   "code_b": "FI",
+   "score_a": 5,
+   "score_b": 0,
+   "winner": "United Kingdom",
+   "date": "2024-11-03",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116072105"
+  },
+  {
+   "match_id": 116072808,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "Russian Federation",
+   "team_b": "Argentina",
+   "code_a": "RU",
+   "code_b": "AR",
+   "score_a": 5,
+   "score_b": 0,
+   "winner": "Russian Federation",
+   "date": "2024-11-03",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116072808"
+  },
+  {
+   "match_id": 116073437,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "France",
+   "team_b": "Turkey",
+   "code_a": "FR",
+   "code_b": "TR",
+   "score_a": 2,
+   "score_b": 5,
+   "winner": "Turkey",
+   "date": "2024-11-03",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116073437"
+  },
+  {
+   "match_id": 116074145,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "Chile",
+   "team_b": "Spain",
+   "code_a": "CL",
+   "code_b": "ES",
+   "score_a": 5,
+   "score_b": 2,
+   "winner": "Chile",
+   "date": "2024-11-03",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116074145"
+  },
+  {
+   "match_id": 116074138,
+   "extra_lobby_ids": [],
+   "bracket_id": null,
+   "stage": "Round of 32",
+   "team_a": "United States",
+   "team_b": "Peru",
+   "code_a": "US",
+   "code_b": "PE",
+   "score_a": 5,
+   "score_b": 0,
+   "winner": "United States",
+   "date": "2024-11-03",
+   "showmatch": false,
+   "lobby_url": "https://osu.ppy.sh/community/matches/116074138"
+  }
+ ],
+ "qualifier_lobbies": [
+  {
+   "team": "South Korea",
+   "seed": 1,
+   "metrics": {
+    "%MAX sum": 10.4,
+    "avg. score": 3579393.0
+   }
+  },
+  {
+   "team": "Australia",
+   "seed": 2,
+   "metrics": {
+    "%MAX sum": 10.007,
+    "avg. score": 3486490.0
+   }
+  },
+  {
+   "team": "United States",
+   "seed": 3,
+   "metrics": {
+    "%MAX sum": 9.92,
+    "avg. score": 3426466.0
+   }
+  },
+  {
+   "team": "Russian Federation",
+   "seed": 4,
+   "metrics": {
+    "%MAX sum": 9.035,
+    "avg. score": 3153062.0
+   }
+  },
+  {
+   "team": "Germany",
+   "seed": 5,
+   "metrics": {
+    "%MAX sum": 8.884,
+    "avg. score": 3067609.0
+   }
+  },
+  {
+   "team": "Canada",
+   "seed": 6,
+   "metrics": {
+    "%MAX sum": 8.854,
+    "avg. score": 3049306.0
+   }
+  },
+  {
+   "team": "Chile",
+   "seed": 7,
+   "metrics": {
+    "%MAX sum": 8.788,
+    "avg. score": 3057784.0
+   }
+  },
+  {
+   "team": "Hong Kong",
+   "seed": 8,
+   "metrics": {
+    "%MAX sum": 8.21,
+    "avg. score": 2828752.0
+   }
+  },
+  {
+   "team": "Philippines",
+   "seed": 9,
+   "metrics": {
+    "%MAX sum": 7.902,
+    "avg. score": 2735563.0
+   }
+  },
+  {
+   "team": "United Kingdom",
+   "seed": 10,
+   "metrics": {
+    "%MAX sum": 7.858,
+    "avg. score": 2713714.0
+   }
+  },
+  {
+   "team": "Poland",
+   "seed": 11,
+   "metrics": {
+    "%MAX sum": 7.824,
+    "avg. score": 2724635.0
+   }
+  },
+  {
+   "team": "Norway",
+   "seed": 12,
+   "metrics": {
+    "%MAX sum": 7.696,
+    "avg. score": 2651438.0
+   }
+  },
+  {
+   "team": "China",
+   "seed": 13,
+   "metrics": {
+    "%MAX sum": 7.518,
+    "avg. score": 2617510.0
+   }
+  },
+  {
+   "team": "France",
+   "seed": 14,
+   "metrics": {
+    "%MAX sum": 7.507,
+    "avg. score": 2579595.0
+   }
+  },
+  {
+   "team": "Sweden",
+   "seed": 15,
+   "metrics": {
+    "%MAX sum": 7.239,
+    "avg. score": 2501245.0
+   }
+  },
+  {
+   "team": "Romania",
+   "seed": 16,
+   "metrics": {
+    "%MAX sum": 6.927,
+    "avg. score": 2386226.0
+   }
+  },
+  {
+   "team": "Brazil",
+   "seed": 17,
+   "metrics": {
+    "%MAX sum": 6.922,
+    "avg. score": 2399879.0
+   }
+  },
+  {
+   "team": "Indonesia",
+   "seed": 18,
+   "metrics": {
+    "%MAX sum": 6.802,
+    "avg. score": 2339508.0
+   }
+  },
+  {
+   "team": "Türkiye",
+   "seed": 19,
+   "metrics": {
+    "%MAX sum": 6.767,
+    "avg. score": 2353534.0
+   }
+  },
+  {
+   "team": "Japan",
+   "seed": 20,
+   "metrics": {
+    "%MAX sum": 6.708,
+    "avg. score": 2329396.0
+   }
+  },
+  {
+   "team": "Thailand",
+   "seed": 21,
+   "metrics": {
+    "%MAX sum": 6.661,
+    "avg. score": 2272301.0
+   }
+  },
+  {
+   "team": "Ukraine",
+   "seed": 22,
+   "metrics": {
+    "%MAX sum": 6.651,
+    "avg. score": 2294107.0
+   }
+  },
+  {
+   "team": "Finland",
+   "seed": 23,
+   "metrics": {
+    "%MAX sum": 6.616,
+    "avg. score": 2318682.0
+   }
+  },
+  {
+   "team": "Malaysia",
+   "seed": 24,
+   "metrics": {
+    "%MAX sum": 6.486,
+    "avg. score": 2247511.0
+   }
+  },
+  {
+   "team": "Taiwan",
+   "seed": 25,
+   "metrics": {
+    "%MAX sum": 6.467,
+    "avg. score": 2226857.0
+   }
+  },
+  {
+   "team": "Spain",
+   "seed": 26,
+   "metrics": {
+    "%MAX sum": 6.376,
+    "avg. score": 2219306.0
+   }
+  },
+  {
+   "team": "Kazakhstan",
+   "seed": 27,
+   "metrics": {
+    "%MAX sum": 6.269,
+    "avg. score": 2183589.0
+   }
+  },
+  {
+   "team": "Singapore",
+   "seed": 28,
+   "metrics": {
+    "%MAX sum": 6.039,
+    "avg. score": 2068995.0
+   }
+  },
+  {
+   "team": "Argentina",
+   "seed": 29,
+   "metrics": {
+    "%MAX sum": 6.032,
+    "avg. score": 2082040.0
+   }
+  },
+  {
+   "team": "Peru",
+   "seed": 30,
+   "metrics": {
+    "%MAX sum": 5.981,
+    "avg. score": 2068219.0
+   }
+  },
+  {
+   "team": "Austria",
+   "seed": 31,
+   "metrics": {
+    "%MAX sum": 5.889,
+    "avg. score": 2031347.0
+   }
+  },
+  {
+   "team": "Belarus",
+   "seed": 32,
+   "metrics": {
+    "%MAX sum": 5.84,
+    "avg. score": 2056811.0
+   }
+  },
+  {
+   "team": "Uruguay",
+   "seed": 33,
+   "metrics": {
+    "%MAX sum": 5.824,
+    "avg. score": 2038455.0
+   }
+  },
+  {
+   "team": "Mexico",
+   "seed": 34,
+   "metrics": {
+    "%MAX sum": 5.778,
+    "avg. score": 2028354.0
+   }
+  },
+  {
+   "team": "Italy",
+   "seed": 35,
+   "metrics": {
+    "%MAX sum": 5.749,
+    "avg. score": 1979877.0
+   }
+  },
+  {
+   "team": "Vietnam",
+   "seed": 36,
+   "metrics": {
+    "%MAX sum": 5.731,
+    "avg. score": 1970832.0
+   }
+  },
+  {
+   "team": "Netherlands",
+   "seed": 37,
+   "metrics": {
+    "%MAX sum": 5.726,
+    "avg. score": 2002527.0
+   }
+  },
+  {
+   "team": "Colombia",
+   "seed": 38,
+   "metrics": {
+    "%MAX sum": 5.713,
+    "avg. score": 1977545.0
+   }
+  },
+  {
+   "team": "Denmark",
+   "seed": 39,
+   "metrics": {
+    "%MAX sum": 5.626,
+    "avg. score": 1944124.0
+   }
+  },
+  {
+   "team": "Hungary",
+   "seed": 40,
+   "metrics": {
+    "%MAX sum": 5.329,
+    "avg. score": 1856662.0
+   }
+  },
+  {
+   "team": "Belgium",
+   "seed": 41,
+   "metrics": {
+    "%MAX sum": 5.314,
+    "avg. score": 1834211.0
+   }
+  },
+  {
+   "team": "Latvia",
+   "seed": 42,
+   "metrics": {
+    "%MAX sum": 5.305,
+    "avg. score": 1846048.0
+   }
+  },
+  {
+   "team": "Israel",
+   "seed": 43,
+   "metrics": {
+    "%MAX sum": 5.25,
+    "avg. score": 1797455.0
+   }
+  },
+  {
+   "team": "New Zealand",
+   "seed": 44,
+   "metrics": {
+    "%MAX sum": 5.218,
+    "avg. score": 1796942.0
+   }
+  },
+  {
+   "team": "Portugal",
+   "seed": 45,
+   "metrics": {
+    "%MAX sum": 5.197,
+    "avg. score": 1791586.0
+   }
+  },
+  {
+   "team": "Greece",
+   "seed": 46,
+   "metrics": {
+    "%MAX sum": 5.161,
+    "avg. score": 1771043.0
+   }
+  },
+  {
+   "team": "Lithuania",
+   "seed": 47,
+   "metrics": {
+    "%MAX sum": 5.158,
+    "avg. score": 1786285.0
+   }
+  },
+  {
+   "team": "Estonia",
+   "seed": 48,
+   "metrics": {
+    "%MAX sum": 5.148,
+    "avg. score": 1792468.0
+   }
+  },
+  {
+   "team": "Panama",
+   "seed": 49,
+   "metrics": {
+    "%MAX sum": 4.594,
+    "avg. score": 1573603.0
+   }
+  },
+  {
+   "team": "United Arab Emirates",
+   "seed": 50,
+   "metrics": {
+    "%MAX sum": 4.323,
+    "avg. score": 1498896.0
+   }
+  },
+  {
+   "team": "Czechia",
+   "seed": 51,
+   "metrics": {
+    "%MAX sum": 4.3,
+    "avg. score": 1463195.0
+   }
+  },
+  {
+   "team": "India",
+   "seed": 52,
+   "metrics": {
+    "%MAX sum": 4.186,
+    "avg. score": 1430391.0
+   }
+  },
+  {
+   "team": "Bulgaria",
+   "seed": 53,
+   "metrics": {
+    "%MAX sum": 4.051,
+    "avg. score": 1425804.0
+   }
+  },
+  {
+   "team": "Dominican Republic",
+   "seed": 54,
+   "metrics": {
+    "%MAX sum": 4.023,
+    "avg. score": 1389467.0
+   }
+  },
+  {
+   "team": "Switzerland",
+   "seed": 55,
+   "metrics": {
+    "%MAX sum": 3.93,
+    "avg. score": 1344348.0
+   }
+  },
+  {
+   "team": "Serbia",
+   "seed": 56,
+   "metrics": {
+    "%MAX sum": 3.842,
+    "avg. score": 1306827.0
+   }
+  },
+  {
+   "team": "Slovakia",
+   "seed": 57,
+   "metrics": {
+    "%MAX sum": 3.608,
+    "avg. score": 1253424.0
+   }
+  },
+  {
+   "team": "Mongolia",
+   "seed": 58,
+   "metrics": {
+    "%MAX sum": 3.533,
+    "avg. score": 1218917.0
+   }
+  },
+  {
+   "team": "Cambodia",
+   "seed": 59,
+   "metrics": {
+    "%MAX sum": 3.482,
+    "avg. score": 1182850.0
+   }
+  },
+  {
+   "team": "Slovenia",
+   "seed": 60,
+   "metrics": {
+    "%MAX sum": 3.141,
+    "avg. score": 1064496.0
+   }
+  },
+  {
+   "team": "Ireland",
+   "seed": 61,
+   "metrics": {
+    "%MAX sum": 2.884,
+    "avg. score": 1012049.0
+   }
+  },
+  {
+   "team": "Croatia",
+   "seed": 62,
+   "metrics": {
+    "%MAX sum": 2.488,
+    "avg. score": 850182.0
+   }
+  },
+  {
+   "team": "Macau",
+   "seed": 63,
+   "metrics": {
+    "%MAX sum": 2.435,
+    "avg. score": 841910.0
+   }
+  },
+  {
+   "team": "Georgia",
+   "seed": 64,
+   "metrics": {
+    "%MAX sum": 2.098,
+    "avg. score": 738485.0
+   }
+  },
+  {
+   "team": "Bosnia and Herzegovina",
+   "seed": 65,
+   "metrics": {
+    "%MAX sum": 1.833,
+    "avg. score": 628737.0
+   }
+  }
+ ],
+ "groups": {},
+ "upcoming": [],
+ "stage_first_to": {
+  "Grand Finals": 7,
+  "Finals": 7,
+  "Semifinals": 6,
+  "Quarterfinals": 6,
+  "Round of 16": 5,
+  "Round of 32": 5
+ }
+}
