@@ -27,16 +27,23 @@ strong/weak, which mods/skillsets the team wins or loses, how they match up agai
 and how this stage's mappool fits both rosters. Always show the reasoning chain.
 
 ## Mappool modeling
-1. Map profile: star rating, AR/OD/CS/BPM/length (after mod), aim vs speed vs tech/accuracy/reading/consistency
-   character; showcase/mappooler labels when available.
-2. Player skill profile: tournament results normalized per map (relative to the lobby, e.g. z-score or score / map
-   median) regressed on map features → per-player strengths (fast DT streams, HR aim, low-AR reading, tech, acc...).
-   Profile top plays add a ceiling signal.
-3. Similar maps: for a pool map find the most similar past tournament maps; check how current players did on them.
-4. Per map: likely 4-player lineup (best by mod) → map win probability → simulate picks/bans (each side bans the
-   opponent's strongest maps, picks its own) → match win probability and score distribution.
-5. Human layer: user notes (`notes/`) about form, roster changes, map character override statistics.
-6. Calibrate on `predictions/` log; adjust weights where predictions miss.
+User insight: AR/OD/CS/BPM barely correlate with who plays a map better; aim/speed/tech/acc labels only
+roughly. Skill is a continuous spectrum, not a list. So do NOT model maps by hand-picked features.
+1. Latent factors (recommender-style): matrix player × map of relative performance (score vs lobby, e.g. z-score
+   of log score within the game). Learn a 5–10 dim vector per player and per map (+ player overall strength,
+   map noise). Similar players/maps emerge from who wins where.
+2. Data volume: besides OWC, collect lobbies of other big osu!std tournaments (osu! wiki, last 2–3 years) where
+   current OWC players appear — many more player × map observations.
+3. Cold start for new pool maps:
+   - public leaderboard scores of OWC players on that exact map (with mods if visible);
+   - pattern fingerprint from the public `.osu` file (jump distance/angle distributions, stream lengths/shape,
+     rhythm complexity 1/3 1/6 changes, SV changes, object overlap) → learned mapping into the latent space,
+     trained on past maps with known factors; also mapper identity;
+   - within a round, every team plays the same pool: use earlier matches of the round as soon as they finish.
+4. Per map: likely 4-player lineup → map win probability → simulate picks/bans → match win probability, score
+   distribution. Overall strength + randomness dominate; mappool shifts picks/bans and close matches.
+5. Human layer: user notes in `notes/` override the model (form, roster changes, map character).
+6. Calibrate on `predictions/` log; report uncertainty honestly.
 
 ## How to predict a match (team A vs team B)
 1. Rosters: who is actually playing this year (rosters file + notes). Weight the top 4–6 players; OWC is 4v4.
