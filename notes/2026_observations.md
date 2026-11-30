@@ -14,3 +14,6 @@
   and is also very strong.
 - Data agrees: model 2026 ranking (min 15 maps) — #1 mrekk +0.78, #2 MALISZEWSKI +0.76, then a big gap to
   #3 ASecretBox/Gonzah +0.60; Ivaxa #6 (+0.55). Russia's best, Chicony, is #9 (+0.54).
+- User (2026-11-30): Chicony said on stream that Russia has little chance vs MALISZEWSKI — they expect to take
+  some maps but will play for a good team result rather than to win. User agrees Russia's chances are low.
+  Effect is ambiguous (less pressure vs. lower intensity); nudged POL 0.75 → 0.77.
