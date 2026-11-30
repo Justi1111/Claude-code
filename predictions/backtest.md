@@ -94,3 +94,7 @@ Logit shift β·(f(A) − f(B)) per map, f = −1 morning / +1 evening: ensemble
 β=0: tune 0.1330 / 2026 0.1266 / all 0.1312 · β=0.05: 0.1313 / 0.1246 / 0.1294 · **β=0.1: 0.1309 / 0.1232 / 0.1287**
 · β=0.2: 0.1328 / 0.1232 / 0.1300. β=0.1 vs 0: −0.0022 (CI −0.0064…+0.0021), P(better) 0.84; tuned on 2023–25,
 gain holds on 2026. Adopted as LOCAL_BETA=0.1 (`model.py predict ... --time <UTC ISO>`); weak evidence.
+**Reverted (same day):** by region the morning effect is Europe −11.6 pp (n=157), Americas −1.6 pp (n=165),
+Asia/Oceania +2.5 pp (n=90) — not a general time-of-day effect (teams pick convenient slots; Europe's dip is
+driven by a few teams, e.g. Germany 46 morning team-maps). Treated as confounding/noise; LOCAL_BETA = 0.
+User's objection confirmed by the data.

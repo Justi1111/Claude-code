@@ -59,7 +59,7 @@ roughly. Skill is a continuous spectrum, not a list. So do NOT model maps by han
 `python3 scripts/model.py backtest`. Skills are log-score offsets vs an average OWC player (+0.1 ≈ +10% score).
 Production = ensemble mean(OWC-only + Huis met benen pp prior, with non-OWC) + slot-level skills (SLOT_LEVEL, λ=5; map Brier P=1.00) — see predictions/backtest.md (beats seeding, P=0.998). Evaluate changes with scripts/evaluate.py: tune on 2023–2025, confirm on 2026.
 v4: + non-OWC tournaments weighted by field strength (OTHER_W 1.5, FIELD_WEIGHT, LAN_W 0.3, EZWC excluded). v2: recency τ=21 days, uses earlier matches of the same round, seed blend 0.3 in group stage (SEED_BLEND).
-Pass --time <UTC ISO> to predict (local-time effect, LOCAL_BETA 0.1).
+Local-time effect tested and rejected (confounded by region); --time is accepted but LOCAL_BETA = 0.
 When predicting during a round, rerun after each finished match (in-round data improved backtest 70→72/88).
 Known bias (2026): underrated Russia; check per-team "actual vs expected maps" form before finalizing.
 Data bug: `placement` in tournaments/2026.json says "Lost in Semifinals" for teams still alive in lower bracket.

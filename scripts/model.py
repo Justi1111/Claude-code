@@ -24,7 +24,7 @@ OTHER_SLOTS = False
 PP_PRIOR = False
 PICK_TEMP = 0.0   # 0 = greedy picks; >0 = softmax over picker's map win prob (real picks are far from greedy)
 PICK_BONUS = 0.0
-LOCAL_BETA = 0.1  # local-time logit shift per map (morning −1, evening +1); backtest P=0.84, holdout 2026 Brier 0.1266→0.1232  # logit bonus for the picking team on its own pick (teams know their maps better than the model)  # shrink skills toward a prior from Huis met benen pp profile (as of the cutoff date)  # also learn slot offsets from non-OWC tournaments (their slot conventions differ)
+LOCAL_BETA = 0.0  # local-time shift: DISABLED — "morning" effect is only European teams (−11.6%), Asia +2.5%; confounded/noise
 TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
 SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)
 OTHER_W = 1.5  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]; backtest-chosen
