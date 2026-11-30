@@ -17,10 +17,10 @@ CATS = ['NM', 'HD', 'HR', 'DT', 'FM', 'TB']
 YEAR_W = {2026: 1.0, 2025: 0.35}
 LAMBDA_A, LAMBDA_D = 3.0, 8.0
 TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
-SEED_BLEND = {'Group stage': 0.3}
-OTHER_W = 0.0  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]
+SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)
+OTHER_W = 0.6  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]; backtest-chosen
 OTHER_YEAR_W = {2026: 1.0, 2025: 0.5, 2024: 0.25}
-LAN_W = 1.0  # extra multiplier for LAN lobbies of non-OWC tournaments  # early stages: mix with seed prior (backtest-chosen)
+LAN_W = 0.3  # extra multiplier for LAN lobbies (LAN ~4% noisier within a game; small sample)
 
 
 def cat_of(slot):
@@ -93,7 +93,7 @@ def load_obs(before=None, tau=None):
 class Model:
     def fit(self, obs, iters=30):
         self.players = sorted({o[0] for o in obs})
-        self.maps = sorted({o[1] for o in obs})
+        self.maps = sorted({o[1] for o in obs}, key=str)
         pi = {p: i for i, p in enumerate(self.players)}
         mi = {m: i for i, m in enumerate(self.maps)}
         ci = {c: i for i, c in enumerate(CATS)}
