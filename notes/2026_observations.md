@@ -30,3 +30,7 @@
   (+0.70…+0.75 with v4 data). The reddit "if hyeok comes back → top 4" condition is TRUE. (Not the same as Suyong_.)
 - Amamya Kokoro = **NeliNyan** (user_id 2511839): global #234; Korea 2020, 2022–2026; 2026: 44 maps, +0.55…+0.72
   (best on HD).
+- User (2026-11-30): "Ivaxa will dominate" the Finals DT3 (DJ SHARPNEL – Over the Fullereneshift, ~300 BPM).
+  Model disagrees (Ivaxa DT3 +0.76, 10th among finalists) but has little data: Ivaxa = global #3 (peak #2,
+  30,165 pp) yet only ~40 OWC maps, 1–4 per slot (DT3 n=3). In non-OWC tournaments his DT is +0.26 vs lobby
+  (n=32). Likely underrated by the model where tournament data is thin → argument for a rank/pp prior.
