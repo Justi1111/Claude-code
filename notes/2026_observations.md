@@ -39,3 +39,9 @@
   Sweets Holic 405, Anemone 384). User: his strength is short streams at extreme speed. Chicony (on stream)
   also says Ivaxa will clear DT3. → Override model on DT3: Poland strong favourite there; Russia's best map gone.
   POL vs RUS adjusted 0.79 → 0.82.
+- User correction: BPM in top plays is misleading — Sweets Holic etc. are "aim slop" (1/2 jumps ≈ 200 BPM
+  streams in difficulty); The Violation is real 400 BPM bursts. Ivaxa = short bursts at extreme speed is his
+  strength; long streams (stamina) he reportedly can't control well. → good on burst-speed maps like Finals DT3,
+  not necessarily on stamina maps (DT2 = speed + stamina, NM2 = stamina/streams).
+  General lesson (matches user's earlier point): raw BPM ≠ speed difficulty; need note density/pattern (1/2 vs
+  1/4, burst length) — only available from .osu files, not from top-play metadata.
