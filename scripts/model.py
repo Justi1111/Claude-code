@@ -17,7 +17,10 @@ CATS = ['NM', 'HD', 'HR', 'DT', 'FM', 'TB']
 YEAR_W = {2026: 1.0, 2025: 0.35}
 LAMBDA_A, LAMBDA_D = 3.0, 8.0
 TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
-SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)
+SEED_BLEND = {'Group stage': 0.3}
+OTHER_W = 0.0  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]
+OTHER_YEAR_W = {2026: 1.0, 2025: 0.5, 2024: 0.25}
+LAN_W = 1.0  # extra multiplier for LAN lobbies of non-OWC tournaments  # early stages: mix with seed prior (backtest-chosen)
 
 
 def cat_of(slot):
@@ -63,6 +66,27 @@ def load_obs(before=None, tau=None):
                     if tau and y == max(YEAR_W):
                         ww = w * (0.4 + 0.6 * math.exp(-max((ref - _ts(x['start'])).days, 0) / tau))
                     obs.append((uid, (y, g['beatmap_id'], c), c, math.log(s), ww, team, x['start']))
+    if OTHER_W:
+        import glob
+        for f in sorted(glob.glob(f'{ROOT}/data/other/*.jsonl')):
+            for line in open(f):
+                x = json.loads(line)
+                if before and x['start'] >= before:
+                    continue
+                w = OTHER_W * OTHER_YEAR_W.get(x.get('year'), 0) * (LAN_W if x.get('lan') else 1.0)
+                if not w:
+                    continue
+                if tau and x.get('year') == max(YEAR_W):
+                    w *= 0.4 + 0.6 * math.exp(-max((ref - _ts(x['start'])).days, 0) / tau)
+                for g in x['games']:
+                    if g.get('possible_warmup'):
+                        continue
+                    c = cat_of(g.get('slot'))
+                    if not c:
+                        continue
+                    for uid, t, s, *_ in g['scores']:
+                        if s >= 10000:
+                            obs.append((uid, ('o', x['tournament'], g['beatmap_id'], c), c, math.log(s), w, None, x['start']))
     return obs
 
 
@@ -90,7 +114,7 @@ class Model:
         self.a, self.d, self.pi, self.ci = a, d, pi, ci
         self.n_obs = collections.Counter()
         for o in obs:
-            if o[1][0] == max(YEAR_W):
+            if o[1][0] == max(YEAR_W) and o[5] is not None:
                 self.n_obs[o[0]] += 1
         return self
 
