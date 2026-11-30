@@ -17,3 +17,11 @@
 - User (2026-11-30): Chicony said on stream that Russia has little chance vs MALISZEWSKI — they expect to take
   some maps but will play for a good team result rather than to win. User agrees Russia's chances are low.
   Effect is ambiguous (less pressure vs. lower intensity); nudged POL 0.75 → 0.77.
+
+## South Korea — [Karcher] (user_id 11443437)
+- Profile (user link 2026-11-30): [Karcher], KR, global #39 (peak #15), 21,044 pp, BN; previous names Oo_Karcher_oO, mx10001.
+- Played OWC for Korea 2020–2025 (40 maps in 2025). NOT in the 2026 roster, 0 maps in 2026.
+- In 2026 he mapped two Finals pool maps: NM2 "Dreamin' attraction!!" and HR1 "Kirameki Inokori Daisensou"
+  → likely a mappool contributor this year (probably why he is not playing; rule not verified).
+- Model skill (from 2023–2025 data): +0.55…+0.64 — would be Korea's best player by the numbers. Korea 2026 is
+  without him; the reddit post's "core of Tuna, Karcher, Amamya Kokoro" was wrong on Karcher.

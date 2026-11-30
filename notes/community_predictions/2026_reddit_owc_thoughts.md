@@ -22,7 +22,7 @@ Checked against data on 2026-11-30 (after Semifinals; Finals 5–6 Dec, Grand Fi
 - Poland: milosz absent ✔; Ivaxa plays (17 maps) ✔; Rafis in roster but only 6 maps ✔ ("not active enough");
   szedis absent ✔; MALISZEWSKI 20 maps.
 - Australia: aknzx absent ✔; Zyntex back (17 maps) ✔; treyarch in roster (4 maps) ✔; PoYuTo not in roster ✘.
-- South Korea: allegrissimo absent ✔; FlyingTuna core (31 maps) ✔; Karcher / Amamya Kokoro / hyeok not found
+- South Korea: allegrissimo absent ✔; FlyingTuna core (31 maps) ✔; Karcher (id 11443437) confirmed NOT playing 2026 (mapped 2 Finals maps) ✘; Amamya Kokoro / hyeok not found
   by name (Karcher mapped two Finals maps; possible renames — check by user_id).
 - Chile: Mathi, Gonzah, Alfiu, Nekore ✔; Intercambing not in roster ✘.
 - New Zealand: ozbert plays (49 maps, most in team) ✔ (the post's edit); Saiyku ✔; violette/yamms not found by
