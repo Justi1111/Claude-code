@@ -8,3 +8,9 @@
   Biggest map: DT3 Stark Raving Mad +44% — DT is Russia's best mod (consistent with model).
   Canada won the HD and FM1 maps by big margins (HD3 −33.5%, FM1 −24.7%) → Russia's weak spots: HD/FM.
 - Model underrated Russia in 3 of 6 playoff misses; Russia +3.5 maps above model expectation in SF week.
+
+## Poland
+- User (2026-11-30): MALISZEWSKI is probably the #2 tournament player in the world after mrekk; Ivaxa is playing
+  and is also very strong.
+- Data agrees: model 2026 ranking (min 15 maps) — #1 mrekk +0.78, #2 MALISZEWSKI +0.76, then a big gap to
+  #3 ASecretBox/Gonzah +0.60; Ivaxa #6 (+0.55). Russia's best, Chicony, is #9 (+0.54).
