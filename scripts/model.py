@@ -18,8 +18,8 @@ CURRENT_YEAR = 2026
 PREV_YEAR_W = 0.35
 YEAR_W = {2026: 1.0, 2025: 0.35}
 LAMBDA_A, LAMBDA_D = 3.0, 8.0
-SLOT_LEVEL = False  # player offset per pool slot (NM1, NM2, HR2, ...) — slot number as skillset label (user idea)
-LAMBDA_E = 15.0     # shrinkage of slot offsets toward the mod offset
+SLOT_LEVEL = True  # player offset per pool slot (NM1, NM2, HR2, ...) — slot number as skillset label (user idea)
+LAMBDA_E = 5.0     # shrinkage of slot offsets toward the mod offset
 OTHER_SLOTS = False  # also learn slot offsets from non-OWC tournaments (their slot conventions differ)
 TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
 SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)

@@ -40,3 +40,18 @@ Actual 4-player lineup vs predicted: top-4 by model skill 2.86/4 overlap (19% ex
 (same team & mod, earlier 2026 matches) 2.85/4 (18%); mix 2.88/4 (19%). → Lineups are not predictable beyond
 "best 4" from past habits; the remaining mismatch is effectively random per map. User's point confirmed:
 a lineup-habit model would not help. Dropped from the plan.
+
+## Slot-level skills (user idea: slot number ≈ skillset; NM1 jumps/bursts, NM2 stamina/streams, HR2 high CS…)
+Player offset per pool slot on top of the mod offset (OWC slots only; non-OWC slot conventions differ).
+| Config | Match Brier | Map Brier | Map acc | Map Brier tune 2023–25 | Map Brier 2026 (holdout) |
+|---|---|---|---|---|---|
+| v2 | 0.1394 | 0.2168 | 66.2% | 0.2148 | 0.2217 |
+| v2 + slots λ=5 | 0.1388 | 0.2152 | 65.7% | 0.2130 | 0.2205 |
+| v2 + slots λ=15 | 0.1395 | 0.2157 | 66.0% | 0.2137 | 0.2204 |
+| v4 | 0.1399 | 0.2145 | 65.9% | 0.2118 | 0.2209 |
+| **v4 + slots λ=5** | **0.1382** | **0.2123** | **66.9%** | **0.2097** | **0.2187** |
+| v4 + slots λ=15 | 0.1394 | 0.2132 | 66.2% | 0.2107 | 0.2194 |
+Ensemble match Brier: v2+v4 0.1334 → **slots λ=5: 0.1322**; λ=15: 0.1332.
+Map-level paired bootstrap: v4+slots5 − v4 = −0.0021 (95% CI −0.0037…−0.0008), P(better) 1.00;
+v2+slots5 − v2 = −0.0015 (CI −0.0033…+0.0002), P 0.96. Gain holds on the 2026 holdout → **adopted (λ=5)**.
+Weaker shrinkage was better; λ<5 not yet tested.
