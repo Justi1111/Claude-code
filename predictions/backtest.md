@@ -84,3 +84,13 @@ Simulation variants (ensemble, stored per-slot probabilities, re-simulated): sof
 2026 0.1259–0.1275) vs 0.1313 greedy with correct bans vs 0.1312 before the ban fix. → No measurable effect at
 match level: the own-pick edge applies to both teams and largely cancels; picks shift single maps, not winners.
 Decision: keep greedy picks, rule-based bans; record the +4.7 pp own-pick edge as a known effect.
+
+## Local time (2026-11-30)
+Team-maps 2023–26, actual − model-expected map win rate by the team's local hour at match start:
+night 0–6 +6.7 pp (n=71, CI −4.2…+18.6) · morning 7–11 −4.5 pp (n=412, CI −8.8…−0.3) · afternoon 12–17 −1.7 pp
+(n=1881) · evening 18–23 +2.0 pp (n=2254, CI −0.0…+3.9). → teams underperform in their morning, slightly
+overperform in the evening (scripts/local_time.py; UTC offsets of the main population zone, November DST).
+Logit shift β·(f(A) − f(B)) per map, f = −1 morning / +1 evening: ensemble match Brier
+β=0: tune 0.1330 / 2026 0.1266 / all 0.1312 · β=0.05: 0.1313 / 0.1246 / 0.1294 · **β=0.1: 0.1309 / 0.1232 / 0.1287**
+· β=0.2: 0.1328 / 0.1232 / 0.1300. β=0.1 vs 0: −0.0022 (CI −0.0064…+0.0021), P(better) 0.84; tuned on 2023–25,
+gain holds on 2026. Adopted as LOCAL_BETA=0.1 (`model.py predict ... --time <UTC ISO>`); weak evidence.

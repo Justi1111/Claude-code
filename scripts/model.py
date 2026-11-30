@@ -23,7 +23,8 @@ LAMBDA_E = 5.0     # shrinkage of slot offsets toward the mod offset
 OTHER_SLOTS = False
 PP_PRIOR = False
 PICK_TEMP = 0.0   # 0 = greedy picks; >0 = softmax over picker's map win prob (real picks are far from greedy)
-PICK_BONUS = 0.0  # logit bonus for the picking team on its own pick (teams know their maps better than the model)  # shrink skills toward a prior from Huis met benen pp profile (as of the cutoff date)  # also learn slot offsets from non-OWC tournaments (their slot conventions differ)
+PICK_BONUS = 0.0
+LOCAL_BETA = 0.1  # local-time logit shift per map (morning −1, evening +1); backtest P=0.84, holdout 2026 Brier 0.1266→0.1232  # logit bonus for the picking team on its own pick (teams know their maps better than the model)  # shrink skills toward a prior from Huis met benen pp profile (as of the cutoff date)  # also learn slot offsets from non-OWC tournaments (their slot conventions differ)
 TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
 SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)
 OTHER_W = 1.5  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]; backtest-chosen
@@ -327,7 +328,7 @@ def backtest():
     print(f'match-level: correct {sum((r[4]>0.5)==(r[2]>r[3]) for r in rows)}/{len(rows)}  brier {mb:.3f}')
 
 
-def predict(a, b, stage='Finals', first_to=7, bans=2):
+def predict(a, b, stage='Finals', first_to=7, bans=2, time=None):
     global OTHER_W
     ra, rb = active_roster(a), active_roster(b)
     # Ensemble (backtest 2023-26, 307 matches): mean of OWC-only model and model with non-OWC data.
@@ -337,10 +338,20 @@ def predict(a, b, stage='Finals', first_to=7, bans=2):
     OTHER_W, PP_PRIOR = 0.0, True  # OWC-only part uses the Huis met benen pp prior (map Brier P=0.99 vs without)
     m_owc = Model().fit(load_obs())
     PP_PRIOR = pp
-    wp_owc, sc_owc, p_owc = simulate_match(m_owc, ra, rb, pool_slots(stage), first_to, bans)
+    slots = pool_slots(stage)
+    shift = 0.0
+    if time and LOCAL_BETA:
+        import local_time
+        t = _ts(time)
+        shift = LOCAL_BETA * (local_time.f(a, t) - local_time.f(b, t))
+        print(f'  [local time: {a} {local_time.local_hour(a, t):.0f}h, {b} {local_time.local_hour(b, t):.0f}h → logit shift {shift:+.2f}]')
+
+    def probs(m):
+        return {s_: 1 / (1 + math.exp(-(_logit(m.map_p(ra, rb, cat_of(s_), slot=s_)) + shift))) for s_ in slots}
+    wp_owc, sc_owc, p_owc = simulate_match(m_owc, ra, rb, slots, first_to, bans, ps=probs(m_owc))
     OTHER_W = ow
     model = Model().fit(load_obs())
-    wp_all, sc, p = simulate_match(model, ra, rb, pool_slots(stage), first_to, bans)
+    wp_all, sc, p = simulate_match(model, ra, rb, slots, first_to, bans, ps=probs(model))
     wp = (wp_owc + wp_all) / 2
     sc = sc + sc_owc
     p = {c: (p[c] + p_owc[c]) / 2 for c in p}
@@ -379,7 +390,7 @@ if __name__ == '__main__':
         i = 0
         while i < len(args):
             if args[i].startswith('--'):
-                k = args[i][2:].replace('-', '_'); opts[k] = args[i + 1] if k == 'stage' else int(args[i + 1]); i += 2
+                k = args[i][2:].replace('-', '_'); opts[k] = args[i + 1] if k in ('stage', 'time') else int(args[i + 1]); i += 2
             else:
                 pos.append(args[i]); i += 1
         predict(pos[0], pos[1], **opts)
