@@ -9,13 +9,15 @@ Usage:
   python3 scripts/model.py backtest            # train before SF week 2026, test on SF games/matches
   python3 scripts/model.py predict TeamA TeamB [--stage Finals] [--first-to 7] [--bans 2]
 """
-import json, math, random, sys, collections
+import json, math, random, sys, collections, datetime as dt
 import numpy as np
 
 ROOT = __file__.rsplit('/scripts/', 1)[0]
 CATS = ['NM', 'HD', 'HR', 'DT', 'FM', 'TB']
 YEAR_W = {2026: 1.0, 2025: 0.35}
 LAMBDA_A, LAMBDA_D = 3.0, 8.0
+TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
+SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)
 
 
 def cat_of(slot):
@@ -27,7 +29,13 @@ def cat_of(slot):
     return None
 
 
-def load_obs(before=None):
+def _ts(s):
+    return dt.datetime.fromisoformat(s.replace('Z', '+00:00')) if 'T' in s else dt.datetime.fromisoformat(s + 'T00:00:00+00:00')
+
+
+def load_obs(before=None, tau=None):
+    tau = TAU_DAYS if tau is None else tau
+    ref = _ts(before) if before else dt.datetime.now(dt.timezone.utc)
     obs = []  # (player, beatmap_key, cat, logscore, weight, team, date)
     for y, w in YEAR_W.items():
         for line in open(f'{ROOT}/data/matches/{y}.jsonl'):
@@ -51,7 +59,10 @@ def load_obs(before=None):
                     if s < 10000:
                         continue
                     team = x['team_a'] if qual else col.get(t)
-                    obs.append((uid, (y, g['beatmap_id'], c), c, math.log(s), w, team, x['start']))
+                    ww = w
+                    if tau and y == max(YEAR_W):
+                        ww = w * (0.4 + 0.6 * math.exp(-max((ref - _ts(x['start'])).days, 0) / tau))
+                    obs.append((uid, (y, g['beatmap_id'], c), c, math.log(s), ww, team, x['start']))
     return obs
 
 
@@ -79,7 +90,7 @@ class Model:
         self.a, self.d, self.pi, self.ci = a, d, pi, ci
         self.n_obs = collections.Counter()
         for o in obs:
-            if o[4] == 1.0:
+            if o[1][0] == max(YEAR_W):
                 self.n_obs[o[0]] += 1
         return self
 
@@ -189,6 +200,11 @@ def predict(a, b, stage='Finals', first_to=7, bans=2):
     model = Model().fit(load_obs())
     ra, rb = active_roster(a), active_roster(b)
     wp, sc, p = simulate_match(model, ra, rb, pool_slots(stage), first_to, bans)
+    bl = SEED_BLEND.get(stage, 0)
+    if bl:
+        seeds = {k: v.get('seed') for k, v in json.load(open(f'{ROOT}/data/tournaments/2026.json'))['teams'].items()}
+        if seeds.get(a) and seeds.get(b):
+            wp = (1 - bl) * wp + bl / (1 + math.exp(-0.12 * (seeds[b] - seeds[a])))
     print(f'{a} vs {b} — {stage}, FT{first_to}, {bans} bans each')
     for team, r in ((a, ra), (b, rb)):
         print(f'  {team} active roster:')
