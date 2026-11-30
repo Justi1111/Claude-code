@@ -94,3 +94,7 @@ Collected 44 tournaments / 2715 lobbies / 22788 games (25 earlier + 19 top-level
 - **Interstellar Challengers** (2026, 1v1-in-teams "2v2" format, online stable): collected (`interstellar-challengers-2026`). `osu!Challengers` (t/2142656) is a daily-challenge style event, not a tournament.
 - **COE / YEAST (YokesPai's Extravagant Accuracy Sightread Tournament 1-3)**: COE x Yuki Aim 1v1 2024/2025/2026 are LAN + lazer (see above); YEAST sheets have no mp links. Not collected.
 - Found but not collected: Aim Cup 4/5 (relax, STD RX), The Roundtable Open 2025/2026 (LAN), Rubber Royale LAN, Sidi's Winter Invitational II (LAN), Aim Event 5 (19 top players on the sheet, no mp ids), Resurrection Cup (already collected), osu!Collegiate League 2025/2026 (university teams, 17-18 top players, 230-300 lobbies: not collected, low relevance), Lightin's Crystal Tide (19 lobbies), RMoT Invitational (rank-limited), Matcherino osu! Open #1/#2 (not checked in detail).
+
+## Huis met benen (pp profiles)
+- 12 of 1045 OWC players not in the Huis met benen database (ids in `data/hmb/missing.txt`).
+- No per-beatmap aim/tap/reading difficulty endpoint exists; map character only via per-score pp of players.
