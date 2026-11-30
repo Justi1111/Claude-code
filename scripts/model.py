@@ -18,7 +18,7 @@ YEAR_W = {2026: 1.0, 2025: 0.35}
 LAMBDA_A, LAMBDA_D = 3.0, 8.0
 TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
 SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)
-OTHER_W = 0.6  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]; backtest-chosen
+OTHER_W = 1.5  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]; backtest-chosen
 OTHER_YEAR_W = {2026: 1.0, 2025: 0.5, 2024: 0.25, 2023: 0.12}
 FIELD_WEIGHT = True  # scale each non-OWC tournament by its field strength: min(1, top_players_seen / FIELD_FULL)
 FIELD_FULL = 50

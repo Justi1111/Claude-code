@@ -57,7 +57,7 @@ roughly. Skill is a continuous spectrum, not a list. So do NOT model maps by han
 ## Model
 `python3 scripts/model.py predict "Team A" "Team B" --stage Finals --first-to 7 --bans 2` and
 `python3 scripts/model.py backtest`. Skills are log-score offsets vs an average OWC player (+0.1 ≈ +10% score).
-v3: + non-OWC tournaments (OTHER_W 0.6, LAN_W 0.3). v2: recency τ=21 days, uses earlier matches of the same round, seed blend 0.3 in group stage (SEED_BLEND).
+v4: + non-OWC tournaments weighted by field strength (OTHER_W 1.5, FIELD_WEIGHT, LAN_W 0.3, EZWC excluded). v2: recency τ=21 days, uses earlier matches of the same round, seed blend 0.3 in group stage (SEED_BLEND).
 When predicting during a round, rerun after each finished match (in-round data improved backtest 70→72/88).
 Known bias (2026): underrated Russia; check per-team "actual vs expected maps" form before finalizing.
 Data bug: `placement` in tournaments/2026.json says "Lost in Semifinals" for teams still alive in lower bracket.
