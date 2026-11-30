@@ -14,12 +14,23 @@ import numpy as np
 
 ROOT = __file__.rsplit('/scripts/', 1)[0]
 CATS = ['NM', 'HD', 'HR', 'DT', 'FM', 'TB']
+CURRENT_YEAR = 2026
+PREV_YEAR_W = 0.35
 YEAR_W = {2026: 1.0, 2025: 0.35}
 LAMBDA_A, LAMBDA_D = 3.0, 8.0
 TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
 SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)
 OTHER_W = 1.5  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]; backtest-chosen
 OTHER_YEAR_W = {2026: 1.0, 2025: 0.5, 2024: 0.25, 2023: 0.12}
+OTHER_DECAY = (1.0, 0.5, 0.25, 0.12)  # weight of non-OWC data from the current year, -1, -2, -3
+
+
+def set_year(y):
+    """Re-target the model at OWC year y (for backtests of earlier years)."""
+    global CURRENT_YEAR, YEAR_W, OTHER_YEAR_W
+    CURRENT_YEAR = y
+    YEAR_W = {y: 1.0, y - 1: PREV_YEAR_W}
+    OTHER_YEAR_W = {y - i: w for i, w in enumerate(OTHER_DECAY)}
 FIELD_WEIGHT = True  # scale each non-OWC tournament by its field strength: min(1, top_players_seen / FIELD_FULL)
 FIELD_FULL = 50
 SPECIAL_W = {'ezwc': 0.0, 'aim-legends': 0.5}  # special formats (EZ-only, aim-only pools): excluded / reduced
@@ -149,8 +160,9 @@ class Model:
         return float((ta > tb).mean())
 
 
-def active_roster(team, year=2026, before=None):
+def active_roster(team, year=None, before=None):
     """Players who played for the team in this year's lobbies (bracket or qualifiers)."""
+    year = year or CURRENT_YEAR
     seen = collections.Counter()
     for line in open(f'{ROOT}/data/matches/{year}.jsonl'):
         x = json.loads(line)
@@ -167,7 +179,8 @@ def active_roster(team, year=2026, before=None):
     return [u for u, _ in seen.most_common()]
 
 
-def pool_slots(stage, year=2026):
+def pool_slots(stage, year=None):
+    year = year or CURRENT_YEAR
     pools = json.load(open(f'{ROOT}/data/mappools/{year}.json'))['stages']
     return list(pools[stage].keys())
 
@@ -239,7 +252,7 @@ def predict(a, b, stage='Finals', first_to=7, bans=2):
     wp, sc, p = simulate_match(model, ra, rb, pool_slots(stage), first_to, bans)
     bl = SEED_BLEND.get(stage, 0)
     if bl:
-        seeds = {k: v.get('seed') for k, v in json.load(open(f'{ROOT}/data/tournaments/2026.json'))['teams'].items()}
+        seeds = {k: v.get('seed') for k, v in json.load(open(f'{ROOT}/data/tournaments/{CURRENT_YEAR}.json'))['teams'].items()}
         if seeds.get(a) and seeds.get(b):
             wp = (1 - bl) * wp + bl / (1 + math.exp(-0.12 * (seeds[b] - seeds[a])))
     print(f'{a} vs {b} — {stage}, FT{first_to}, {bans} bans each')
