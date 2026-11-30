@@ -6,7 +6,7 @@ import sys, re, json, html, datetime
 from common import *
 from wikiparse import parse
 MONTHS={m:i for i,m in enumerate(['January','February','March','April','May','June','July','August','September','October','November','December'],1)}
-SLOT={'nomod':'NM','no mod':'NM','hidden':'HD','hard rock':'HR','double time':'DT','freemod':'FM','free mod':'FM','tiebreaker':'TB','tie breaker':'TB'}
+SLOT={'nomod':'NM','hidden':'HD','hardrock':'HR','doubletime':'DT','freemod':'FM','tiebreaker':'TB'}
 def mid_of(links):
     return [int(m.group(1)) for h,_ in links for m in [re.search(r'community/matches/(\d+)',h)] if m]
 def uid_of(links):
@@ -28,7 +28,7 @@ def parse_mappools(path):
         stage=html.unescape(re.sub(r'<[^>]+>','',p.split('</h3>')[0])).strip()
         maps={}; cur=None; idx=0
         for m in re.finditer(r'<li class="osu-md__list-item"><div>([A-Za-z ]+?)\s*<ol|href="https://osu.ppy.sh/beatmapsets/(\d+)(?:#\w+/(\d+))?">(.*?)</a>',p,re.S):
-            if m.group(1): cur=SLOT.get(m.group(1).strip().lower(),m.group(1).strip()); idx=0; continue
+            if m.group(1): cur=SLOT.get(re.sub(r'\s','',m.group(1)).lower(),m.group(1).strip()); idx=0; continue
             if cur is None: continue
             idx+=1; txt=html.unescape(m.group(4)).strip()
             mm=re.match(r'(.*?) - (.*) \[([^\]]*)\]$',txt,re.S)

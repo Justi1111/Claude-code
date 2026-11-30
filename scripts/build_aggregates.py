@@ -30,10 +30,18 @@ def place(T):
         for t in T['teams'].values():
             if t['placement'] and t['placement'].startswith('Won last'): t['placement']='Still in tournament (finals Dec 5-6 2026)' 
     return T
+def official(T):
+    f=wd('placement_history.json')
+    if not os.path.exists(f): return
+    H=json.load(open(f))['teams']
+    for n,t in T['teams'].items():
+        v=H.get(t['code'],{}).get('placements',{}).get(T['year'])
+        if v: t['official_placement']=v
+        if v and not t.get('final_rank') and v not in('DNP',): t['placement']=v
 def main():
     players={}; teams={}; usernames={}
     for y in YEARS:
-        T=json.load(open(wd(f'tournaments/{y}.json'))); T=place(T); json.dump(T,open(wd(f'tournaments/{y}.json'),'w'),indent=1,ensure_ascii=False)
+        T=json.load(open(wd(f'tournaments/{y}.json'))); T=place(T); official(T); json.dump(T,open(wd(f'tournaments/{y}.json'),'w'),indent=1,ensure_ascii=False)
         R=json.load(open(wd(f'rosters/{y}.json')))['teams']; code={n:r['code'] for n,r in R.items()}
         for n,r in R.items():
             tc=teams.setdefault(r['code'],{'country':n,'code':r['code'],'years':[],'placements':{},'seed':{},'matches':wl(),'maps':wl(),'by_year':{},'by_category':{},'h2h':{}})

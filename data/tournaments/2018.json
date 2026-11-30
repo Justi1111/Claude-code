@@ -47,162 +47,226 @@
   "Argentina": {
    "code": "AR",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Australia": {
    "code": "AU",
    "seed": null,
-   "placement": null
+   "placement": "9th - 12th",
+   "last_stage": "Semifinals",
+   "official_placement": "9th - 12th"
   },
   "Austria": {
    "code": "AT",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Belgium": {
    "code": "BE",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Brazil": {
    "code": "BR",
    "seed": null,
-   "placement": null
+   "placement": "7th - 8th",
+   "last_stage": "Semifinals",
+   "official_placement": "7th - 8th"
   },
   "Canada": {
    "code": "CA",
    "seed": null,
-   "placement": null
+   "placement": "5th - 6th",
+   "last_stage": "Finals week 1",
+   "official_placement": "5th - 6th"
   },
   "Chile": {
    "code": "CL",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "China": {
    "code": "CN",
    "seed": null,
-   "placement": null
+   "placement": "13th - 16th",
+   "last_stage": "Quarterfinals",
+   "official_placement": "13th - 16th"
   },
   "Czech Republic": {
    "code": "CZ",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Denmark": {
    "code": "DK",
    "seed": null,
-   "placement": null
+   "placement": "13th - 16th",
+   "last_stage": "Quarterfinals",
+   "official_placement": "13th - 16th"
   },
   "Finland": {
    "code": "FI",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "France": {
    "code": "FR",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Germany": {
    "code": "DE",
    "seed": null,
-   "placement": null
+   "placement": "3rd",
+   "last_stage": "Finals week 2",
+   "official_placement": "3rd"
   },
   "Hong Kong": {
    "code": "HK",
    "seed": null,
-   "placement": null
+   "placement": "9th - 12th",
+   "last_stage": "Semifinals",
+   "official_placement": "9th - 12th"
   },
   "Indonesia": {
    "code": "ID",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Italy": {
    "code": "IT",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Japan": {
    "code": "JP",
    "seed": null,
-   "placement": null
+   "placement": "5th - 6th",
+   "last_stage": "Finals week 1",
+   "official_placement": "5th - 6th"
   },
   "Mexico": {
    "code": "MX",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Netherlands": {
    "code": "NL",
    "seed": null,
-   "placement": null
+   "placement": "13th - 16th",
+   "last_stage": "Quarterfinals",
+   "official_placement": "13th - 16th"
   },
   "Norway": {
    "code": "NO",
    "seed": null,
-   "placement": null
+   "placement": "9th - 12th",
+   "last_stage": "Semifinals",
+   "official_placement": "9th - 12th"
   },
   "Poland": {
    "code": "PL",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Romania": {
    "code": "RO",
    "seed": null,
-   "placement": null
+   "placement": "13th - 16th",
+   "last_stage": "Quarterfinals",
+   "official_placement": "13th - 16th"
   },
   "Russian Federation": {
    "code": "RU",
    "seed": null,
-   "placement": null
+   "placement": "4th",
+   "last_stage": "Finals week 1",
+   "official_placement": "4th"
   },
   "Singapore": {
    "code": "SG",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Slovakia": {
    "code": "SK",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "South Korea": {
    "code": "KR",
    "seed": null,
-   "placement": null
+   "placement": "9th - 12th",
+   "last_stage": "Semifinals",
+   "official_placement": "9th - 12th"
   },
   "Spain": {
    "code": "ES",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Sweden": {
    "code": "SE",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "Taiwan": {
    "code": "TW",
    "seed": null,
-   "placement": null
+   "placement": "7th - 8th",
+   "last_stage": "Semifinals",
+   "official_placement": "7th - 8th"
   },
   "Thailand": {
    "code": "TH",
    "seed": null,
-   "placement": null
+   "placement": "Group Stage",
+   "last_stage": "Group stage",
+   "official_placement": "Group Stage"
   },
   "United Kingdom": {
    "code": "GB",
    "seed": null,
-   "placement": null
+   "placement": "2nd",
+   "last_stage": "Finals week 2",
+   "official_placement": "2nd"
   },
   "United States": {
    "code": "US",
    "seed": null,
-   "placement": null
+   "placement": "1st",
+   "last_stage": "Finals week 2",
+   "official_placement": "1st"
   }
  },
  "matches": [

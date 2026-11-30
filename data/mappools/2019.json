@@ -80,7 +80,7 @@
     "version": "Exitra",
     "stars": 7.52
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 1078911,
     "beatmap_id": 2257421,
     "artist": "ZAQ",
@@ -88,7 +88,7 @@
     "mapper": "SkyFlame",
     "version": "Trinity Soul"
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 707164,
     "beatmap_id": 1512325,
     "artist": "Negentropy (a.k.a. Team Grimoire)",
@@ -97,7 +97,7 @@
     "version": "Regou's Extra",
     "stars": 7.0
    },
-   "HardRock3": {
+   "HR3": {
     "beatmapset_id": 195582,
     "beatmap_id": 499839,
     "artist": "otetsu",
@@ -106,7 +106,7 @@
     "version": "HW's Expert",
     "stars": 6.45
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 908990,
     "beatmap_id": 1896891,
     "artist": "Aki",
@@ -115,7 +115,7 @@
     "version": "Lunatic",
     "stars": 5.44
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 1055780,
     "beatmap_id": 2206544,
     "artist": "-45",
@@ -123,7 +123,7 @@
     "mapper": "Luscent",
     "version": "Collapse"
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 70137,
     "beatmap_id": 434536,
     "artist": "TOKINE",
@@ -131,7 +131,7 @@
     "mapper": "Patchouli",
     "version": "Lunatic"
    },
-   "DoubleTime4": {
+   "DT4": {
     "beatmapset_id": 789544,
     "beatmap_id": 1656914,
     "artist": "Andromedik",
@@ -258,7 +258,7 @@
     "version": "sdafsf's Extreme",
     "stars": 7.05
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 50373,
     "beatmap_id": 154853,
     "artist": "Hatsune Miku",
@@ -267,7 +267,7 @@
     "version": "Overcute",
     "stars": 6.92
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 283815,
     "beatmap_id": 641605,
     "artist": "Camellia",
@@ -276,7 +276,7 @@
     "version": "Ultra",
     "stars": 6.36
    },
-   "HardRock3": {
+   "HR3": {
     "beatmapset_id": 127772,
     "beatmap_id": 323907,
     "artist": "Nekomata Master+",
@@ -285,7 +285,7 @@
     "version": "Extra",
     "stars": 6.33
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 893573,
     "beatmap_id": 1895932,
     "artist": "kozato",
@@ -294,7 +294,7 @@
     "version": "Firika's Insane",
     "stars": 4.97
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 18923,
     "beatmap_id": 66820,
     "artist": "Niko",
@@ -303,7 +303,7 @@
     "version": "Insane",
     "stars": 5.02
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 146626,
     "beatmap_id": 363298,
     "artist": "Draw the Emotional",
@@ -312,7 +312,7 @@
     "version": "Lunatic",
     "stars": 5.1
    },
-   "DoubleTime4": {
+   "DT4": {
     "beatmapset_id": 930846,
     "beatmap_id": 2066790,
     "artist": "HuMeR",
@@ -438,7 +438,7 @@
     "version": "Expert",
     "stars": 6.74
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 773686,
     "beatmap_id": 1641323,
     "artist": "Sokoninaru",
@@ -447,7 +447,7 @@
     "version": "Extreme",
     "stars": 6.89
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 576022,
     "beatmap_id": 1219592,
     "artist": "Mitsuyoshi Takenobu no Ani",
@@ -456,7 +456,7 @@
     "version": "Demonic Another",
     "stars": 6.22
    },
-   "HardRock3": {
+   "HR3": {
     "beatmapset_id": 947770,
     "beatmap_id": 1982581,
     "artist": "HyuN",
@@ -465,7 +465,7 @@
     "version": "Expert",
     "stars": 5.9
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 27706,
     "beatmap_id": 92762,
     "artist": "yurika",
@@ -474,7 +474,7 @@
     "version": "Lunatic",
     "stars": 5.07
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 52586,
     "beatmap_id": 160712,
     "artist": "Yumeji Ruri",
@@ -483,7 +483,7 @@
     "version": "S.S",
     "stars": 5.14
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 301400,
     "beatmap_id": 675854,
     "artist": "Hatsunetsumiko's",
@@ -492,7 +492,7 @@
     "version": "Destiny",
     "stars": 5.07
    },
-   "DoubleTime4": {
+   "DT4": {
     "beatmapset_id": 616378,
     "beatmap_id": 1299942,
     "artist": "Masayoshi Minoshima",
@@ -619,7 +619,7 @@
     "version": "Pagli's Sonata",
     "stars": 6.49
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 811119,
     "beatmap_id": 1701563,
     "artist": "XX:me",
@@ -628,7 +628,7 @@
     "version": "Freedom",
     "stars": 6.35
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 775846,
     "beatmap_id": 1697021,
     "artist": "An",
@@ -637,7 +637,7 @@
     "version": "Miura's Extra",
     "stars": 6.24
    },
-   "HardRock3": {
+   "HR3": {
     "beatmapset_id": 797393,
     "beatmap_id": 1676675,
     "artist": "P4koo",
@@ -646,7 +646,7 @@
     "version": "milr_'s Expert",
     "stars": 5.63
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 477999,
     "beatmap_id": 1021024,
     "artist": "Ax feat.Natsukawa Yoko",
@@ -655,7 +655,7 @@
     "version": "Insane",
     "stars": 4.78
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 91791,
     "beatmap_id": 248474,
     "artist": "senya",
@@ -664,7 +664,7 @@
     "version": "SatelliteFrostMix",
     "stars": 5.03
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 798510,
     "beatmap_id": 1676795,
     "artist": "HAG",
@@ -673,7 +673,7 @@
     "version": "Insane",
     "stars": 4.76
    },
-   "DoubleTime4": {
+   "DT4": {
     "beatmapset_id": 462878,
     "beatmap_id": 991229,
     "artist": "Halozy",
@@ -783,7 +783,7 @@
     "version": "ExtrA",
     "stars": 5.92
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 741193,
     "beatmap_id": 1618753,
     "artist": "Fujimiya Kaori (CV: Amamiya Sora)",
@@ -792,7 +792,7 @@
     "version": "FCL's Extreme",
     "stars": 6.14
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 287377,
     "beatmap_id": 648443,
     "artist": "DJ TOTTO VS TOTTO",
@@ -801,7 +801,7 @@
     "version": "Expert",
     "stars": 5.49
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 739119,
     "beatmap_id": 1559749,
     "artist": "3L",
@@ -810,7 +810,7 @@
     "version": "Lunatic",
     "stars": 4.8
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 1041518,
     "beatmap_id": 2184660,
     "artist": "Hatsuki Yura",
@@ -819,7 +819,7 @@
     "version": "Insane",
     "stars": 4.64
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 46070,
     "beatmap_id": 144387,
     "artist": "Hanatan",
@@ -919,7 +919,7 @@
     "version": "Despair",
     "stars": 5.78
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 496985,
     "beatmap_id": 1057962,
     "artist": "HO-KAGO TEA TIME",
@@ -928,7 +928,7 @@
     "version": "extra",
     "stars": 6.02
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 149648,
     "beatmap_id": 374776,
     "artist": "Yooh",
@@ -937,7 +937,7 @@
     "version": "HalLoWeeN's EXHAUST",
     "stars": 5.41
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 347875,
     "beatmap_id": 792303,
     "artist": "Eri Sasaki",
@@ -946,7 +946,7 @@
     "version": "Memories",
     "stars": 4.66
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 92542,
     "beatmap_id": 250180,
     "artist": "Ceui",
@@ -955,7 +955,7 @@
     "version": "Valhalla",
     "stars": 4.78
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 366643,
     "beatmap_id": 806465,
     "artist": "ALiCE'S EMOTiON",
@@ -1040,7 +1040,7 @@
     "mapper": "gowww",
     "version": "Another"
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 924322,
     "beatmap_id": 2044512,
     "artist": "Wolpis Carter",
@@ -1048,7 +1048,7 @@
     "mapper": "dkblaze",
     "version": "Listle's Extra"
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 182271,
     "beatmap_id": 437202,
     "artist": "ginkiha",
@@ -1056,7 +1056,7 @@
     "mapper": "Kloyd",
     "version": "Expert"
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 562169,
     "beatmap_id": 1188553,
     "artist": "senya",
@@ -1064,7 +1064,7 @@
     "mapper": "-Mo-",
     "version": "Narcissu's Insane"
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 45450,
     "beatmap_id": 142099,
     "artist": "Yellow Zebra",

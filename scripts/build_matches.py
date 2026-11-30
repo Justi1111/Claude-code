@@ -89,12 +89,32 @@ def build(y):
             if kind=='match':
                 g['winner_team']=None if g['winner'] is None else (m['team_a'] if (g['winner']==colour_a) else m['team_b'])
         if kind=='match':
+            def tally(gs):
+                return (sum(1 for g in gs if g['winner_team']==m['team_a']),sum(1 for g in gs if g['winner_team']==m['team_b']))
             real=[g for g in games if not g['possible_warmup']]
-            wa=sum(1 for g in real if g['winner_team']==m['team_a']); wb=sum(1 for g in real if g['winner_team']==m['team_b'])
+            wiki=(m['score_a'],m['score_b']); reason=None
+            if tally(real)!=wiki:
+                # try to explain: drop up to 2 leading in-pool games (unflagged warmups), or the first of a consecutive replayed map
+                cands=[]
+                for k in (1,2): cands.append(('leading in-pool game(s) treated as warmup',real[:k]))
+                for i in range(len(real)-1):
+                    if real[i]['beatmap_id']==real[i+1]['beatmap_id']: cands.append(('map replayed/restarted; earlier result discarded',[real[i]]))
+                for i in range(len(real)-1):
+                    if real[i]['slot'] and real[i]['slot']==real[i+1]['slot']: cands.append(('same slot played twice; earlier result discarded',[real[i]]))
+                for why,drop in cands:
+                    keep=[g for g in real if g not in drop]
+                    if tally(keep)==wiki:
+                        for g in drop: g['possible_warmup']=True; g['warmup_inferred']=why
+                        real=keep; reason=why; break
+            wa,wb=tally(real)
             rec.update({'maps_won_a':wa,'maps_won_b':wb,'n_games':len(games),'n_warmup':len(games)-len(real)})
-            ok=(wa,wb)==(m['score_a'],m['score_b']); rec['score_matches_wiki']=ok
+            ok=(wa,wb)==wiki; rec['score_matches_wiki']=ok
+            if reason: rec['score_fixed_by']=reason; stats['explained']+=1
             stats['match_ok' if ok else 'match_mismatch']+=1
-            if not ok and not m['showmatch']: problems.append({'match_id':mid,'stage':stage,'teams':f"{m['team_a']} v {m['team_b']}",'wiki':f"{m['score_a']}-{m['score_b']}",'lobby':f'{wa}-{wb}','n_games':len(games),'n_warmup':len(games)-len(real)})
+            if reason: problems.append({'match_id':mid,'stage':stage,'teams':f"{m['team_a']} v {m['team_b']}",'wiki':f"{wiki[0]}-{wiki[1]}",'lobby':f'{wa}-{wb}','n_games':len(games),'n_warmup':len(games)-len(real),'reason':reason,'resolved':True})
+            if not ok and not m['showmatch']:
+                why='wiki score invalid' if (wiki[0] is None or wiki[0]<0 or wiki[1]<0 or sum(wiki)==0) else ('lobby has fewer maps than wiki total: forfeit/defaults/missing games or wiki typo' if len(real)<sum(wiki) else 'lobby has more decided maps than wiki: unexplained (replays/aborts/wiki typo)')
+                problems.append({'match_id':mid,'stage':stage,'teams':f"{m['team_a']} v {m['team_b']}",'wiki':f"{wiki[0]}-{wiki[1]}",'lobby':f'{wa}-{wb}','n_games':len(games),'n_warmup':len(games)-len(real),'reason':why,'resolved':False})
         rec['games']=games
         out.append(rec)
         for u in d['users']: pass

@@ -81,7 +81,7 @@
     "version": "CANDY PANIC BOMB!",
     "stars": 7.9
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 1504153,
     "beatmap_id": 3081546,
     "artist": "Roselia",
@@ -90,7 +90,7 @@
     "version": "Radiant",
     "stars": 7.17
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 1631947,
     "beatmap_id": 3331199,
     "artist": "KUMOKIRI",
@@ -99,7 +99,7 @@
     "version": "Ozma",
     "stars": 6.43
    },
-   "HardRock3": {
+   "HR3": {
     "beatmapset_id": 1633205,
     "beatmap_id": 3333660,
     "artist": "tarolabo",
@@ -108,7 +108,7 @@
     "version": "Arcane OWC",
     "stars": 6.83
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 1633147,
     "beatmap_id": 3333570,
     "artist": "nano.RIPE",
@@ -117,7 +117,7 @@
     "version": "Delisa and Miranda womanitized collab",
     "stars": 5.49
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 1633156,
     "beatmap_id": 3333586,
     "artist": "Nightwish",
@@ -126,7 +126,7 @@
     "version": "Insane (OWC)",
     "stars": 5.14
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 1633270,
     "beatmap_id": 3333770,
     "artist": "Emiru no Aishita Tsukiyo ni Dai San Gensou Kyoku wo",
@@ -135,7 +135,7 @@
     "version": "Insane",
     "stars": 5.56
    },
-   "DoubleTime4": {
+   "DT4": {
     "beatmapset_id": 1633242,
     "beatmap_id": 3333734,
     "artist": "USAO",
@@ -263,7 +263,7 @@
     "version": "Festival",
     "stars": 6.99
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 182815,
     "beatmap_id": 438187,
     "artist": "Denkishiki Karen Ongaku Shuudan",
@@ -272,7 +272,7 @@
     "version": "Extra",
     "stars": 6.81
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 1431935,
     "beatmap_id": 2947341,
     "artist": "solfa",
@@ -281,7 +281,7 @@
     "version": "awa",
     "stars": 6.53
    },
-   "HardRock3": {
+   "HR3": {
     "beatmapset_id": 1627494,
     "beatmap_id": 3322603,
     "artist": "Raphlesia",
@@ -290,7 +290,7 @@
     "version": "coupe du monde 2006",
     "stars": 6.62
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 1614390,
     "beatmap_id": 3320894,
     "artist": "MomoKurotei Ichimon",
@@ -298,7 +298,7 @@
     "mapper": "alden",
     "version": "smile (owc ver.)"
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 1627491,
     "beatmap_id": 3322598,
     "artist": "A-One feat, Hanatan",
@@ -307,7 +307,7 @@
     "version": "Insane",
     "stars": 4.81
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 166062,
     "beatmap_id": 859667,
     "artist": "Lime",
@@ -316,7 +316,7 @@
     "version": "Another",
     "stars": 5.21
    },
-   "DoubleTime4": {
+   "DT4": {
     "beatmapset_id": 1627501,
     "beatmap_id": 3322610,
     "artist": "Hatsuki Yura",
@@ -444,7 +444,7 @@
     "version": "Toxic crush",
     "stars": 6.82
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 395846,
     "beatmap_id": 861381,
     "artist": "MY FIRST STORY",
@@ -453,7 +453,7 @@
     "version": "Isolation",
     "stars": 6.62
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 1621892,
     "beatmap_id": 3311344,
     "artist": "WHITEFISTS",
@@ -462,7 +462,7 @@
     "version": "Beyond",
     "stars": 6.49
    },
-   "HardRock3": {
+   "HR3": {
     "beatmapset_id": 1621683,
     "beatmap_id": 3311036,
     "artist": "Hana",
@@ -471,7 +471,7 @@
     "version": "Facade",
     "stars": 6.54
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 1271945,
     "beatmap_id": 2643135,
     "artist": "Yousei Teikoku",
@@ -480,7 +480,7 @@
     "version": "Immure",
     "stars": 5.14
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 1621910,
     "beatmap_id": 3311366,
     "artist": "ZUN",
@@ -489,7 +489,7 @@
     "version": "Lunatic",
     "stars": 5.24
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 105686,
     "beatmap_id": 277274,
     "artist": "Chase & Status feat. Plan B",
@@ -498,7 +498,7 @@
     "version": "Nemis",
     "stars": 5.12
    },
-   "DoubleTime4": {
+   "DT4": {
     "beatmapset_id": 1621901,
     "beatmap_id": 3311356,
     "artist": "Malk De Koijn",
@@ -625,7 +625,7 @@
     "version": "High Noon",
     "stars": 6.72
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 1267328,
     "beatmap_id": 2633812,
     "artist": "Wavves",
@@ -634,7 +634,7 @@
     "version": "Stupid",
     "stars": 6.3
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 1615776,
     "beatmap_id": 3298820,
     "artist": "Dimrain47",
@@ -643,7 +643,7 @@
     "version": "Ex†ra",
     "stars": 6.11
    },
-   "HardRock3": {
+   "HR3": {
     "beatmapset_id": 1063804,
     "beatmap_id": 2229381,
     "artist": "True Damage",
@@ -652,7 +652,7 @@
     "version": "Prestige",
     "stars": 6.1
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 235836,
     "beatmap_id": 546514,
     "artist": "Printemps",
@@ -661,7 +661,7 @@
     "version": "Friends",
     "stars": 5.09
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 1616029,
     "beatmap_id": 3299371,
     "artist": "-45",
@@ -670,7 +670,7 @@
     "version": "Insane",
     "stars": 4.73
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 1543580,
     "beatmap_id": 3155184,
     "artist": "Hatsuki Yura",
@@ -679,7 +679,7 @@
     "version": "Insane OTST",
     "stars": 4.9
    },
-   "DoubleTime4": {
+   "DT4": {
     "beatmapset_id": 13994,
     "beatmap_id": 53340,
     "artist": "Dio ft. Sef",
@@ -787,7 +787,7 @@
     "version": "Oni",
     "stars": 6.05
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 431697,
     "beatmap_id": 990396,
     "artist": "USAO",
@@ -796,7 +796,7 @@
     "version": "TWERK",
     "stars": 6.25
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 1610221,
     "beatmap_id": 3287751,
     "artist": "lapix",
@@ -805,7 +805,7 @@
     "version": "Another Slight Buff",
     "stars": 5.33
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 1610217,
     "beatmap_id": 3287743,
     "artist": "Hana",
@@ -814,7 +814,7 @@
     "version": "Insane",
     "stars": 5.1
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 1609956,
     "beatmap_id": 3287252,
     "artist": "senya",
@@ -823,7 +823,7 @@
     "version": "Lunatic",
     "stars": 4.9
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 1464373,
     "beatmap_id": 3142329,
     "artist": "Hatsuki Yura",
@@ -924,7 +924,7 @@
     "version": "",
     "stars": 5.51
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 87547,
     "beatmap_id": 240689,
     "artist": "jippusu",
@@ -933,7 +933,7 @@
     "version": "RLC",
     "stars": 6.28
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 1514096,
     "beatmap_id": 3099848,
     "artist": "P4koo",
@@ -942,7 +942,7 @@
     "version": "Ex",
     "stars": 5.93
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 1604602,
     "beatmap_id": 3276673,
     "artist": "Chata",
@@ -951,7 +951,7 @@
     "version": "Flowers",
     "stars": 4.83
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 1604680,
     "beatmap_id": 3276823,
     "artist": "felys feat. Natsukawa Yoko",
@@ -960,7 +960,7 @@
     "version": "Insane",
     "stars": 4.66
    },
-   "DoubleTime3": {
+   "DT3": {
     "beatmapset_id": 1381135,
     "beatmap_id": 3276774,
     "artist": "ZUN",
@@ -1046,7 +1046,7 @@
     "mapper": "Halfslashed",
     "version": "Extra Stage"
    },
-   "HardRock1": {
+   "HR1": {
     "beatmapset_id": 1597607,
     "beatmap_id": 3262706,
     "artist": "Nakamura Meiko",
@@ -1054,7 +1054,7 @@
     "mapper": "Yogurtt",
     "version": "Cataclysm"
    },
-   "HardRock2": {
+   "HR2": {
     "beatmapset_id": 1597825,
     "beatmap_id": 3263175,
     "artist": "Lime",
@@ -1062,7 +1062,7 @@
     "mapper": "Kloyd",
     "version": "Hamlet"
    },
-   "DoubleTime1": {
+   "DT1": {
     "beatmapset_id": 1597789,
     "beatmap_id": 3263112,
     "artist": "Ito Kanako",
@@ -1070,7 +1070,7 @@
     "mapper": "ImpurePug",
     "version": "Insane"
    },
-   "DoubleTime2": {
+   "DT2": {
     "beatmapset_id": 1597755,
     "beatmap_id": 3263028,
     "artist": "-45",

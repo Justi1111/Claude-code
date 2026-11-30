@@ -6,6 +6,8 @@
 "wiki": "7-4",
 "lobby": "6-6",
 "n_games": 12,
-"n_warmup": 0
+"n_warmup": 0,
+"reason": "lobby has more decided maps than wiki: unexplained (replays/aborts/wiki typo)",
+"resolved": false
 }
 ]

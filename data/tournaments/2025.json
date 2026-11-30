@@ -53,389 +53,454 @@
    "seed": 30,
    "placement": "25th",
    "bracket_seed": 30,
-   "final_rank": 25
+   "final_rank": 25,
+   "last_stage": "Round of 16"
   },
   "Australia": {
    "code": "AU",
    "seed": 3,
    "placement": "3rd",
    "bracket_seed": 3,
-   "final_rank": 3
+   "final_rank": 3,
+   "last_stage": "Grand Finals"
   },
   "Austria": {
    "code": "AT",
    "seed": 17,
    "placement": "17th",
    "bracket_seed": 17,
-   "final_rank": 17
+   "final_rank": 17,
+   "last_stage": "Quarterfinals"
   },
   "Belarus": {
    "code": "BY",
    "seed": 41,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Belgium": {
    "code": "BE",
    "seed": 38,
-   "placement": null
+   "placement": "Won last match (Group stage)",
+   "last_stage": "Group stage"
   },
   "Bosnia and Herzegovina": {
    "code": "BA",
    "seed": 56,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Brazil": {
    "code": "BR",
    "seed": 11,
    "placement": "13th",
    "bracket_seed": 12,
-   "final_rank": 13
+   "final_rank": 13,
+   "last_stage": "Quarterfinals"
   },
   "Bulgaria": {
    "code": "BG",
    "seed": 55,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Canada": {
    "code": "CA",
    "seed": 4,
    "placement": "4th",
    "bracket_seed": 4,
-   "final_rank": 4
+   "final_rank": 4,
+   "last_stage": "Finals"
   },
   "Chile": {
    "code": "CL",
    "seed": 10,
    "placement": "9th",
    "bracket_seed": 11,
-   "final_rank": 9
+   "final_rank": 9,
+   "last_stage": "Semifinals"
   },
   "China": {
    "code": "CN",
    "seed": 9,
    "placement": "9th",
    "bracket_seed": 9,
-   "final_rank": 9
+   "final_rank": 9,
+   "last_stage": "Semifinals"
   },
   "Colombia": {
    "code": "CO",
    "seed": 43,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Croatia": {
    "code": "HR",
    "seed": 57,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Czechia": {
    "code": "CZ",
    "seed": 53,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Denmark": {
    "code": "DK",
    "seed": 37,
-   "placement": null
+   "placement": "Lost in Group stage",
+   "last_stage": "Group stage"
   },
   "Estonia": {
    "code": "EE",
    "seed": 61,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Finland": {
    "code": "FI",
    "seed": 22,
    "placement": "17th",
    "bracket_seed": 18,
-   "final_rank": 17
+   "final_rank": 17,
+   "last_stage": "Quarterfinals"
   },
   "France": {
    "code": "FR",
    "seed": 15,
    "placement": "13th",
    "bracket_seed": 15,
-   "final_rank": 13
+   "final_rank": 13,
+   "last_stage": "Quarterfinals"
   },
   "Georgia": {
    "code": "GE",
    "seed": 60,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Germany": {
    "code": "DE",
    "seed": 5,
    "placement": "5th",
    "bracket_seed": 5,
-   "final_rank": 5
+   "final_rank": 5,
+   "last_stage": "Finals"
   },
   "Greece": {
    "code": "GR",
    "seed": 35,
-   "placement": null
+   "placement": "Lost in Group stage",
+   "last_stage": "Group stage"
   },
   "Hong Kong": {
    "code": "HK",
    "seed": 40,
-   "placement": null
+   "placement": "Won last match (Group stage)",
+   "last_stage": "Group stage"
   },
   "Hungary": {
    "code": "HU",
    "seed": 44,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "India": {
    "code": "IN",
    "seed": 46,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Indonesia": {
    "code": "ID",
    "seed": 18,
    "placement": "17th",
    "bracket_seed": 22,
-   "final_rank": 17
+   "final_rank": 17,
+   "last_stage": "Quarterfinals"
   },
   "Ireland": {
    "code": "IE",
    "seed": 63,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Israel": {
    "code": "IL",
    "seed": 42,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Italy": {
    "code": "IT",
    "seed": 23,
    "placement": "25th",
    "bracket_seed": 23,
-   "final_rank": 25
+   "final_rank": 25,
+   "last_stage": "Round of 16"
   },
   "Japan": {
    "code": "JP",
    "seed": 28,
    "placement": "17th",
    "bracket_seed": 28,
-   "final_rank": 17
+   "final_rank": 17,
+   "last_stage": "Quarterfinals"
   },
   "Kazakhstan": {
    "code": "KZ",
    "seed": 27,
    "placement": "25th",
    "bracket_seed": 27,
-   "final_rank": 25
+   "final_rank": 25,
+   "last_stage": "Round of 16"
   },
   "Kyrgyzstan": {
    "code": "KG",
    "seed": 65,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Latvia": {
    "code": "LV",
    "seed": 51,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Lithuania": {
    "code": "LT",
    "seed": 49,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Macau": {
    "code": "MO",
    "seed": 54,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Malaysia": {
    "code": "MY",
    "seed": 33,
    "placement": "25th",
    "bracket_seed": 29,
-   "final_rank": 25
+   "final_rank": 25,
+   "last_stage": "Round of 16"
   },
   "Malta": {
    "code": "MT",
    "seed": 58,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Mexico": {
    "code": "MX",
    "seed": 50,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Mongolia": {
    "code": "MN",
    "seed": 64,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Netherlands": {
    "code": "NL",
    "seed": 24,
    "placement": "25th",
    "bracket_seed": 24,
-   "final_rank": 25
+   "final_rank": 25,
+   "last_stage": "Round of 16"
   },
   "New Zealand": {
    "code": "NZ",
    "seed": 16,
    "placement": "7th",
    "bracket_seed": 10,
-   "final_rank": 7
+   "final_rank": 7,
+   "last_stage": "Semifinals"
   },
   "North Macedonia": {
    "code": "MK",
    "seed": 62,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Norway": {
    "code": "NO",
    "seed": 13,
    "placement": "9th",
    "bracket_seed": 13,
-   "final_rank": 9
+   "final_rank": 9,
+   "last_stage": "Semifinals"
   },
   "Peru": {
    "code": "PE",
    "seed": 39,
    "placement": "25th",
    "bracket_seed": 31,
-   "final_rank": 25
+   "final_rank": 25,
+   "last_stage": "Round of 16"
   },
   "Philippines": {
    "code": "PH",
    "seed": 14,
    "placement": "13th",
    "bracket_seed": 16,
-   "final_rank": 13
+   "final_rank": 13,
+   "last_stage": "Quarterfinals"
   },
   "Poland": {
    "code": "PL",
    "seed": 1,
    "placement": "1st",
    "bracket_seed": 1,
-   "final_rank": 1
+   "final_rank": 1,
+   "last_stage": "Grand Finals"
   },
   "Portugal": {
    "code": "PT",
    "seed": 36,
-   "placement": null
+   "placement": "Lost in Group stage",
+   "last_stage": "Group stage"
   },
   "Puerto Rico": {
    "code": "PR",
    "seed": 59,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Romania": {
    "code": "RO",
    "seed": 12,
    "placement": "17th",
    "bracket_seed": 14,
-   "final_rank": 17
+   "final_rank": 17,
+   "last_stage": "Quarterfinals"
   },
   "Russian Federation": {
    "code": "RU",
    "seed": 8,
    "placement": "7th",
    "bracket_seed": 8,
-   "final_rank": 7
+   "final_rank": 7,
+   "last_stage": "Semifinals"
   },
   "Saudi Arabia": {
    "code": "SA",
    "seed": 47,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Singapore": {
    "code": "SG",
    "seed": 31,
    "placement": "25th",
    "bracket_seed": 32,
-   "final_rank": 25
+   "final_rank": 25,
+   "last_stage": "Round of 16"
   },
   "Slovakia": {
    "code": "SK",
    "seed": 45,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "South Korea": {
    "code": "KR",
    "seed": 6,
    "placement": "5th",
    "bracket_seed": 6,
-   "final_rank": 5
+   "final_rank": 5,
+   "last_stage": "Finals"
   },
   "Spain": {
    "code": "ES",
    "seed": 20,
    "placement": "17th",
    "bracket_seed": 19,
-   "final_rank": 17
+   "final_rank": 17,
+   "last_stage": "Quarterfinals"
   },
   "Sweden": {
    "code": "SE",
    "seed": 19,
    "placement": "17th",
    "bracket_seed": 20,
-   "final_rank": 17
+   "final_rank": 17,
+   "last_stage": "Quarterfinals"
   },
   "Switzerland": {
    "code": "CH",
    "seed": 48,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "Taiwan": {
    "code": "TW",
    "seed": 26,
    "placement": "13th",
    "bracket_seed": 25,
-   "final_rank": 13
+   "final_rank": 13,
+   "last_stage": "Quarterfinals"
   },
   "Thailand": {
    "code": "TH",
    "seed": 21,
    "placement": "25th",
    "bracket_seed": 21,
-   "final_rank": 25
+   "final_rank": 25,
+   "last_stage": "Round of 16"
   },
   "Türkiye": {
    "code": "TR",
    "seed": 25,
    "placement": "17th",
    "bracket_seed": 26,
-   "final_rank": 17
+   "final_rank": 17,
+   "last_stage": "Quarterfinals"
   },
   "Ukraine": {
    "code": "UA",
    "seed": 29,
-   "placement": null
+   "placement": "Lost in Group stage",
+   "last_stage": "Group stage"
   },
   "United Arab Emirates": {
    "code": "AE",
    "seed": 52,
-   "placement": null
+   "placement": "No bracket/group match played",
+   "last_stage": null
   },
   "United Kingdom": {
    "code": "GB",
    "seed": 7,
    "placement": "9th",
    "bracket_seed": 7,
-   "final_rank": 9
+   "final_rank": 9,
+   "last_stage": "Semifinals"
   },
   "United States": {
    "code": "US",
    "seed": 2,
    "placement": "2nd",
    "bracket_seed": 2,
-   "final_rank": 2
+   "final_rank": 2,
+   "last_stage": "Grand Finals"
   },
   "Uruguay": {
    "code": "UY",
    "seed": 34,
-   "placement": null
+   "placement": "Lost in Group stage",
+   "last_stage": "Group stage"
   },
   "Vietnam": {
    "code": "VN",
    "seed": 32,
-   "placement": null
+   "placement": "Won last match (Group stage)",
+   "last_stage": "Group stage"
   }
  },
  "matches": [

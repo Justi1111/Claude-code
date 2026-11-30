@@ -1,0 +1,1202 @@
+{
+"source": "OWC 2023 information spreadsheet, tab history (Google Sheets); editions 2013-2023 (2013-2016 earlier name formats); DNP = did not participate",
+"teams": {
+"AR": {
+"team": "Argentina",
+"placements": {
+"2023": "25th - 32nd",
+"2022": "Qualifiers",
+"2021": "25th - 32nd",
+"2020": "17th - 24th",
+"2019": "Qualifiers",
+"2018": "Group Stage",
+"2017": "Group Stage",
+"2016": "13th - 16th",
+"2015": "Group Stage",
+"2014": "13th - 16th",
+"2013": "Group Stage",
+"#3": "5th - 8th",
+"#2": "9th - 16th",
+"#1": "17th - 28th"
+}
+},
+"AU": {
+"team": "Australia",
+"placements": {
+"2023": "3rd",
+"2022": "9th - 12th",
+"2021": "7th - 8th",
+"2020": "5th - 6th",
+"2019": "9th - 12th",
+"2018": "9th - 12th",
+"2017": "Group Stage",
+"2016": "13th - 16th",
+"2015": "Group Stage",
+"2014": "13th - 16th",
+"2013": "Group Stage",
+"#3": "5th - 8th",
+"#2": "Group Stage",
+"#1": "DNP"
+}
+},
+"AT": {
+"team": "Austria",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "25th - 32nd",
+"2020": "25th - 32nd",
+"2019": "17th - 24th",
+"2018": "Group Stage",
+"2017": "13th - 16th",
+"2016": "Group Stage",
+"2015": "7th - 8th",
+"2014": "5th - 6th",
+"2013": "5th - 8th",
+"#3": "DNP",
+"#2": "Group Stage",
+"#1": "9th - 16th"
+}
+},
+"BY": {
+"team": "Belarus",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"BE": {
+"team": "Belgium",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "25th - 32nd",
+"2018": "Group Stage",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "Group Stage",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"BR": {
+"team": "Brazil",
+"placements": {
+"2023": "13th - 16th",
+"2022": "13th - 16th",
+"2021": "13th - 16th",
+"2020": "5th - 6th",
+"2019": "7th - 8th",
+"2018": "7th - 8th",
+"2017": "9th - 12th",
+"2016": "9th - 12th",
+"2015": "9th - 12th",
+"2014": "Group Stage",
+"2013": "9th - 16th",
+"#3": "9th - 16th",
+"#2": "3rd",
+"#1": "17th - 28th"
+}
+},
+"BG": {
+"team": "Bulgaria",
+"placements": {
+"2023": "DNP",
+"2022": "Qualifiers",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "Group Stage",
+"#3": "DNP",
+"#2": "Group Stage",
+"#1": "DNP"
+}
+},
+"KH": {
+"team": "Cambodia",
+"placements": {
+"2023": "Qualifiers",
+"2022": "DNP",
+"2021": "Qualifiers",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"CA": {
+"team": "Canada",
+"placements": {
+"2023": "5th - 6th",
+"2022": "5th - 6th",
+"2021": "4th",
+"2020": "3rd",
+"2019": "5th - 6th",
+"2018": "5th - 6th",
+"2017": "9th - 12th",
+"2016": "9th - 12th",
+"2015": "9th - 12th",
+"2014": "Group Stage",
+"2013": "Group Stage",
+"#3": "Group Stage",
+"#2": "9th - 16th",
+"#1": "17th - 28th"
+}
+},
+"CL": {
+"team": "Chile",
+"placements": {
+"2023": "7th - 8th",
+"2022": "25th - 32nd",
+"2021": "17th - 24th",
+"2020": "17th - 24th",
+"2019": "17th - 24th",
+"2018": "Group Stage",
+"2017": "Group Stage",
+"2016": "Group Stage",
+"2015": "DNP",
+"2014": "Group Stage",
+"2013": "Group Stage",
+"#3": "DNP",
+"#2": "9th - 16th",
+"#1": "4th"
+}
+},
+"CN": {
+"team": "China",
+"placements": {
+"2023": "9th - 12th",
+"2022": "DQ",
+"2021": "13th - 16th",
+"2020": "9th - 12th",
+"2019": "13th - 16th",
+"2018": "13th - 16th",
+"2017": "Group Stage",
+"2016": "2nd",
+"2015": "2nd",
+"2014": "9th - 12th",
+"2013": "5th - 8th",
+"#3": "Group Stage",
+"#2": "DNP",
+"#1": "17th - 28th"
+}
+},
+"CO": {
+"team": "Colombia",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"HR": {
+"team": "Croatia",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"CZ": {
+"team": "Czech Republic",
+"placements": {
+"2023": "Qualifiers",
+"2022": "25th - 32nd",
+"2021": "25th - 32nd",
+"2020": "Qualifiers",
+"2019": "25th - 32nd",
+"2018": "Group Stage",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"DK": {
+"team": "Denmark",
+"placements": {
+"2023": "Qualifiers",
+"2022": "17th - 24th",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "25th - 32nd",
+"2018": "13th - 16th",
+"2017": "13th - 16th",
+"2016": "Group Stage",
+"2015": "DNP",
+"2014": "Group Stage",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "Group Stage",
+"#1": "DNP"
+}
+},
+"DO": {
+"team": "Dominican Republic",
+"placements": {
+"2023": "DNP",
+"2022": "DNP",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "9th - 16th"
+}
+},
+"EE": {
+"team": "Estonia",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "25th - 32nd",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "Group Stage",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"FI": {
+"team": "Finland",
+"placements": {
+"2023": "17th - 24th",
+"2022": "17th - 24th",
+"2021": "17th - 24th",
+"2020": "17th - 24th",
+"2019": "25th - 32nd",
+"2018": "Group Stage",
+"2017": "Group Stage",
+"2016": "9th - 12th",
+"2015": "13th - 16th",
+"2014": "Group Stage",
+"2013": "Group Stage",
+"#3": "Group Stage",
+"#2": "Group Stage",
+"#1": "17th - 28th"
+}
+},
+"FR": {
+"team": "France",
+"placements": {
+"2023": "13th - 16th",
+"2022": "9th - 12th",
+"2021": "13th - 16th",
+"2020": "13th - 16th",
+"2019": "13th - 16th",
+"2018": "Group Stage",
+"2017": "Group Stage",
+"2016": "7th - 8th",
+"2015": "9th - 12th",
+"2014": "13th - 16th",
+"2013": "9th - 16th",
+"#3": "Group Stage",
+"#2": "5th - 8th",
+"#1": "9th - 16th"
+}
+},
+"DE": {
+"team": "Germany",
+"placements": {
+"2023": "4th",
+"2022": "3rd",
+"2021": "2nd",
+"2020": "2nd",
+"2019": "4th",
+"2018": "3rd",
+"2017": "5th - 6th",
+"2016": "5th - 6th",
+"2015": "5th - 6th",
+"2014": "3rd",
+"2013": "5th - 8th",
+"#3": "5th - 8th",
+"#2": "9th - 16th",
+"#1": "9th - 16th"
+}
+},
+"GR": {
+"team": "Greece",
+"placements": {
+"2023": "DNP",
+"2022": "Qualifiers",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "Group Stage",
+"2015": "Group Stage",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"HK": {
+"team": "Hong Kong",
+"placements": {
+"2023": "17th - 24th",
+"2022": "7th - 8th",
+"2021": "5th - 6th",
+"2020": "9th - 12th",
+"2019": "7th - 8th",
+"2018": "9th - 12th",
+"2017": "9th - 12th",
+"2016": "Group Stage",
+"2015": "5th - 6th",
+"2014": "Group Stage",
+"2013": "9th - 16th",
+"#3": "Group Stage",
+"#2": "Group Stage",
+"#1": "DNP"
+}
+},
+"HU": {
+"team": "Hungary",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "Qualifiers",
+"2018": "DNP",
+"2017": "Group Stage",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "9th - 16th",
+"#1": "DNP"
+}
+},
+"IN": {
+"team": "India",
+"placements": {
+"2023": "Qualifiers",
+"2022": "DNP",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"ID": {
+"team": "Indonesia",
+"placements": {
+"2023": "13th - 16th",
+"2022": "9th - 12th",
+"2021": "17th - 24th",
+"2020": "7th - 8th",
+"2019": "13th - 16th",
+"2018": "Group Stage",
+"2017": "Group Stage",
+"2016": "Group Stage",
+"2015": "DNP",
+"2014": "Group Stage",
+"2013": "Group Stage",
+"#3": "Group Stage",
+"#2": "Group Stage",
+"#1": "17th - 28th"
+}
+},
+"IL": {
+"team": "Israel",
+"placements": {
+"2023": "Qualifiers",
+"2022": "25th - 32nd",
+"2021": "Qualifiers",
+"2020": "25th - 32nd",
+"2019": "Qualifiers",
+"2018": "DNP",
+"2017": "Group Stage",
+"2016": "Group Stage",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"IT": {
+"team": "Italy",
+"placements": {
+"2023": "17th - 24th",
+"2022": "17th - 24th",
+"2021": "Qualifiers",
+"2020": "17th - 24th",
+"2019": "13th - 16th",
+"2018": "Group Stage",
+"2017": "Group Stage",
+"2016": "13th - 16th",
+"2015": "Group Stage",
+"2014": "Group Stage",
+"2013": "Group Stage",
+"#3": "9th - 16th",
+"#2": "DNP",
+"#1": "5th - 8th"
+}
+},
+"JP": {
+"team": "Japan",
+"placements": {
+"2023": "17th - 24th",
+"2022": "17th - 24th",
+"2021": "9th - 12th",
+"2020": "4th",
+"2019": "17th - 24th",
+"2018": "5th - 6th",
+"2017": "13th - 16th",
+"2016": "DNP",
+"2015": "Group Stage",
+"2014": "1st",
+"2013": "5th - 8th",
+"#3": "2nd",
+"#2": "2nd",
+"#1": "5th - 8th"
+}
+},
+"KZ": {
+"team": "Kazakhstan",
+"placements": {
+"2023": "25th - 32nd",
+"2022": "Qualifiers",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"LV": {
+"team": "Latvia",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "25th - 32nd",
+"2018": "DNP",
+"2017": "Group Stage",
+"2016": "Group Stage",
+"2015": "Group Stage",
+"2014": "DNP",
+"2013": "9th - 16th",
+"#3": "Group Stage",
+"#2": "Group Stage",
+"#1": "DNP"
+}
+},
+"LT": {
+"team": "Lithuania",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "Group Stage",
+"2014": "Group Stage",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"MO": {
+"team": "Macau",
+"placements": {
+"2023": "DNP",
+"2022": "DNP",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "Group Stage",
+"#2": "DNP",
+"#1": "17th - 28th"
+}
+},
+"MY": {
+"team": "Malaysia",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "25th - 32nd",
+"2020": "17th - 24th",
+"2019": "Qualifiers",
+"2018": "DNP",
+"2017": "Group Stage",
+"2016": "DNP",
+"2015": "13th - 16th",
+"2014": "Group Stage",
+"2013": "DNP",
+"#3": "9th - 16th",
+"#2": "9th - 16th",
+"#1": "9th - 16th"
+}
+},
+"MX": {
+"team": "Mexico",
+"placements": {
+"2023": "25th - 32nd",
+"2022": "25th - 32nd",
+"2021": "25th - 32nd",
+"2020": "25th - 32nd",
+"2019": "25th - 32nd",
+"2018": "Group Stage",
+"2017": "Group Stage",
+"2016": "Group Stage",
+"2015": "Group Stage",
+"2014": "Group Stage",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"MN": {
+"team": "Mongolia",
+"placements": {
+"2023": "Qualifiers",
+"2022": "DNP",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"NL": {
+"team": "Netherlands",
+"placements": {
+"2023": "25th - 32nd",
+"2022": "Qualifiers",
+"2021": "17th - 24th",
+"2020": "25th - 32nd",
+"2019": "17th - 24th",
+"2018": "13th - 16th",
+"2017": "9th - 12th",
+"2016": "Group Stage",
+"2015": "Group Stage",
+"2014": "7th - 8th",
+"2013": "9th - 16th",
+"#3": "4th",
+"#2": "5th - 8th",
+"#1": "2nd"
+}
+},
+"NZ": {
+"team": "New Zealand",
+"placements": {
+"2023": "25th - 32nd",
+"2022": "25th - 32nd",
+"2021": "Qualifiers",
+"2020": "DNP",
+"2019": "17th - 24th",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "Group Stage",
+"2015": "Group Stage",
+"2014": "Group Stage",
+"2013": "Group Stage",
+"#3": "Group Stage",
+"#2": "Group Stage",
+"#1": "9th - 16th"
+}
+},
+"NO": {
+"team": "Norway",
+"placements": {
+"2023": "17th - 24th",
+"2022": "17th - 24th",
+"2021": "17th - 24th",
+"2020": "25th - 32nd",
+"2019": "17th - 24th",
+"2018": "9th - 12th",
+"2017": "7th - 8th",
+"2016": "13th - 16th",
+"2015": "7th - 8th",
+"2014": "Group Stage",
+"2013": "Group Stage",
+"#3": "9th - 16th",
+"#2": "Group Stage",
+"#1": "DNP"
+}
+},
+"PA": {
+"team": "Panama",
+"placements": {
+"2023": "Qualifiers",
+"2022": "DNP",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"PE": {
+"team": "Peru",
+"placements": {
+"2023": "DNP",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"PH": {
+"team": "Philippines",
+"placements": {
+"2023": "5th - 6th",
+"2022": "13th - 16th",
+"2021": "17th - 24th",
+"2020": "17th - 24th",
+"2019": "Qualifiers",
+"2018": "DNP",
+"2017": "Group Stage",
+"2016": "Group Stage",
+"2015": "Group Stage",
+"2014": "Group Stage",
+"2013": "Group Stage",
+"#3": "9th - 16th",
+"#2": "Group Stage",
+"#1": "17th - 28th"
+}
+},
+"PL": {
+"team": "Poland",
+"placements": {
+"2023": "7th - 8th",
+"2022": "4th",
+"2021": "9th - 12th",
+"2020": "13th - 16th",
+"2019": "9th - 12th",
+"2018": "Group Stage",
+"2017": "1st",
+"2016": "7th - 8th",
+"2015": "3rd",
+"2014": "2nd",
+"2013": "3rd",
+"#3": "5th - 8th",
+"#2": "5th - 8th",
+"#1": "5th - 8th"
+}
+},
+"PT": {
+"team": "Portugal",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "Qualifiers",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "Group Stage",
+"2014": "Group Stage",
+"2013": "DNP",
+"#3": "Group Stage",
+"#2": "Group Stage",
+"#1": "17th - 28th"
+}
+},
+"RO": {
+"team": "Romania",
+"placements": {
+"2023": "17th - 24th",
+"2022": "5th - 6th",
+"2021": "7th - 8th",
+"2020": "17th - 24th",
+"2019": "9th - 12th",
+"2018": "13th - 16th",
+"2017": "Group Stage",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"RU": {
+"team": "Russian Federation",
+"placements": {
+"2023": "9th - 12th",
+"2022": "7th - 8th",
+"2021": "9th - 12th",
+"2020": "9th - 12th",
+"2019": "5th - 6th",
+"2018": "4th",
+"2017": "7th - 8th",
+"2016": "9th - 12th",
+"2015": "Group Stage",
+"2014": "9th - 12th",
+"2013": "9th - 16th",
+"#3": "9th - 16th",
+"#2": "4th",
+"#1": "17th - 28th"
+}
+},
+"SA": {
+"team": "Saudi Arabia",
+"placements": {
+"2023": "Qualifiers",
+"2022": "DNP",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"SG": {
+"team": "Singapore",
+"placements": {
+"2023": "17th - 24th",
+"2022": "13th - 16th",
+"2021": "17th - 24th",
+"2020": "13th - 16th",
+"2019": "17th - 24th",
+"2018": "Group Stage",
+"2017": "13th - 16th",
+"2016": "Group Stage",
+"2015": "Group Stage",
+"2014": "Group Stage",
+"2013": "Group Stage",
+"#3": "Group Stage",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"SK": {
+"team": "Slovakia",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "Qualifiers",
+"2018": "Group Stage",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"ZA": {
+"team": "South Africa",
+"placements": {
+"2023": "Qualifiers",
+"2022": "DNP",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"KR": {
+"team": "South Korea",
+"placements": {
+"2023": "2nd",
+"2022": "2nd",
+"2021": "3rd",
+"2020": "7th - 8th",
+"2019": "2nd",
+"2018": "9th - 12th",
+"2017": "4th",
+"2016": "3rd",
+"2015": "4th",
+"2014": "4th",
+"2013": "1st",
+"#3": "1st",
+"#2": "1st",
+"#1": "3rd"
+}
+},
+"ES": {
+"team": "Spain",
+"placements": {
+"2023": "25th - 32nd",
+"2022": "25th - 32nd",
+"2021": "25th - 32nd",
+"2020": "Qualifiers",
+"2019": "25th - 32nd",
+"2018": "Group Stage",
+"2017": "DNP",
+"2016": "Group Stage",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "17th - 28th"
+}
+},
+"SE": {
+"team": "Sweden",
+"placements": {
+"2023": "9th - 12th",
+"2022": "25th - 32nd",
+"2021": "13th - 16th",
+"2020": "17th - 24th",
+"2019": "17th - 24th",
+"2018": "Group Stage",
+"2017": "Group Stage",
+"2016": "Group Stage",
+"2015": "Group Stage",
+"2014": "9th - 12th",
+"2013": "Group Stage",
+"#3": "Group Stage",
+"#2": "Group Stage",
+"#1": "17th - 28th"
+}
+},
+"CH": {
+"team": "Switzerland",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "Qualifiers",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"TW": {
+"team": "Taiwan",
+"placements": {
+"2023": "25th - 32nd",
+"2022": "17th - 24th",
+"2021": "9th - 12th",
+"2020": "9th - 12th",
+"2019": "9th - 12th",
+"2018": "7th - 8th",
+"2017": "5th - 6th",
+"2016": "5th - 6th",
+"2015": "13th - 16th",
+"2014": "7th - 8th",
+"2013": "2nd",
+"#3": "3rd",
+"#2": "5th - 8th",
+"#1": "1st"
+}
+},
+"TH": {
+"team": "Thailand",
+"placements": {
+"2023": "17th - 24th",
+"2022": "17th - 24th",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "DNP",
+"2018": "Group Stage",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "9th - 12th",
+"2014": "DNP",
+"2013": "9th - 16th",
+"#3": "9th - 16th",
+"#2": "Group Stage",
+"#1": "DNP"
+}
+},
+"TR": {
+"team": "Turkey",
+"placements": {
+"2023": "25th - 32nd",
+"2022": "25th - 32nd",
+"2021": "17th - 24th",
+"2020": "25th - 32nd",
+"2019": "25th - 32nd",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "Group Stage",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"UA": {
+"team": "Ukraine",
+"placements": {
+"2023": "13th - 16th",
+"2022": "17th - 24th",
+"2021": "25th - 32nd",
+"2020": "25th - 32nd",
+"2019": "Qualifiers",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "Group Stage",
+"2015": "Group Stage",
+"2014": "9th - 12th",
+"2013": "DNP",
+"#3": "Group Stage",
+"#2": "9th - 16th",
+"#1": "9th - 16th"
+}
+},
+"AE": {
+"team": "United Arab Emirates",
+"placements": {
+"2023": "Qualifiers",
+"2022": "DNP",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"GB": {
+"team": "United Kingdom",
+"placements": {
+"2023": "9th - 12th",
+"2022": "13th - 16th",
+"2021": "5th - 6th",
+"2020": "13th - 16th",
+"2019": "3rd",
+"2018": "2nd",
+"2017": "3rd",
+"2016": "4th",
+"2015": "13th - 16th",
+"2014": "13th - 16th",
+"2013": "4th",
+"#3": "Group Stage",
+"#2": "DNP",
+"#1": "9th - 16th"
+}
+},
+"US": {
+"team": "United States",
+"placements": {
+"2023": "1st",
+"2022": "1st",
+"2021": "1st",
+"2020": "1st",
+"2019": "1st",
+"2018": "1st",
+"2017": "2nd",
+"2016": "1st",
+"2015": "1st",
+"2014": "5th - 6th",
+"2013": "9th - 16th",
+"#3": "9th - 16th",
+"#2": "9th - 16th",
+"#1": "5th - 8th"
+}
+},
+"UY": {
+"team": "Uruguay",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "25th - 32nd",
+"2020": "Qualifiers",
+"2019": "Qualifiers",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "Group Stage",
+"#2": "Group Stage",
+"#1": "DNP"
+}
+},
+"VE": {
+"team": "Venezuela",
+"placements": {
+"2023": "DNP",
+"2022": "DNP",
+"2021": "DNP",
+"2020": "DNP",
+"2019": "DNP",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "Group Stage",
+"#3": "DNP",
+"#2": "DNP",
+"#1": "DNP"
+}
+},
+"VN": {
+"team": "Vietnam",
+"placements": {
+"2023": "Qualifiers",
+"2022": "Qualifiers",
+"2021": "Qualifiers",
+"2020": "Qualifiers",
+"2019": "Qualifiers",
+"2018": "DNP",
+"2017": "DNP",
+"2016": "DNP",
+"2015": "DNP",
+"2014": "DNP",
+"2013": "DNP",
+"#3": "DNP",
+"#2": "Group Stage",
+"#1": "DNP"
+}
+}
+}
+}

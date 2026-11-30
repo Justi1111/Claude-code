@@ -4,27 +4,33 @@
 "stage": "Semifinals",
 "teams": "United States v Chile",
 "wiki": "6-0",
-"lobby": "7-0",
+"lobby": "6-0",
 "n_games": 7,
-"n_warmup": 0
+"n_warmup": 1,
+"reason": "leading in-pool game(s) treated as warmup",
+"resolved": true
 },
 {
 "match_id": 122193973,
 "stage": "Quarterfinals",
 "teams": "Norway v Thailand",
 "wiki": "6-3",
-"lobby": "6-4",
+"lobby": "6-3",
 "n_games": 10,
-"n_warmup": 0
+"n_warmup": 1,
+"reason": "leading in-pool game(s) treated as warmup",
+"resolved": true
 },
 {
 "match_id": 122195939,
 "stage": "Quarterfinals",
 "teams": "Chile v Canada",
 "wiki": "6-2",
-"lobby": "7-2",
+"lobby": "6-2",
 "n_games": 9,
-"n_warmup": 0
+"n_warmup": 1,
+"reason": "leading in-pool game(s) treated as warmup",
+"resolved": true
 },
 {
 "match_id": 122199612,
@@ -33,16 +39,20 @@
 "wiki": "6-2",
 "lobby": "6-3",
 "n_games": 9,
-"n_warmup": 0
+"n_warmup": 0,
+"reason": "lobby has more decided maps than wiki: unexplained (replays/aborts/wiki typo)",
+"resolved": false
 },
 {
 "match_id": 122199901,
 "stage": "Quarterfinals",
 "teams": "Hong Kong v Taiwan",
 "wiki": "6-2",
-"lobby": "7-2",
+"lobby": "6-2",
 "n_games": 9,
-"n_warmup": 0
+"n_warmup": 1,
+"reason": "leading in-pool game(s) treated as warmup",
+"resolved": true
 },
 {
 "match_id": 122200129,
@@ -51,34 +61,42 @@
 "wiki": "6-3",
 "lobby": "7-3",
 "n_games": 10,
-"n_warmup": 0
+"n_warmup": 0,
+"reason": "lobby has more decided maps than wiki: unexplained (replays/aborts/wiki typo)",
+"resolved": false
 },
 {
 "match_id": 122200443,
 "stage": "Quarterfinals",
 "teams": "Poland v Germany",
 "wiki": "6-1",
-"lobby": "7-1",
+"lobby": "6-1",
 "n_games": 8,
-"n_warmup": 0
+"n_warmup": 1,
+"reason": "leading in-pool game(s) treated as warmup",
+"resolved": true
 },
 {
 "match_id": 122200933,
 "stage": "Quarterfinals",
 "teams": "United States v United Kingdom",
 "wiki": "6-2",
-"lobby": "7-2",
+"lobby": "6-2",
 "n_games": 9,
-"n_warmup": 0
+"n_warmup": 1,
+"reason": "leading in-pool game(s) treated as warmup",
+"resolved": true
 },
 {
 "match_id": 122168337,
 "stage": "Round of 16",
 "teams": "Chile v Norway",
 "wiki": "6-0",
-"lobby": "7-0",
+"lobby": "6-0",
 "n_games": 7,
-"n_warmup": 0
+"n_warmup": 1,
+"reason": "leading in-pool game(s) treated as warmup",
+"resolved": true
 },
 {
 "match_id": 122096042,
@@ -87,7 +105,9 @@
 "wiki": "5-3",
 "lobby": "4-4",
 "n_games": 8,
-"n_warmup": 0
+"n_warmup": 0,
+"reason": "lobby has more decided maps than wiki: unexplained (replays/aborts/wiki typo)",
+"resolved": false
 },
 {
 "match_id": 122128322,
@@ -96,7 +116,9 @@
 "wiki": "5-0",
 "lobby": "3-2",
 "n_games": 5,
-"n_warmup": 0
+"n_warmup": 0,
+"reason": "lobby has more decided maps than wiki: unexplained (replays/aborts/wiki typo)",
+"resolved": false
 },
 {
 "match_id": 122135425,
@@ -105,6 +127,8 @@
 "wiki": "5-4",
 "lobby": "7-2",
 "n_games": 9,
-"n_warmup": 0
+"n_warmup": 0,
+"reason": "lobby has more decided maps than wiki: unexplained (replays/aborts/wiki typo)",
+"resolved": false
 }
 ]

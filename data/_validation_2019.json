@@ -4,9 +4,11 @@
 "stage": "Finals week 2",
 "teams": "United States v South Korea",
 "wiki": "7-0",
-"lobby": "8-0",
+"lobby": "7-0",
 "n_games": 10,
-"n_warmup": 2
+"n_warmup": 3,
+"reason": "leading in-pool game(s) treated as warmup",
+"resolved": true
 },
 {
 "match_id": 56634054,
@@ -15,6 +17,8 @@
 "wiki": "6-1",
 "lobby": "4-3",
 "n_games": 9,
-"n_warmup": 2
+"n_warmup": 2,
+"reason": "lobby has more decided maps than wiki: unexplained (replays/aborts/wiki typo)",
+"resolved": false
 }
 ]

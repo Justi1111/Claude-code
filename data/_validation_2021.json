@@ -4,9 +4,11 @@
 "stage": "Grand Finals",
 "teams": "United States v Germany",
 "wiki": "7-5",
-"lobby": "8-5",
+"lobby": "7-5",
 "n_games": 13,
-"n_warmup": 0
+"n_warmup": 1,
+"reason": "leading in-pool game(s) treated as warmup",
+"resolved": true
 },
 {
 "match_id": 94267511,
@@ -15,15 +17,19 @@
 "wiki": "7-6",
 "lobby": "6-7",
 "n_games": 13,
-"n_warmup": 0
+"n_warmup": 0,
+"reason": "lobby has more decided maps than wiki: unexplained (replays/aborts/wiki typo)",
+"resolved": false
 },
 {
 "match_id": 93254527,
 "stage": "Round of 16",
 "teams": "Canada v Taiwan",
 "wiki": "5-2",
-"lobby": "6-2",
+"lobby": "5-2",
 "n_games": 8,
-"n_warmup": 0
+"n_warmup": 1,
+"reason": "leading in-pool game(s) treated as warmup",
+"resolved": true
 }
 ]
