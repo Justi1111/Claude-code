@@ -18,6 +18,9 @@ CURRENT_YEAR = 2026
 PREV_YEAR_W = 0.35
 YEAR_W = {2026: 1.0, 2025: 0.35}
 LAMBDA_A, LAMBDA_D = 3.0, 8.0
+SLOT_LEVEL = False  # player offset per pool slot (NM1, NM2, HR2, ...) — slot number as skillset label (user idea)
+LAMBDA_E = 15.0     # shrinkage of slot offsets toward the mod offset
+OTHER_SLOTS = False  # also learn slot offsets from non-OWC tournaments (their slot conventions differ)
 TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
 SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)
 OTHER_W = 1.5  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]; backtest-chosen
@@ -44,6 +47,15 @@ def cat_of(slot):
         if slot.startswith(c):
             return c
     return None
+
+
+def slot_key(slot):
+    """'NM2' -> 'NM2'; TB and unknown -> None (TB is already its own category)."""
+    c = cat_of(slot)
+    if not c or c == 'TB':
+        return None
+    num = ''.join(ch for ch in slot[len(c):] if ch.isdigit())
+    return c + num if num else None
 
 
 def _ts(s):
@@ -79,7 +91,7 @@ def load_obs(before=None, tau=None):
                     ww = w
                     if tau and y == max(YEAR_W):
                         ww = w * (0.4 + 0.6 * math.exp(-max((ref - _ts(x['start'])).days, 0) / tau))
-                    obs.append((uid, (y, g['beatmap_id'], c), c, math.log(s), ww, team, x['start']))
+                    obs.append((uid, (y, g['beatmap_id'], c), c, math.log(s), ww, team, x['start'], slot_key(g.get('slot'))))
     if OTHER_W:
         import glob
         field = {t['slug']: t.get('top_players_seen') or 0 for t in json.load(open(f'{ROOT}/data/other/index.json'))}
@@ -110,7 +122,8 @@ def load_obs(before=None, tau=None):
                         continue
                     for uid, t, s, *_ in g['scores']:
                         if s >= 10000:
-                            obs.append((uid, ('o', x['tournament'], g['beatmap_id'], c), c, math.log(s), w, None, x['start']))
+                            sk = slot_key(g.get('slot')) if OTHER_SLOTS and not g.get('slot_inferred') else None
+                            obs.append((uid, ('o', x['tournament'], g['beatmap_id'], c), c, math.log(s), w, None, x['start'], sk))
     return obs
 
 
@@ -123,38 +136,56 @@ class Model:
         ci = {c: i for i, c in enumerate(CATS)}
         P = np.array([pi[o[0]] for o in obs]); M = np.array([mi[o[1]] for o in obs])
         C = np.array([ci[o[2]] for o in obs]); Y = np.array([o[3] for o in obs]); W = np.array([o[4] for o in obs])
+        self.slots = sorted({o[7] for o in obs if len(o) > 7 and o[7]}) if SLOT_LEVEL else []
+        si = {k: i for i, k in enumerate(self.slots)}
+        S = np.array([si.get(o[7], -1) if len(o) > 7 else -1 for o in obs])
+        has = S >= 0
+        NS = max(len(self.slots), 1)
         a = np.zeros(len(self.players)); d = np.zeros((len(self.players), len(CATS))); m = np.zeros(len(self.maps))
+        e = np.zeros((len(self.players), NS))
+        def E():
+            return np.where(has, e[P, np.maximum(S, 0)], 0.0)
         for _ in range(iters):
-            r = Y - a[P] - d[P, C]
+            ev = E()
+            r = Y - a[P] - d[P, C] - ev
             m = np.bincount(M, W * r, len(self.maps)) / np.maximum(np.bincount(M, W, len(self.maps)), 1e-9)
-            r = Y - m[M] - d[P, C]
+            r = Y - m[M] - d[P, C] - ev
             a = np.bincount(P, W * r, len(self.players)) / (np.bincount(P, W, len(self.players)) + LAMBDA_A)
-            r = Y - m[M] - a[P]
+            r = Y - m[M] - a[P] - ev
             k = P * len(CATS) + C
             n = len(self.players) * len(CATS)
             d = (np.bincount(k, W * r, n) / (np.bincount(k, W, n) + LAMBDA_D)).reshape(-1, len(CATS))
-        res = Y - m[M] - a[P] - d[P, C]
+            if self.slots:
+                r = (Y - m[M] - a[P] - d[P, C])[has]
+                k2 = P[has] * NS + S[has]
+                n2 = len(self.players) * NS
+                e = (np.bincount(k2, W[has] * r, n2) / (np.bincount(k2, W[has], n2) + LAMBDA_E)).reshape(-1, NS)
+        res = Y - m[M] - a[P] - d[P, C] - E()
         self.sigma = {c: float(np.sqrt(np.average(res[C == ci[c]] ** 2, weights=W[C == ci[c]]))) for c in CATS}
-        self.a, self.d, self.pi, self.ci = a, d, pi, ci
+        self.a, self.d, self.e, self.pi, self.ci, self.si = a, d, e, pi, ci, si
         self.n_obs = collections.Counter()
         for o in obs:
             if o[1][0] == max(YEAR_W) and o[5] is not None:
                 self.n_obs[o[0]] += 1
         return self
 
-    def skill(self, uid, c):
+    def skill(self, uid, c, slot=None):
         i = self.pi.get(uid)
         if i is None:
             return -0.6  # unseen player: well below average OWC player
-        return self.a[i] + self.d[i, self.ci[c]]
+        v = self.a[i] + self.d[i, self.ci[c]]
+        k = slot_key(slot) if slot else None
+        if k in self.si:
+            v += self.e[i, self.si[k]]
+        return v
 
-    def lineup(self, roster, c, k=4):
-        return sorted(roster, key=lambda u: -self.skill(u, c))[:k]
+    def lineup(self, roster, c, k=4, slot=None):
+        return sorted(roster, key=lambda u: -self.skill(u, c, slot))[:k]
 
-    def map_p(self, ra, rb, c, n=6000, rng=np.random.default_rng(0), lineups=None):
-        la, lb = lineups if lineups else (self.lineup(ra, c), self.lineup(rb, c))
+    def map_p(self, ra, rb, c, n=6000, rng=np.random.default_rng(0), lineups=None, slot=None):
+        la, lb = lineups if lineups else (self.lineup(ra, c, slot=slot), self.lineup(rb, c, slot=slot))
         s = self.sigma[c]
-        sa = np.array([self.skill(u, c) for u in la]); sb = np.array([self.skill(u, c) for u in lb])
+        sa = np.array([self.skill(u, c, slot) for u in la]); sb = np.array([self.skill(u, c, slot) for u in lb])
         ta = np.exp(sa[None, :] + rng.normal(0, s, (n, len(sa)))).sum(1)
         tb = np.exp(sb[None, :] + rng.normal(0, s, (n, len(sb)))).sum(1)
         return float((ta > tb).mean())
@@ -188,7 +219,9 @@ def pool_slots(stage, year=None):
 def simulate_match(model, ra, rb, slots, first_to, bans, n=4000, seed=1):
     rng = random.Random(seed)
     cats = {s: cat_of(s) for s in slots}
-    p = {c: model.map_p(ra, rb, c) for c in set(cats.values())}
+    ps = {s: model.map_p(ra, rb, cats[s], slot=s) for s in slots}  # per slot (equal per mod unless SLOT_LEVEL)
+    p = {c: float(np.mean([ps[s] for s in slots if cats[s] == c])) for c in set(cats.values())}
+    tb = [s for s in slots if cats[s] == 'TB']
     scores = collections.Counter()
     wins = 0
     for _ in range(n):
@@ -196,18 +229,18 @@ def simulate_match(model, ra, rb, slots, first_to, bans, n=4000, seed=1):
         # bans: each team removes the map best for the opponent (alternating)
         turn = rng.random() < 0.5
         for _b in range(2 * bans):
-            key = (lambda s: p[cats[s]]) if turn else (lambda s: -p[cats[s]])
+            key = (lambda s: ps[s]) if turn else (lambda s: -ps[s])
             pool.remove(min(pool, key=key))  # A bans lowest-p-for-A map; B bans highest-p-for-A map
             turn = not turn
         sa = sb = 0
         turn = rng.random() < 0.5
         while sa < first_to and sb < first_to:
             if sa == sb == first_to - 1 or not pool:
-                pa = p['TB']
+                pa = ps[tb[0]] if tb else 0.5
             else:
-                pick = max(pool, key=lambda s: p[cats[s]]) if turn else min(pool, key=lambda s: p[cats[s]])
+                pick = max(pool, key=lambda s: ps[s]) if turn else min(pool, key=lambda s: ps[s])
                 pool.remove(pick)
-                pa = p[cats[pick]]
+                pa = ps[pick]
                 turn = not turn
             if rng.random() < pa:
                 sa += 1

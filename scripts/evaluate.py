@@ -19,6 +19,10 @@ CONFIGS = {
     'v1': dict(OTHER_W=0.0, TAU_DAYS=0, SEED_BLEND={}),
     'v2': dict(OTHER_W=0.0, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}),
     'v4': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, FIELD_WEIGHT=True, LAN_W=0.3),
+    'v2_slot5': dict(OTHER_W=0.0, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, SLOT_LEVEL=True, LAMBDA_E=5.0),
+    'v2_slot15': dict(OTHER_W=0.0, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, SLOT_LEVEL=True, LAMBDA_E=15.0),
+    'v4_slot5': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, FIELD_WEIGHT=True, LAN_W=0.3, SLOT_LEVEL=True, LAMBDA_E=5.0),
+    'v4_slot15': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={'Group stage': 0.3}, FIELD_WEIGHT=True, LAN_W=0.3, SLOT_LEVEL=True, LAMBDA_E=15.0),
     'v4_noblend': dict(OTHER_W=1.5, TAU_DAYS=21, SEED_BLEND={}, FIELD_WEIGHT=True, LAN_W=0.3),
 }
 SEED_K = 0.12
@@ -97,7 +101,7 @@ def run(cfg, years):
                 c = M.cat_of(g.get('slot'))
                 if g.get('possible_warmup') or not c or not g.get('winner'):
                     continue
-                maps.append([round(m.map_p(ra, rb, c, n=1500), 4), int((g['winner'] == 'red') == a_red)])
+                maps.append([round(m.map_p(ra, rb, c, n=1500, slot=g.get('slot')), 4), int((g['winner'] == 'red') == a_red)])
             rec = dict(year=year, match_id=x['match_id'], stage=x['stage'], a=a, b=b, p=round(p, 4), p_seed=round(ps, 4),
                        y=int(x['wiki_score_a'] > x['wiki_score_b']), score=[x['wiki_score_a'], x['wiki_score_b']], maps=maps)
             f.write(json.dumps(rec) + '\n'); f.flush()
