@@ -247,9 +247,21 @@ def backtest():
 
 
 def predict(a, b, stage='Finals', first_to=7, bans=2):
-    model = Model().fit(load_obs())
+    global OTHER_W
     ra, rb = active_roster(a), active_roster(b)
-    wp, sc, p = simulate_match(model, ra, rb, pool_slots(stage), first_to, bans)
+    # Ensemble (backtest 2023-26, 307 matches): mean of OWC-only model and model with non-OWC data.
+    # Brier 0.133 vs 0.139/0.140 for either alone and 0.155 for seeding.
+    ow = OTHER_W
+    OTHER_W = 0.0
+    m_owc = Model().fit(load_obs())
+    wp_owc, sc_owc, p_owc = simulate_match(m_owc, ra, rb, pool_slots(stage), first_to, bans)
+    OTHER_W = ow
+    model = Model().fit(load_obs())
+    wp_all, sc, p = simulate_match(model, ra, rb, pool_slots(stage), first_to, bans)
+    wp = (wp_owc + wp_all) / 2
+    sc = sc + sc_owc
+    p = {c: (p[c] + p_owc[c]) / 2 for c in p}
+    print(f'  [ensemble parts: OWC-only {wp_owc:.3f}, with other tournaments {wp_all:.3f}]')
     bl = SEED_BLEND.get(stage, 0)
     if bl:
         seeds = {k: v.get('seed') for k, v in json.load(open(f'{ROOT}/data/tournaments/{CURRENT_YEAR}.json'))['teams'].items()}
