@@ -8,7 +8,8 @@
     "artist": "Ito Kanako",
     "title": "Sky of Twilight",
     "mapper": "elchxyrlia",
-    "version": "Arles"
+    "version": "Arles",
+    "stars": 8.96
    },
    "NM2": {
     "beatmapset_id": 2288022,
@@ -16,7 +17,8 @@
     "artist": "Attoclef",
     "title": "Naples Yellow Mango",
     "mapper": "fanzhen0019, Hollow Wings",
-    "version": "Van Gogh's Miss (feat. Hollow Wings)"
+    "version": "Van Gogh's Miss (feat. Hollow Wings)",
+    "stars": 8.28
    },
    "NM3": {
     "beatmapset_id": 2287914,
@@ -24,7 +26,8 @@
     "artist": "TK from Ling tosite sigure",
     "title": "unravel",
     "mapper": "aishiteiru-",
-    "version": "otshelnik"
+    "version": "otshelnik",
+    "stars": 8.37
    },
    "NM4": {
     "beatmapset_id": 2287939,
@@ -32,7 +35,8 @@
     "artist": "XenjeS",
     "title": "Organic's Decay (Cut Ver.)",
     "mapper": "nooj, Feiri",
-    "version": "Life Form Disintegration Ray"
+    "version": "Life Form Disintegration Ray",
+    "stars": 8.12
    },
    "NM5": {
     "beatmapset_id": 2287942,
@@ -40,7 +44,8 @@
     "artist": "XH",
     "title": "Corrupted Paywall",
     "mapper": "Cellina",
-    "version": "Bypass"
+    "version": "Bypass",
+    "stars": 9.07
    },
    "HD1": {
     "beatmapset_id": 2287961,
@@ -48,7 +53,8 @@
     "artist": "hitorie",
     "title": "Shinkokyuu",
     "mapper": "seros, captin1",
-    "version": "tragic love extra"
+    "version": "tragic love extra",
+    "stars": 8.66
    },
    "HD2": {
     "beatmapset_id": 2287847,
@@ -56,7 +62,8 @@
     "artist": "Omoi feat. Hatsune Miku",
     "title": "Snow Drive(01.23)",
     "mapper": "dectopia, rollpan, YaMaDarknesss",
-    "version": "Journey's End"
+    "version": "Journey's End",
+    "stars": 8.49
    },
    "HD3": {
     "beatmapset_id": 2287963,
@@ -64,7 +71,8 @@
     "artist": "Gram vs. DJ Genki",
     "title": "XIchedelic Nova Trinity",
     "mapper": "Pho",
-    "version": "C12H17N2O4P"
+    "version": "C12H17N2O4P",
+    "stars": 8.71
    },
    "HR1": {
     "beatmapset_id": 1392496,
@@ -72,7 +80,8 @@
     "artist": "Official HIGE DANdism",
     "title": "Bad for me (Dz'Xa's Amenpunk)",
     "mapper": "Seamob",
-    "version": "HE WILL"
+    "version": "HE WILL",
+    "stars": 8.17
    },
    "HR2": {
     "beatmapset_id": 2287973,
@@ -80,7 +89,8 @@
     "artist": "Ave Mujica",
     "title": "Black Birthday",
     "mapper": "Plus4j",
-    "version": "The First Birthday"
+    "version": "The First Birthday",
+    "stars": 6.99
    },
    "HR3": {
     "beatmapset_id": 1116399,
@@ -88,7 +98,8 @@
     "artist": "TAROLIN feat. Katakiri Rekka",
     "title": "Cardinal Rave",
     "mapper": "Yusomi",
-    "version": "Landed in the Dogwood"
+    "version": "Landed in the Dogwood",
+    "stars": 7.72
    },
    "DT1": {
     "beatmapset_id": 2287643,
@@ -96,7 +107,8 @@
     "artist": "DJ OKAWARI",
     "title": "Flower Dance",
     "mapper": "Raijodo",
-    "version": "mapped in jail"
+    "version": "mapped in jail",
+    "stars": 6.1
    },
    "DT2": {
     "beatmapset_id": 2287978,
@@ -104,7 +116,8 @@
     "artist": "Kanpyohgo",
     "title": "Unmei no Dark Side -Rolling Gothic mix",
     "mapper": "Sanch-KK",
-    "version": "Spin to Win"
+    "version": "Spin to Win",
+    "stars": 6.03
    },
    "DT3": {
     "beatmapset_id": 20949,
@@ -112,7 +125,8 @@
     "artist": "Demetori",
     "title": "Wind God Girl",
     "mapper": "lkp",
-    "version": "Extra"
+    "version": "Extra",
+    "stars": 6.05
    },
    "DT4": {
     "beatmapset_id": 988552,
@@ -120,7 +134,8 @@
     "artist": "Kalafina x The Prodigy",
     "title": "No Good Magia (Start the Witch)",
     "mapper": "Okoratu",
-    "version": "Walpurgisnacht"
+    "version": "Walpurgisnacht",
+    "stars": 6.5
    },
    "FM1": {
     "beatmapset_id": 2287983,
@@ -128,7 +143,8 @@
     "artist": "Dempagumi.inc",
     "title": "Back! to the Future",
     "mapper": "kowari",
-    "version": "Extreme"
+    "version": "Extreme",
+    "stars": 8.71
    },
    "FM2": {
     "beatmapset_id": 2287988,
@@ -136,7 +152,8 @@
     "artist": "Camellia",
     "title": "Yume Nikki Mega Mix (20th Anniversary Remake)",
     "mapper": "Icekalt",
-    "version": "ploem"
+    "version": "ploem",
+    "stars": 8.21
    },
    "FM3": {
     "beatmapset_id": 2288047,
@@ -152,7 +169,8 @@
     "artist": "First Fragment",
     "title": "Le Serment De Tsion",
     "mapper": "LMT",
-    "version": "Kneel"
+    "version": "Kneel",
+    "stars": 8.78
    },
    "TB": {
     "beatmapset_id": 2287992,
@@ -160,7 +178,8 @@
     "artist": "Camellia",
     "title": "Operation: Zenithfall",
     "mapper": "Mir, Sing, Heilia, funny, toybot",
-    "version": "FINAL MISSION"
+    "version": "FINAL MISSION",
+    "stars": 8.93
    }
   },
   "Finals": {
@@ -170,7 +189,8 @@
     "artist": "Adust Rain",
     "title": "Eleven Stud",
     "mapper": "Toumei Dragon",
-    "version": "Subterranean Rose"
+    "version": "Subterranean Rose",
+    "stars": 8.05
    },
    "NM2": {
     "beatmapset_id": 2284654,
@@ -178,7 +198,8 @@
     "artist": "PEOPLE 1",
     "title": "Ratpark feat. Kei Sugawara",
     "mapper": "Delis, Mirash, moph",
-    "version": "Rattus deliceus, Rattus mophinus and Rattus mirandorensis' :ratJam:"
+    "version": "Rattus deliceus, Rattus mophinus and Rattus mirandorensis' :ratJam:",
+    "stars": 8.08
    },
    "NM3": {
     "beatmapset_id": 2284389,
@@ -186,7 +207,8 @@
     "artist": "Kabocha feat. Aitsuki Nakuru",
     "title": "Dear The Night I Loved",
     "mapper": "flake",
-    "version": "Tragic Love Extravaganza"
+    "version": "Tragic Love Extravaganza",
+    "stars": 6.92
    },
    "NM4": {
     "beatmapset_id": 2284633,
@@ -194,7 +216,8 @@
     "artist": "Lusumi",
     "title": "/data_eraser.wav",
     "mapper": "hehe, funny",
-    "version": "404"
+    "version": "404",
+    "stars": 8.12
    },
    "NM5": {
     "beatmapset_id": 2284575,
@@ -202,7 +225,8 @@
     "artist": "Demon King",
     "title": "Bound To Madness",
     "mapper": "jellium",
-    "version": "Descending Sanity"
+    "version": "Descending Sanity",
+    "stars": 8.54
    },
    "HD1": {
     "beatmapset_id": 2284670,
@@ -210,7 +234,8 @@
     "artist": "utzbo vs. paraneumann",
     "title": "Dynasty of Extinction",
     "mapper": "Altai",
-    "version": "Decimation"
+    "version": "Decimation",
+    "stars": 8.15
    },
    "HD2": {
     "beatmapset_id": 2267484,
@@ -226,7 +251,8 @@
     "artist": "passchooo",
     "title": "7he osu! world cup 2 dariacore 7imeline (ft. Azer, Jade & Rain)",
     "mapper": "wafer",
-    "version": "girl who uses serum"
+    "version": "girl who uses serum",
+    "stars": 7.73
    },
    "HR1": {
     "beatmapset_id": 2139515,
@@ -234,7 +260,8 @@
     "artist": "LOLUET x yoei.",
     "title": "roots",
     "mapper": "seros",
-    "version": "intension"
+    "version": "intension",
+    "stars": 7.4
    },
    "HR2": {
     "beatmapset_id": 2284565,
@@ -242,7 +269,8 @@
     "artist": "Omega",
     "title": "Horobi o Inorishi Mono",
     "mapper": "Mordred",
-    "version": "Prayer of the Midnight Maiden"
+    "version": "Prayer of the Midnight Maiden",
+    "stars": 7.55
    },
    "HR3": {
     "beatmapset_id": 1842684,
@@ -250,7 +278,8 @@
     "artist": "Zmey Gorynich",
     "title": "Aynane",
     "mapper": "Mazzerin",
-    "version": "Brown-eyed Beauty"
+    "version": "Brown-eyed Beauty",
+    "stars": 7.41
    },
    "DT1": {
     "beatmapset_id": 702272,
@@ -258,7 +287,8 @@
     "artist": "Pendulum",
     "title": "Hold Your Colour",
     "mapper": "ProfessionalBox",
-    "version": "Iridescence"
+    "version": "Iridescence",
+    "stars": 5.81
    },
    "DT2": {
     "beatmapset_id": 2284616,
@@ -266,7 +296,8 @@
     "artist": "LamazeP",
     "title": "PoPiPo (Ryu* Remix) feat. Hatsune Miku",
     "mapper": "Luscent",
-    "version": "Vegetable Juice"
+    "version": "Vegetable Juice",
+    "stars": 5.78
    },
    "DT3": {
     "beatmapset_id": 31333,
@@ -274,7 +305,8 @@
     "artist": "Renard",
     "title": "Blue Night",
     "mapper": "DoKoLP",
-    "version": "DoKo"
+    "version": "DoKo",
+    "stars": 5.56
    },
    "DT4": {
     "beatmapset_id": 1313664,
@@ -282,7 +314,8 @@
     "artist": "inabakumori",
     "title": "Lagtrain",
     "mapper": "Shii",
-    "version": "Repetition"
+    "version": "Repetition",
+    "stars": 5.87
    },
    "FM1": {
     "beatmapset_id": 1864097,
@@ -290,7 +323,8 @@
     "artist": "Shoichiro Sakamoto",
     "title": "Eiyuu no Tsurugi",
     "mapper": "audinor",
-    "version": "Final"
+    "version": "Final",
+    "stars": 7.86
    },
    "FM2": {
     "beatmapset_id": 2284690,
@@ -298,7 +332,8 @@
     "artist": "pan",
     "title": "Lollipop Sprinkles",
     "mapper": "ktgster",
-    "version": "Extreme"
+    "version": "Extreme",
+    "stars": 8.12
    },
    "FM3": {
     "beatmapset_id": 1581365,
@@ -306,7 +341,8 @@
     "artist": "Emiru no Aishita Tsukiyo ni Dai San Gensou Kyoku wo",
     "title": "SILVERY",
     "mapper": "LMT",
-    "version": "Extra"
+    "version": "Extra",
+    "stars": 6.62
    },
    "FM4": {
     "beatmapset_id": 2284699,
@@ -314,7 +350,8 @@
     "artist": "aytanner",
     "title": "Mondaymania",
     "mapper": "Local Hero",
-    "version": "CATASTROPHE"
+    "version": "CATASTROPHE",
+    "stars": 7.79
    },
    "TB": {
     "beatmapset_id": 2284698,
@@ -322,7 +359,8 @@
     "artist": "nm-y vs. Kry.exe",
     "title": "Kaiju",
     "mapper": "9ami, Aerousea, oTwinkle",
-    "version": "Primordial Disintegration Point"
+    "version": "Primordial Disintegration Point",
+    "stars": 8.8
    }
   },
   "Semifinals": {
@@ -332,7 +370,8 @@
     "artist": "hasu",
     "title": "Warcry",
     "mapper": "melon boy",
-    "version": "THOUSAND PUNCH (kills instantly)"
+    "version": "THOUSAND PUNCH (kills instantly)",
+    "stars": 7.63
    },
    "NM2": {
     "beatmapset_id": 1865009,
@@ -340,7 +379,8 @@
     "artist": "DragonForce",
     "title": "My Heart Will Go On",
     "mapper": "MakiDonalds",
-    "version": "Eternal Heartache"
+    "version": "Eternal Heartache",
+    "stars": 7.67
    },
    "NM3": {
     "beatmapset_id": 2281540,
@@ -348,7 +388,8 @@
     "artist": "nagiha",
     "title": "VALDeS",
     "mapper": "yaspo",
-    "version": "Glamour!"
+    "version": "Glamour!",
+    "stars": 7.81
    },
    "NM4": {
     "beatmapset_id": 2281533,
@@ -356,7 +397,8 @@
     "artist": "Monofoliage",
     "title": "Voidcrossing",
     "mapper": "Acylica",
-    "version": "Parallel Dimensions"
+    "version": "Parallel Dimensions",
+    "stars": 7.68
    },
    "NM5": {
     "beatmapset_id": 669232,
@@ -364,7 +406,8 @@
     "artist": "EGOIST",
     "title": "Lovely Icecream Princess Sweetie",
     "mapper": "Deramok",
-    "version": "Addiction"
+    "version": "Addiction",
+    "stars": 6.94
    },
    "HD1": {
     "beatmapset_id": 2280398,
@@ -372,7 +415,8 @@
     "artist": "Yousei Teikoku",
     "title": "The Creator",
     "mapper": "Camo",
-    "version": "Death"
+    "version": "Death",
+    "stars": 8.02
    },
    "HD2": {
     "beatmapset_id": 2281545,
@@ -380,7 +424,8 @@
     "artist": "IOSYS",
     "title": "Koi no Hyouketsu Otenba Yukemuri Cirno Onsen",
     "mapper": "allein",
-    "version": "\\ :D /"
+    "version": "\\ :D /",
+    "stars": 6.88
    },
    "HD3": {
     "beatmapset_id": 2281543,
@@ -388,7 +433,8 @@
     "artist": "Gekiyaku",
     "title": "Acheron",
     "mapper": "iljaaz",
-    "version": "The Abyss"
+    "version": "The Abyss",
+    "stars": 7.71
    },
    "HR1": {
     "beatmapset_id": 2281553,
@@ -396,7 +442,8 @@
     "artist": "BAMBIE THUG",
     "title": "TSUNAMI (11:11)",
     "mapper": "piroshki",
-    "version": "Calamity"
+    "version": "Calamity",
+    "stars": 6.96
    },
    "HR2": {
     "beatmapset_id": 1224300,
@@ -404,7 +451,8 @@
     "artist": "Rabpit",
     "title": "Saika",
     "mapper": "871",
-    "version": "Kaisen"
+    "version": "Kaisen",
+    "stars": 6.25
    },
    "HR3": {
     "beatmapset_id": 2281551,
@@ -412,7 +460,8 @@
     "artist": "goreshit",
     "title": "thinking of you",
     "mapper": "riot1133",
-    "version": "keep me under your spell"
+    "version": "keep me under your spell",
+    "stars": 7.61
    },
    "DT1": {
     "beatmapset_id": 36319,
@@ -420,7 +469,8 @@
     "artist": "Mitsunori Ikeda ft. Aimee B",
     "title": "Fallen Angel (El Poco Maro Remix)",
     "mapper": "galvenize",
-    "version": "Ascension"
+    "version": "Ascension",
+    "stars": 5.76
    },
    "DT2": {
     "beatmapset_id": 1438024,
@@ -428,7 +478,8 @@
     "artist": "KMNZ LIZ",
     "title": "White Happy",
     "mapper": "gazimal",
-    "version": "Sagu's Insane"
+    "version": "Sagu's Insane",
+    "stars": 5.41
    },
    "DT3": {
     "beatmapset_id": 2108157,
@@ -436,7 +487,8 @@
     "artist": "Ayane",
     "title": "Arrival of Tears",
     "mapper": "dasdwqdf",
-    "version": "Insane"
+    "version": "Insane",
+    "stars": 5.61
    },
    "DT4": {
     "beatmapset_id": 2281450,
@@ -444,7 +496,8 @@
     "artist": "tobi lou",
     "title": "Hit & Run (feat. Chief Keef, Saba & internetboy)",
     "mapper": "jamesjan3",
-    "version": "Running"
+    "version": "Running",
+    "stars": 4.89
    },
    "FM1": {
     "beatmapset_id": 2281558,
@@ -452,7 +505,8 @@
     "artist": "Falcom Sound Team jdk",
     "title": "TO MAKE THE END OF BATTLE (Ys II)",
     "mapper": "jonathanlfj",
-    "version": "BLACK PEARL"
+    "version": "BLACK PEARL",
+    "stars": 7.82
    },
    "FM2": {
     "beatmapset_id": 2281525,
@@ -460,7 +514,8 @@
     "artist": "Coaltar of the Deepers",
     "title": "Cell",
     "mapper": "Azer",
-    "version": "The Trip"
+    "version": "The Trip",
+    "stars": 7.25
    },
    "FM3": {
     "beatmapset_id": 1441911,
@@ -468,7 +523,8 @@
     "artist": "NIWASHI",
     "title": "Kemuri",
     "mapper": "Down",
-    "version": "Extreme"
+    "version": "Extreme",
+    "stars": 7.42
    },
    "FM4": {
     "beatmapset_id": 2281561,
@@ -484,7 +540,8 @@
     "artist": "Minstrel",
     "title": "today is the day",
     "mapper": "alden, melon boy",
-    "version": "November 17"
+    "version": "November 17",
+    "stars": 8.27
    }
   },
   "Quarterfinals": {
@@ -494,7 +551,8 @@
     "artist": "Mizuki Nana x T.M.Revolution",
     "title": "Kakumei Dualism",
     "mapper": "Dailycare",
-    "version": "Resonance"
+    "version": "Resonance",
+    "stars": 7.6
    },
    "NM2": {
     "beatmapset_id": 2278182,
@@ -502,7 +560,8 @@
     "artist": "Sodomisery",
     "title": "Rebuilding",
     "mapper": "iamtickrate",
-    "version": "Mazzaroth"
+    "version": "Mazzaroth",
+    "stars": 7.58
    },
    "NM3": {
     "beatmapset_id": 2276936,
@@ -510,7 +569,8 @@
     "artist": "rerulili feat. Hatsune Miku & GUMI",
     "title": "Noushou Sakuretsu Girl",
     "mapper": "dkblaze, Petal",
-    "version": "Matha & dkblaze's Sweet Macaron"
+    "version": "Matha & dkblaze's Sweet Macaron",
+    "stars": 7.32
    },
    "NM4": {
     "beatmapset_id": 2278186,
@@ -518,7 +578,8 @@
     "artist": "IMANU & KUCKA",
     "title": "It's Our Destiny (Cuepric Remix)",
     "mapper": "Azrulk, Ishtiaq",
-    "version": "Azrulk x Ishtiaq"
+    "version": "Azrulk x Ishtiaq",
+    "stars": 6.45
    },
    "NM5": {
     "beatmapset_id": 2020320,
@@ -526,7 +587,8 @@
     "artist": "Junk",
     "title": "Qualia",
     "mapper": "P_O",
-    "version": "Special"
+    "version": "Special",
+    "stars": 5.85
    },
    "HD1": {
     "beatmapset_id": 2278195,
@@ -542,7 +604,8 @@
     "artist": "Harunaba feat. GUMI",
     "title": "Coffee no Aji to",
     "mapper": "KnightC0re",
-    "version": "Tragic Coffee Extra"
+    "version": "Tragic Coffee Extra",
+    "stars": 6.63
    },
    "HD3": {
     "beatmapset_id": 1381824,
@@ -550,7 +613,8 @@
     "artist": "ISOMERZ (DJ Raisei + seatrus)",
     "title": "Symmetric",
     "mapper": "captin1, toybot",
-    "version": "captin1 & toybot's Extra"
+    "version": "captin1 & toybot's Extra",
+    "stars": 6.96
    },
    "HR1": {
     "beatmapset_id": 1352054,
@@ -558,7 +622,8 @@
     "artist": "Kotone",
     "title": "PUNISHMENT",
     "mapper": "Shiino",
-    "version": "Suffering"
+    "version": "Suffering",
+    "stars": 7.45
    },
    "HR2": {
     "beatmapset_id": 1854021,
@@ -566,7 +631,8 @@
     "artist": "himmel",
     "title": "Empyrean",
     "mapper": "Hollow Wings",
-    "version": "HW's Another"
+    "version": "HW's Another",
+    "stars": 5.98
    },
    "HR3": {
     "beatmapset_id": 908811,
@@ -574,7 +640,8 @@
     "artist": "M2U",
     "title": "Mare Maris",
     "mapper": "Minorsonek",
-    "version": "Challenge"
+    "version": "Challenge",
+    "stars": 6.13
    },
    "DT1": {
     "beatmapset_id": 209170,
@@ -582,7 +649,8 @@
     "artist": "Aoi Eir",
     "title": "IGNITE",
     "mapper": "Frostmourne",
-    "version": "Insane"
+    "version": "Insane",
+    "stars": 5.34
    },
    "DT2": {
     "beatmapset_id": 850548,
@@ -590,7 +658,8 @@
     "artist": "KOTOKO",
     "title": "Wing my Way",
     "mapper": "CXu",
-    "version": "Endless Sky"
+    "version": "Endless Sky",
+    "stars": 5.46
    },
    "DT3": {
     "beatmapset_id": 2072797,
@@ -598,7 +667,8 @@
     "artist": "Soleily",
     "title": "Renatus",
     "mapper": "jixxi",
-    "version": "jixxi's Insane"
+    "version": "jixxi's Insane",
+    "stars": 5.24
    },
    "DT4": {
     "beatmapset_id": 2278203,
@@ -606,7 +676,8 @@
     "artist": "TRUSTRICK",
     "title": "FLYING FAFNIR",
     "mapper": "Chaoslitz",
-    "version": "DELUXE"
+    "version": "DELUXE",
+    "stars": 5.39
    },
    "FM1": {
     "beatmapset_id": 1276389,
@@ -614,7 +685,8 @@
     "artist": "Ice",
     "title": "Entrance",
     "mapper": "Icekalt",
-    "version": "Eingang"
+    "version": "Eingang",
+    "stars": 7.41
    },
    "FM2": {
     "beatmapset_id": 2278184,
@@ -622,7 +694,8 @@
     "artist": "Shoebill",
     "title": "top40kore",
     "mapper": "fergas",
-    "version": "oh no wait, shoebill on owc"
+    "version": "oh no wait, shoebill on owc",
+    "stars": 7.42
    },
    "FM3": {
     "beatmapset_id": 41823,
@@ -630,7 +703,8 @@
     "artist": "The Quick Brown Fox",
     "title": "The Big Black",
     "mapper": "Blue Dragon",
-    "version": "WHO'S AFRAID OF THE BIG BLACK"
+    "version": "WHO'S AFRAID OF THE BIG BLACK",
+    "stars": 6.93
    },
    "FM4": {
     "beatmapset_id": 2278205,
@@ -638,7 +712,8 @@
     "artist": "Emika",
     "title": "Blood Drain",
     "mapper": "Dada",
-    "version": "TATARI"
+    "version": "TATARI",
+    "stars": 7.04
    },
    "TB": {
     "beatmapset_id": 2278209,
@@ -646,7 +721,8 @@
     "artist": "Genkaku Aria",
     "title": "Whiteout",
     "mapper": "KKipalt, Icekalt",
-    "version": "Devotee to All That Is Barren"
+    "version": "Devotee to All That Is Barren",
+    "stars": 8.1
    }
   },
   "Round of 16": {
@@ -656,7 +732,8 @@
     "artist": "ayaponzu*",
     "title": "Haikei Doppelganger",
     "mapper": "Stack",
-    "version": "Who Are You?"
+    "version": "Who Are You?",
+    "stars": 7.21
    },
    "NM2": {
     "beatmapset_id": 2274929,
@@ -664,7 +741,8 @@
     "artist": "Ether",
     "title": "Selnfra",
     "mapper": "Mattay",
-    "version": "Majestic"
+    "version": "Majestic",
+    "stars": 7.14
    },
    "NM3": {
     "beatmapset_id": 2274931,
@@ -672,7 +750,8 @@
     "artist": "Tatsuya Kitani",
     "title": "ALWAYS BE WITH YOU XD",
     "mapper": "Rtyzen",
-    "version": "FLASHBACK"
+    "version": "FLASHBACK",
+    "stars": 6.76
    },
    "NM4": {
     "beatmapset_id": 2274939,
@@ -680,7 +759,8 @@
     "artist": "Kairiki bear feat. Hatsune Miku",
     "title": "Yamiaka Steroid",
     "mapper": "sukii",
-    "version": "Overdose"
+    "version": "Overdose",
+    "stars": 6.59
    },
    "HD1": {
     "beatmapset_id": 2009101,
@@ -688,7 +768,8 @@
     "artist": "Sara Wakui",
     "title": "Escape (feat. mimiko)",
     "mapper": "DeviousPanda, oatmilk",
-    "version": "Entropy"
+    "version": "Entropy",
+    "stars": 6.78
    },
    "HD2": {
     "beatmapset_id": 1739433,
@@ -696,7 +777,8 @@
     "artist": "VeetaCrush & ProjectG",
     "title": "glacier's poetry",
     "mapper": "JeZag",
-    "version": "insurmountable"
+    "version": "insurmountable",
+    "stars": 6.53
    },
    "HR1": {
     "beatmapset_id": 1594556,
@@ -704,7 +786,8 @@
     "artist": "Wolpis Carter",
     "title": "Batsubyou",
     "mapper": "Dailycare",
-    "version": "Maiden Voyage"
+    "version": "Maiden Voyage",
+    "stars": 6.6
    },
    "HR2": {
     "beatmapset_id": 2274925,
@@ -712,7 +795,8 @@
     "artist": "Future Witness",
     "title": "Resolution",
     "mapper": "Megafan",
-    "version": "Vacuum"
+    "version": "Vacuum",
+    "stars": 6.55
    },
    "DT1": {
     "beatmapset_id": 1126545,
@@ -720,7 +804,8 @@
     "artist": "Kalafina",
     "title": "sprinter",
     "mapper": "synderes",
-    "version": "nihility"
+    "version": "nihility",
+    "stars": 5.19
    },
    "DT2": {
     "beatmapset_id": 49071,
@@ -728,7 +813,8 @@
     "artist": "sakuzyo feat. Hatsune Miku",
     "title": "ChaiN De/structioN",
     "mapper": "Shiirn",
-    "version": "Loneliness"
+    "version": "Loneliness",
+    "stars": 5.09
    },
    "DT3": {
     "beatmapset_id": 1778687,
@@ -736,7 +822,8 @@
     "artist": "Shibayan feat. yana",
     "title": "Oznei Haman wa Mou Iranai",
     "mapper": "itay",
-    "version": "Selfish Desire"
+    "version": "Selfish Desire",
+    "stars": 4.65
    },
    "FM1": {
     "beatmapset_id": 2274927,
@@ -744,7 +831,8 @@
     "artist": "Sakakibara Yui",
     "title": "CLIMAX BREAKER!!",
     "mapper": "Lasse",
-    "version": "Resolve"
+    "version": "Resolve",
+    "stars": 7.18
    },
    "FM2": {
     "beatmapset_id": 14309,
@@ -752,7 +840,8 @@
     "artist": "Demetori",
     "title": "Silent Voyage to Eternity",
     "mapper": "brikel",
-    "version": "BMix"
+    "version": "BMix",
+    "stars": 6.1
    },
    "FM3": {
     "beatmapset_id": 2274665,
@@ -760,7 +849,8 @@
     "artist": "Kobaryo",
     "title": "Perfect Neglect",
     "mapper": "Zelq",
-    "version": "Chaos"
+    "version": "Chaos",
+    "stars": 7.17
    },
    "TB": {
     "beatmapset_id": 2274953,
@@ -768,7 +858,8 @@
     "artist": "Umeboshi Chazuke",
     "title": "AJITAMA Adventure OST",
     "mapper": "toybot, bob",
-    "version": "Egg Quest"
+    "version": "Egg Quest",
+    "stars": 8.04
    }
   },
   "Round of 32": {
@@ -778,7 +869,8 @@
     "artist": "Raphiiel",
     "title": "Shikanoko nokonoko koshitantan (Raphiiel Remix?)",
     "mapper": "alden",
-    "version": "oh deer"
+    "version": "oh deer",
+    "stars": 6.84
    },
    "NM2": {
     "beatmapset_id": 2271539,
@@ -786,7 +878,8 @@
     "artist": "Stazma The Junglechrist",
     "title": "Burn Your TV",
     "mapper": "Silverboxer",
-    "version": "Chaos"
+    "version": "Chaos",
+    "stars": 7.08
    },
    "NM3": {
     "beatmapset_id": 1915723,
@@ -794,7 +887,8 @@
     "artist": "Kikuo",
     "title": "The Good Child and the Fox Spirit",
     "mapper": "9ami",
-    "version": "ii ko"
+    "version": "ii ko",
+    "stars": 6.43
    },
    "NM4": {
     "beatmapset_id": 1890758,
@@ -802,7 +896,8 @@
     "artist": "Unlucky Morpheus",
     "title": "Majotachi no Shanikusai",
     "mapper": "gazimal",
-    "version": "AdveNt's Master Spark"
+    "version": "AdveNt's Master Spark",
+    "stars": 6.93
    },
    "HD1": {
     "beatmapset_id": 2271664,
@@ -810,7 +905,8 @@
     "artist": "Getty",
     "title": "Daylight (feat. mami)",
     "mapper": "xLolicore-, Mamiya Takuji",
-    "version": "Our Future"
+    "version": "Our Future",
+    "stars": 6.78
    },
    "HD2": {
     "beatmapset_id": 2271631,
@@ -818,7 +914,8 @@
     "artist": "IOSYS",
     "title": "Accept Bloody Fate",
     "mapper": "NeKroMan4ik",
-    "version": "Extra (owc ver.)"
+    "version": "Extra (owc ver.)",
+    "stars": 6.26
    },
    "HR1": {
     "beatmapset_id": 2017141,
@@ -826,7 +923,8 @@
     "artist": "DJ C++",
     "title": "Samayou",
     "mapper": "ponbot",
-    "version": "The Fall of Leazas"
+    "version": "The Fall of Leazas",
+    "stars": 6.84
    },
    "HR2": {
     "beatmapset_id": 2271578,
@@ -842,7 +940,8 @@
     "artist": "CITROBAL",
     "title": "Celluloid",
     "mapper": "Fsjallink",
-    "version": "Fsjallink's Insane"
+    "version": "Fsjallink's Insane",
+    "stars": 4.85
    },
    "DT2": {
     "beatmapset_id": 2271602,
@@ -850,7 +949,8 @@
     "artist": "senya",
     "title": "Sakuretsu Irony",
     "mapper": "Satellite",
-    "version": "Satellite"
+    "version": "Satellite",
+    "stars": 5.04
    },
    "DT3": {
     "beatmapset_id": 37461,
@@ -858,7 +958,8 @@
     "artist": "Two Door Cinema Club",
     "title": "Cigarettes In The Theatre",
     "mapper": "Lesjuh",
-    "version": "Insane"
+    "version": "Insane",
+    "stars": 4.65
    },
    "FM1": {
     "beatmapset_id": 79878,
@@ -866,7 +967,8 @@
     "artist": "kano",
     "title": "Houkago Stride",
     "mapper": "RLC",
-    "version": "RLC"
+    "version": "RLC",
+    "stars": 6.85
    },
    "FM2": {
     "beatmapset_id": 643391,
@@ -874,7 +976,8 @@
     "artist": "Akiyama Uni",
     "title": "Broken Moon",
     "mapper": "Regou",
-    "version": "Regou's Extra"
+    "version": "Regou's Extra",
+    "stars": 5.68
    },
    "FM3": {
     "beatmapset_id": 1515209,
@@ -882,7 +985,8 @@
     "artist": "BlackY feat. Risa Yuzuki",
     "title": "Stellalude",
     "mapper": "Hinsvar",
-    "version": "Prayer"
+    "version": "Prayer",
+    "stars": 6.13
    },
    "TB": {
     "beatmapset_id": 2271658,
@@ -890,7 +994,8 @@
     "artist": "Imy feat. Natsume Itsuki",
     "title": "Lies playing Truth",
     "mapper": "Garden, Ryuusei Aika",
-    "version": "Facade"
+    "version": "Facade",
+    "stars": 7.57
    }
   },
   "Qualifiers": {

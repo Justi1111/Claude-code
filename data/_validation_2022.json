@@ -1,0 +1,47 @@
+[
+{
+"match_id": 105308638,
+"stage": "Grand Finals",
+"teams": "United States v South Korea",
+"wiki": "7-4",
+"lobby": "7-5",
+"n_games": 12,
+"n_warmup": 0
+},
+{
+"match_id": 105014920,
+"stage": "Semifinals",
+"teams": "Romania v China",
+"wiki": "0--1",
+"lobby": "3-6",
+"n_games": 9,
+"n_warmup": 0
+},
+{
+"match_id": 105041241,
+"stage": "Semifinals",
+"teams": "China v Russian Federation",
+"wiki": "0-0",
+"lobby": "6-5",
+"n_games": 11,
+"n_warmup": 0
+},
+{
+"match_id": 104901410,
+"stage": "Quarterfinals",
+"teams": "Indonesia v Brazil",
+"wiki": "6-4",
+"lobby": "6-5",
+"n_games": 11,
+"n_warmup": 0
+},
+{
+"match_id": 104615259,
+"stage": "Round of 32",
+"teams": "Norway v United Kingdom",
+"wiki": "2-5",
+"lobby": "3-5",
+"n_games": 8,
+"n_warmup": 0
+}
+]
