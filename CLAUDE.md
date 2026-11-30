@@ -27,6 +27,12 @@ strong/weak, which mods/skillsets the team wins or loses, how they match up agai
 and how this stage's mappool fits both rosters. Always show the reasoning chain.
 
 ## Mappool modeling
+PRIMARY LAYER (agreed with user): strength by mod category. Team and player map win rates / relative scores per
+NM/HD/HR/DT/FM/TB, per year (current year weighted most), recomputed for the actual roster. Combine with pool
+composition (maps per mod in this stage) and pick/ban logic (teams pick their strong mods, ban the opponent's;
+observed pick order in lobbies shows real habits). Example: Russia strong on DT + many DT maps left after bans →
+Russia's chances go up a bit.
+SECOND LAYER (refinement, enable only if the prediction log shows it adds accuracy): the items below.
 User insight: AR/OD/CS/BPM barely correlate with who plays a map better; aim/speed/tech/acc labels only
 roughly. Skill is a continuous spectrum, not a list. So do NOT model maps by hand-picked features.
 1. Latent factors (recommender-style): matrix player × map of relative performance (score vs lobby, e.g. z-score
