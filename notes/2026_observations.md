@@ -25,3 +25,8 @@
   → likely a mappool contributor this year (probably why he is not playing; rule not verified).
 - Model skill (from 2023–2025 data): +0.55…+0.64 — would be Korea's best player by the numbers. Korea 2026 is
   without him; the reddit post's "core of Tuna, Karcher, Amamya Kokoro" was wrong on Karcher.
+- hyeok = **Suyung_** (user_id 8472976, user link 2026-11-30): global #134 (peak #79), KR flag now; played OWC for
+  Philippines 2020/2021/2023, Korea 2024 and 2026 (not 2025). 2026: 47 maps, Korea's #1–2 player in the model
+  (+0.70…+0.75 with v4 data). The reddit "if hyeok comes back → top 4" condition is TRUE. (Not the same as Suyong_.)
+- Amamya Kokoro = **NeliNyan** (user_id 2511839): global #234; Korea 2020, 2022–2026; 2026: 44 maps, +0.55…+0.72
+  (best on HD).
