@@ -56,3 +56,8 @@ bpm/ar/cs/length/objects, score_date). Raw finalists data: data/hmb/finalists_us
 - TTv_UFO (USA): reading 21% — highest reading share in the Finals.
 Caveat: pp profile = ceiling on ranked maps (mostly ScoreV1 farm), not tournament ScoreV2 performance. Current
 snapshot only — a fair backtest needs profiles rebuilt from scores dated before each match (score_date exists).
+- User (2026-11-30): rektygon is very strong but doesn't farm pp. Data agrees: among the top-60 tournament players
+  (model skill, ≥60 maps), rektygon is #7 by tournament skill but #24 by pp (19.5k). Similar "tournament > pp"
+  players: worst hr player, fragranceofpage, criller, Suyung_, tekkito, Allegrissimo, decaten, Pezz. Opposite
+  (pp ≫ tournament): NINERIK, Zylice, milosz, Kamensh1k. → pp is a weak proxy; tournament data dominates when
+  available (consistent with the pp prior helping only the OWC-only model).
