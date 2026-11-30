@@ -1,0 +1,814 @@
+{
+ "Grand Finals": {
+  "NM1": {
+   "beatmapset_id": 2196123,
+   "beatmap_id": 4647035,
+   "artist": "hasu",
+   "title": "Pile Of Corpses",
+   "mapper": "bad boy",
+   "version": "alden & melon's Abyss"
+  },
+  "NM2": {
+   "beatmapset_id": 1703903,
+   "beatmap_id": 3481594,
+   "artist": "Spire",
+   "title": "sayonara",
+   "mapper": "Elcheer",
+   "version": "farewell 260"
+  },
+  "NM3": {
+   "beatmapset_id": 2033133,
+   "beatmap_id": 4469976,
+   "artist": "TK from Ling tosite sigure",
+   "title": "first death",
+   "mapper": "aishiteiru-",
+   "version": "raijodo's extreme"
+  },
+  "NM4": {
+   "beatmapset_id": 2337064,
+   "beatmap_id": 5017759,
+   "artist": "Akiri",
+   "title": "ROTTED AS THE QUEEN OF THE RATS",
+   "mapper": "xLolicore-",
+   "version": "lucky cookie vicky!"
+  },
+  "NM5": {
+   "beatmapset_id": 2337077,
+   "beatmap_id": 5017787,
+   "artist": "tikango",
+   "title": "Tubumi",
+   "mapper": "YokesPai",
+   "version": "Late Night Reading Session"
+  },
+  "HD1": {
+   "beatmapset_id": 1507523,
+   "beatmap_id": 3087594,
+   "artist": "Remo Prototype (CV: Hanamori Yumiri)",
+   "title": "Sendan Life",
+   "mapper": "fedora-",
+   "version": "Prototype"
+  },
+  "HD2": {
+   "beatmapset_id": 1850920,
+   "beatmap_id": 3802313,
+   "artist": "Ruxxi",
+   "title": "Black Magic",
+   "mapper": "Realazy",
+   "version": "Dark Arts"
+  },
+  "HD3": {
+   "beatmapset_id": 2337069,
+   "beatmap_id": 5017767,
+   "artist": "Sasaki Sayaka",
+   "title": "Golden Mission",
+   "mapper": "Kurashina Asuka",
+   "version": "Blissful Fantasy"
+  },
+  "HR1": {
+   "beatmapset_id": 2336993,
+   "beatmap_id": 5017323,
+   "artist": "TRiDENT",
+   "title": "Continue",
+   "mapper": "knowledgeking",
+   "version": "Perpetual"
+  },
+  "HR2": {
+   "beatmapset_id": 1848926,
+   "beatmap_id": 3798091,
+   "artist": "AAAA + Umeboshi Chazuke",
+   "title": "Cait Sith",
+   "mapper": "bob",
+   "version": "Cat-sith"
+  },
+  "HR3": {
+   "beatmapset_id": 1485216,
+   "beatmap_id": 3045656,
+   "artist": "The Gentle Men",
+   "title": "I Am Truth",
+   "mapper": "squirrelpascals",
+   "version": "Big if Truth"
+  },
+  "DT1": {
+   "beatmapset_id": 2337075,
+   "beatmap_id": 5017782,
+   "artist": "Tsuda Minami & Okubo Rumi",
+   "title": "Girl's Power de",
+   "mapper": "Ryuukan Ameri",
+   "version": "Yuri"
+  },
+  "DT2": {
+   "beatmapset_id": 2336986,
+   "beatmap_id": 5017283,
+   "artist": "S.S.H. & Aether",
+   "title": "Locked Girl ~ the Girl's Secret Room",
+   "mapper": "Shurelia",
+   "version": "Philosopher's Stone"
+  },
+  "DT3": {
+   "beatmapset_id": 1995184,
+   "beatmap_id": 4152865,
+   "artist": "Camellia feat. Ninomae Ina'nis",
+   "title": "Drenched in Air",
+   "mapper": "Mir",
+   "version": "Insane"
+  },
+  "DT4": {
+   "beatmapset_id": 181957,
+   "beatmap_id": 1151879,
+   "artist": "kors k",
+   "title": "Insane Techniques (Extended)",
+   "mapper": "RLC",
+   "version": "( ' v ' )"
+  },
+  "FM1": {
+   "beatmapset_id": 352624,
+   "beatmap_id": 777073,
+   "artist": "Masa",
+   "title": "Kitsune no Yomeiri",
+   "mapper": "Roll_Pan",
+   "version": "AR9.6"
+  },
+  "FM2": {
+   "beatmapset_id": 2337070,
+   "beatmap_id": 5017768,
+   "artist": "Gojira",
+   "title": "Esoteric surgery",
+   "mapper": "MonsieurSebas",
+   "version": "Tale of the immortal"
+  },
+  "FM3": {
+   "beatmapset_id": 2036791,
+   "beatmap_id": 4280072,
+   "artist": "44teru-k",
+   "title": "F.I",
+   "mapper": "-Tynamo",
+   "version": "ktgster's Special Insanity"
+  },
+  "FM4": {
+   "beatmapset_id": 2114086,
+   "beatmap_id": 4876662,
+   "artist": "Nhato",
+   "title": "Virus Funk",
+   "mapper": "-kevincela-",
+   "version": "Zelq's chonk Z"
+  },
+  "TB": {
+   "beatmapset_id": 2337098,
+   "beatmap_id": 5017830,
+   "artist": "sugosugiii",
+   "title": "Zyphorath Quixalune",
+   "mapper": "9ami",
+   "version": "Celestial Veil"
+  }
+ },
+ "Finals": {
+  "NM1": {
+   "beatmapset_id": 2332976,
+   "beatmap_id": 5006403,
+   "artist": "System Of A Down",
+   "title": "Cigaro",
+   "mapper": "SupaV",
+   "version": "Can't you see that you love my C"
+  },
+  "NM2": {
+   "beatmapset_id": 769346,
+   "beatmap_id": 1617731,
+   "artist": "Whispered",
+   "title": "Exile of the Floating World",
+   "mapper": "MrKosiej",
+   "version": "Drifting Path"
+  },
+  "NM3": {
+   "beatmapset_id": 2333228,
+   "beatmap_id": 5006943,
+   "artist": "XenjeS",
+   "title": "Night Sky Solitude",
+   "mapper": "nooj",
+   "version": "Nocturne, the Eternal Nightmare"
+  },
+  "NM4": {
+   "beatmapset_id": 2333309,
+   "beatmap_id": 5007132,
+   "artist": "Endorfin. vs Feryquitous",
+   "title": "Sincuvate",
+   "mapper": "Rentai",
+   "version": "Coalescence"
+  },
+  "NM5": {
+   "beatmapset_id": 2056015,
+   "beatmap_id": 4296282,
+   "artist": "NayutalieN",
+   "title": "Rocket Cider",
+   "mapper": "BoshyMan741",
+   "version": "I want soda pop"
+  },
+  "HD1": {
+   "beatmapset_id": 1569794,
+   "beatmap_id": 3205628,
+   "artist": "Falcom Sound Team jdk",
+   "title": "Belief",
+   "mapper": "Deca",
+   "version": "LMT's Extra"
+  },
+  "HD2": {
+   "beatmapset_id": 2333230,
+   "beatmap_id": 5006948,
+   "artist": "SiLiS vs sugosugiii feat. Eili",
+   "title": "AZENINE",
+   "mapper": "Bazuso",
+   "version": "Irisine Zenith"
+  },
+  "HD3": {
+   "beatmapset_id": 2027939,
+   "beatmap_id": 4225846,
+   "artist": "ELEMENTAS (A-One)",
+   "title": "Yoru ga Oritekuru ~ Evening Star",
+   "mapper": "Shurelia",
+   "version": "Last Word"
+  },
+  "HR1": {
+   "beatmapset_id": 878167,
+   "beatmap_id": 1836680,
+   "artist": "MuryokuP",
+   "title": "Sweet Sweet Cendrillon Drug",
+   "mapper": "Mordred",
+   "version": "Despair"
+  },
+  "HR2": {
+   "beatmapset_id": 2074570,
+   "beatmap_id": 4342484,
+   "artist": "fripSide",
+   "title": "LEVEL5 -judgelight-",
+   "mapper": "iRedi",
+   "version": "Matha's -extraordinary-"
+  },
+  "HR3": {
+   "beatmapset_id": 2062538,
+   "beatmap_id": 4314556,
+   "artist": "Amuro vs. Killer",
+   "title": "Mei",
+   "mapper": "Ascended",
+   "version": "how2miss' Kaiden"
+  },
+  "DT1": {
+   "beatmapset_id": 2205966,
+   "beatmap_id": 4670486,
+   "artist": "MGMT",
+   "title": "Song for Dan Treacy",
+   "mapper": "vita2",
+   "version": "Enigmatic"
+  },
+  "DT2": {
+   "beatmapset_id": 1276352,
+   "beatmap_id": 2789103,
+   "artist": "ZUN",
+   "title": "Desire Drive",
+   "mapper": "Halfslashed",
+   "version": "Lunatic"
+  },
+  "DT3": {
+   "beatmapset_id": 694402,
+   "beatmap_id": 1501410,
+   "artist": "Camellia vs Akira Complex",
+   "title": "Railgun Roulette (VIP)",
+   "mapper": "NeilPerry",
+   "version": "LowBot's Insane"
+  },
+  "DT4": {
+   "beatmapset_id": 976205,
+   "beatmap_id": 2042993,
+   "artist": "P.I.N.A.",
+   "title": "Rat ga Shinda feat. SymaG",
+   "mapper": "eiri-",
+   "version": "Expert"
+  },
+  "FM1": {
+   "beatmapset_id": 1257525,
+   "beatmap_id": 3036752,
+   "artist": "Laur",
+   "title": "Nostalgic Blood of the Strife",
+   "mapper": "Zelq",
+   "version": "HEAVENLY"
+  },
+  "FM2": {
+   "beatmapset_id": 1533832,
+   "beatmap_id": 3136646,
+   "artist": "Tsumiki",
+   "title": "phony",
+   "mapper": "Ryuusei Aika",
+   "version": "?????????"
+  },
+  "FM3": {
+   "beatmapset_id": 1884924,
+   "beatmap_id": 3880952,
+   "artist": "ZUN",
+   "title": "G Free",
+   "mapper": "Halfslashed",
+   "version": "Extra Stage"
+  },
+  "FM4": {
+   "beatmapset_id": 1492550,
+   "beatmap_id": 3169730,
+   "artist": "onoken",
+   "title": "ZADAMGA",
+   "mapper": "Down",
+   "version": "Black Seal"
+  },
+  "TB": {
+   "beatmapset_id": 2135413,
+   "beatmap_id": 4493336,
+   "artist": "Camellia feat. Nanahira",
+   "title": "Force!",
+   "mapper": "Deca",
+   "version": "Canadian Collab!"
+  }
+ },
+ "Semifinals": {
+  "NM1": {
+   "beatmapset_id": 1276409,
+   "beatmap_id": 2651915,
+   "artist": "nao",
+   "title": "Toaru Shoukoku no Ohimesama ga...",
+   "mapper": "Nana Abe",
+   "version": "Hime Hime Collab"
+  },
+  "NM2": {
+   "beatmapset_id": 2329337,
+   "beatmap_id": 4994856,
+   "artist": "Dj Grimoire",
+   "title": "Astral Quantization",
+   "mapper": "Slyze-",
+   "version": "Forlorn"
+  },
+  "NM3": {
+   "beatmapset_id": 2322078,
+   "beatmap_id": 4975201,
+   "artist": "School Food Punishment",
+   "title": "Y/N",
+   "mapper": "Weoweet",
+   "version": "Interrobang"
+  },
+  "NM4": {
+   "beatmapset_id": 1282504,
+   "beatmap_id": 2663767,
+   "artist": "Camellia",
+   "title": "Syzygia",
+   "mapper": "colicen",
+   "version": "Galaxy Burst"
+  },
+  "NM5": {
+   "beatmapset_id": 1983505,
+   "beatmap_id": 4119360,
+   "artist": "Krimek feat. dokxid",
+   "title": "Gravity Hole",
+   "mapper": "Nytrocide_",
+   "version": "Interstellar"
+  },
+  "HD1": {
+   "beatmapset_id": 2329507,
+   "beatmap_id": 4996026,
+   "artist": "Natori Sana",
+   "title": "Parallel Searchlight",
+   "mapper": "Atipir",
+   "version": "Prismatic Starlight"
+  },
+  "HD2": {
+   "beatmapset_id": 105090,
+   "beatmap_id": 4375293,
+   "artist": "May'n",
+   "title": "Scarlet Ballet",
+   "mapper": "bakabaka",
+   "version": "Expert"
+  },
+  "HD3": {
+   "beatmapset_id": 1532435,
+   "beatmap_id": 3133966,
+   "artist": "I2ka x Tanchiky",
+   "title": "Voice (Cut Ver.)",
+   "mapper": "Kyrian",
+   "version": "Special"
+  },
+  "HR1": {
+   "beatmapset_id": 2255589,
+   "beatmap_id": 4798381,
+   "artist": "paraoka feat. haru*nya",
+   "title": "Tyranny",
+   "mapper": "toybot",
+   "version": "EXPERT"
+  },
+  "HR2": {
+   "beatmapset_id": 2329369,
+   "beatmap_id": 4995025,
+   "artist": "Midian",
+   "title": "Metro Speedway",
+   "mapper": "vita2",
+   "version": "Extreme"
+  },
+  "HR3": {
+   "beatmapset_id": 921088,
+   "beatmap_id": 1923476,
+   "artist": "Masayoshi Iimori",
+   "title": "BREAK OVER",
+   "mapper": "-PC",
+   "version": "Another"
+  },
+  "DT1": {
+   "beatmapset_id": 1787575,
+   "beatmap_id": 3662336,
+   "artist": "Nakano Nino (CV: Taketatsu Ayana)",
+   "title": "Suki yo <del>Two Hearts</del>",
+   "mapper": "ckharv",
+   "version": "Tsundere"
+  },
+  "DT2": {
+   "beatmapset_id": 2066012,
+   "beatmap_id": 4322135,
+   "artist": "Halozy",
+   "title": "Kikoku Doukoku Jigokuraku",
+   "mapper": "228",
+   "version": "Orin, what the HELL is this"
+  },
+  "DT3": {
+   "beatmapset_id": 1431375,
+   "beatmap_id": 2946442,
+   "artist": "ALiCE'S EMOTiON",
+   "title": "Dark Flight Dreamer",
+   "mapper": "Feiri",
+   "version": "Lunatic"
+  },
+  "DT4": {
+   "beatmapset_id": 248948,
+   "beatmap_id": 572475,
+   "artist": "onoken",
+   "title": "vijore",
+   "mapper": "kiddly",
+   "version": "Mythic"
+  },
+  "FM1": {
+   "beatmapset_id": 2280680,
+   "beatmap_id": 4862035,
+   "artist": "UNDEAD CORPORATION",
+   "title": "MEGALOMANIA",
+   "mapper": "Daycore",
+   "version": "KK'S EXTREME"
+  },
+  "FM2": {
+   "beatmapset_id": 2215054,
+   "beatmap_id": 4693296,
+   "artist": "Demetori",
+   "title": "Love Coloured Master Spark",
+   "mapper": "Seni",
+   "version": "Eggstra Stegg"
+  },
+  "FM3": {
+   "beatmapset_id": 1774369,
+   "beatmap_id": 3633083,
+   "artist": "Ryu*",
+   "title": "Mind Mapping (kors k mix)",
+   "mapper": "AJT",
+   "version": "EXTRA"
+  },
+  "FM4": {
+   "beatmapset_id": 1569809,
+   "beatmap_id": 3205646,
+   "artist": "kamome sano",
+   "title": "Elemental Creation (kamome sano Remix)",
+   "mapper": "UberFazz",
+   "version": "MAXIMUM"
+  },
+  "TB": {
+   "beatmapset_id": 1851016,
+   "beatmap_id": 3802584,
+   "artist": "FELT",
+   "title": "Lies in Reality",
+   "mapper": "Vanya2",
+   "version": "Reflection"
+  }
+ },
+ "Quarterfinals": {
+  "NM1": {
+   "beatmapset_id": 1770758,
+   "beatmap_id": 3624869,
+   "artist": "Caramell",
+   "title": "Caramelldansen (Ryu* Remix)",
+   "mapper": "AJT",
+   "version": "(* V* )"
+  },
+  "NM2": {
+   "beatmapset_id": 2325281,
+   "beatmap_id": 4984190,
+   "artist": "Hideous Divinity",
+   "title": "The Deaden Room",
+   "mapper": "Orkay",
+   "version": "Precognition of Blood"
+  },
+  "NM3": {
+   "beatmapset_id": 1235834,
+   "beatmap_id": 2569027,
+   "artist": "Kakeru",
+   "title": "Do you love me? feat. Rntl",
+   "mapper": "lcfc",
+   "version": "kurukuru"
+  },
+  "NM4": {
+   "beatmapset_id": 1166748,
+   "beatmap_id": 2433641,
+   "artist": "Feryquitous vs. xi",
+   "title": "Orca",
+   "mapper": "lcfc",
+   "version": "Succulent"
+  },
+  "HD1": {
+   "beatmapset_id": 2268520,
+   "beatmap_id": 4831196,
+   "artist": "ASIAN KUNG-FU GENERATION",
+   "title": "After Dark",
+   "mapper": "-NeBu-",
+   "version": "Riding On Faint Hopes Carried By The Night Wind"
+  },
+  "HD2": {
+   "beatmapset_id": 1311266,
+   "beatmap_id": 2987479,
+   "artist": "POLKADOT STINGRAY",
+   "title": "Keshin",
+   "mapper": "Keqing",
+   "version": "Atalanta's Extreme"
+  },
+  "HR1": {
+   "beatmapset_id": 1610241,
+   "beatmap_id": 4254657,
+   "artist": "Ice",
+   "title": "Amber Wishes (Deemo edit)",
+   "mapper": "Astronic",
+   "version": "_Epreus' Diminuendo"
+  },
+  "HR2": {
+   "beatmapset_id": 1693141,
+   "beatmap_id": 3459819,
+   "artist": "Feryquitous",
+   "title": "Estahv",
+   "mapper": "jazzberry",
+   "version": "Ethereal (nwc ver.)"
+  },
+  "DT1": {
+   "beatmapset_id": 1866176,
+   "beatmap_id": 3838647,
+   "artist": "WALKUERE",
+   "title": "Ikenai Borderline",
+   "mapper": "Aranel",
+   "version": "A Lovely Rebirth"
+  },
+  "DT2": {
+   "beatmapset_id": 624607,
+   "beatmap_id": 1316417,
+   "artist": "UNDEAD CORPORATION",
+   "title": "Hafuri",
+   "mapper": "tokiko",
+   "version": "Extra Stage"
+  },
+  "DT3": {
+   "beatmapset_id": 37980,
+   "beatmap_id": 121804,
+   "artist": "An",
+   "title": "TearVid",
+   "mapper": "Shiirn",
+   "version": "Another"
+  },
+  "FM1": {
+   "beatmapset_id": 2199122,
+   "beatmap_id": 4753450,
+   "artist": "Natori Sana",
+   "title": "Mondainai Tripper!",
+   "mapper": "Atipir",
+   "version": "Heilia's Extra Koi!"
+  },
+  "FM2": {
+   "beatmapset_id": 364574,
+   "beatmap_id": 800237,
+   "artist": "Ocelot",
+   "title": "TSUBAKI",
+   "mapper": "Hollow Wings",
+   "version": "EX EX"
+  },
+  "FM3": {
+   "beatmapset_id": 1080571,
+   "beatmap_id": 2260687,
+   "artist": "ani",
+   "title": "D R G",
+   "mapper": "Mordred",
+   "version": "Expert"
+  },
+  "TB": {
+   "beatmapset_id": 1626172,
+   "beatmap_id": 3320026,
+   "artist": "LeaF",
+   "title": "Calamity Fortune (extended ver.)",
+   "mapper": "Guchiry",
+   "version": "Deconstruction"
+  }
+ },
+ "Round of 16": {
+  "NM1": {
+   "beatmapset_id": 1755081,
+   "beatmap_id": 3591652,
+   "artist": "Neru",
+   "title": "Inotte Iru Dake feat. Wolpis Carter",
+   "mapper": "captin1",
+   "version": "car slider"
+  },
+  "NM2": {
+   "beatmapset_id": 1757819,
+   "beatmap_id": 3597317,
+   "artist": "Breakchild",
+   "title": "I finally finished reading the beastars manga!!!",
+   "mapper": "Tekkito",
+   "version": "Extra!!!"
+  },
+  "NM3": {
+   "beatmapset_id": 1507979,
+   "beatmap_id": 3266522,
+   "artist": "DIALOGUE+",
+   "title": "Jinsei Easy?",
+   "mapper": "Amateurre",
+   "version": "LV.75 Matha's Extreme"
+  },
+  "NM4": {
+   "beatmapset_id": 1588192,
+   "beatmap_id": 3243714,
+   "artist": "Ariana Grande feat. Iggy Azalea",
+   "title": "Problem",
+   "mapper": "rHO",
+   "version": "rHO & emilia's Trouble"
+  },
+  "HD1": {
+   "beatmapset_id": 932901,
+   "beatmap_id": 1947706,
+   "artist": "Mili",
+   "title": "Ga1ahad and Scientific Witchery",
+   "mapper": "Icekalt",
+   "version": "617"
+  },
+  "HD2": {
+   "beatmapset_id": 1796464,
+   "beatmap_id": 4058452,
+   "artist": "Kairiki bear feat. Hatsune Miku",
+   "title": "BUG",
+   "mapper": "sukii",
+   "version": "Lost Extra"
+  },
+  "HR1": {
+   "beatmapset_id": 393986,
+   "beatmap_id": 857586,
+   "artist": "nano",
+   "title": "Bull's Eye",
+   "mapper": "Asphyxia",
+   "version": "Last Trigger"
+  },
+  "HR2": {
+   "beatmapset_id": 1324798,
+   "beatmap_id": 2744034,
+   "artist": "Nanahoshi Kangengakudan",
+   "title": "Rubik's Cube",
+   "mapper": "Ryuusei Aika",
+   "version": "Extra"
+  },
+  "DT1": {
+   "beatmapset_id": 2030184,
+   "beatmap_id": 4278756,
+   "artist": "ClariS",
+   "title": "Koi Sekai",
+   "mapper": "Amateurre",
+   "version": "cjstmdoodl's Another"
+  },
+  "DT2": {
+   "beatmapset_id": 2103125,
+   "beatmap_id": 4612513,
+   "artist": "Masayoshi Minoshima",
+   "title": "Dream War feat. nomico",
+   "mapper": "Sanch-KK",
+   "version": "Koishionic Dimension"
+  },
+  "DT3": {
+   "beatmapset_id": 2248565,
+   "beatmap_id": 4781121,
+   "artist": "Krimek",
+   "title": "HyperColor",
+   "mapper": "nik",
+   "version": "Insane"
+  },
+  "FM1": {
+   "beatmapset_id": 542163,
+   "beatmap_id": 1156568,
+   "artist": "P*Light",
+   "title": "2 MINUTES FIGHTERS",
+   "mapper": "Regraz",
+   "version": "toybot's MASTER"
+  },
+  "FM2": {
+   "beatmapset_id": 1983503,
+   "beatmap_id": 4119358,
+   "artist": "Nekomata Master",
+   "title": "The Sky of Sadness",
+   "mapper": "seros",
+   "version": "world/contemporary"
+  },
+  "FM3": {
+   "beatmapset_id": 1120841,
+   "beatmap_id": 2371971,
+   "artist": "Kurosawa Daisuke x Masahiro \"Godspeed\" Aoki",
+   "title": "Dairokutenmaou",
+   "mapper": "pw384",
+   "version": "Extreme"
+  },
+  "TB": {
+   "beatmapset_id": 943354,
+   "beatmap_id": 1970040,
+   "artist": "USAO",
+   "title": "USAO ULTIMATE HYPER MEGA MIX",
+   "mapper": "Realazy",
+   "version": "REAL x ALHEAK'S ULTIMATE HYPER MEGA COLLAB"
+  }
+ },
+ "Qualifiers": {
+  "NM1": {
+   "beatmapset_id": 2012939,
+   "beatmap_id": 4188886,
+   "artist": "mirai akari",
+   "title": "mirai to mirai",
+   "mapper": "toybot",
+   "version": "?"
+  },
+  "NM2": {
+   "beatmapset_id": 1664961,
+   "beatmap_id": 3398914,
+   "artist": "xi",
+   "title": "Beatrice",
+   "mapper": "Gordon",
+   "version": "Solace"
+  },
+  "NM3": {
+   "beatmapset_id": 2147857,
+   "beatmap_id": 4524272,
+   "artist": "ZAQ",
+   "title": "Minor Piece",
+   "mapper": "Petal",
+   "version": "Melancholy"
+  },
+  "NM4": {
+   "beatmapset_id": 2012001,
+   "beatmap_id": 4186705,
+   "artist": "Rory in early 20s",
+   "title": "used to it",
+   "mapper": "Halgoh",
+   "version": "Halgoh x Sharu Tridolon Cull"
+  },
+  "HD1": {
+   "beatmapset_id": 1649456,
+   "beatmap_id": 3366726,
+   "artist": "paraoka feat. haru*nya",
+   "title": "Boot",
+   "mapper": "attendant",
+   "version": "Jounzan's Expert"
+  },
+  "HD2": {
+   "beatmapset_id": 2098923,
+   "beatmap_id": 4638573,
+   "artist": "Frog96",
+   "title": "Letter to the Black World",
+   "mapper": "_Destiny",
+   "version": "ar8 for pissbabies"
+  },
+  "HR1": {
+   "beatmapset_id": 1280590,
+   "beatmap_id": 2660097,
+   "artist": "Camellia",
+   "title": "Compute It With Some Devilish Alcoholic Steampunk Engines",
+   "mapper": "DeRandom Otaku",
+   "version": "Retrofuturism"
+  },
+  "HR2": {
+   "beatmapset_id": 1569814,
+   "beatmap_id": 3205652,
+   "artist": "Alice Schach and the Magic Orchestra",
+   "title": "Give Me a Nightmare",
+   "mapper": "Aeril",
+   "version": "FUTURE+"
+  },
+  "DT1": {
+   "beatmapset_id": 220694,
+   "beatmap_id": 516452,
+   "artist": "Mitchie M",
+   "title": "Ageage Again",
+   "mapper": "Natsu",
+   "version": "captin's Insane"
+  },
+  "DT2": {
+   "beatmapset_id": 1897554,
+   "beatmap_id": 3910916,
+   "artist": "Yousei Teikoku",
+   "title": "Infection",
+   "mapper": "Net0",
+   "version": "Insane"
+  }
+ }
+}

@@ -1,5 +1,70 @@
 [
  {
+  "slug": "3wc-2026",
+  "name": "3 Digit World Cup 2026",
+  "year": 2026,
+  "mode": "3v3",
+  "rank_range": "#100-#999 (3 digit), national teams",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/3WC/2026"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16"
+  ],
+  "n_lobbies": 30,
+  "n_lobbies_failed": 0,
+  "n_games": 272,
+  "n_games_non_warmup": 269,
+  "n_owc_players_seen": 71,
+  "n_owc_player_game_obs": 1386,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 1371,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "ndc-2026",
+  "name": "National Dutch Championship 2026",
+  "year": 2026,
+  "mode": "1v1",
+  "rank_range": "open (Netherlands only)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/NDC/2026"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16",
+   "Round of 32"
+  ],
+  "n_lobbies": 58,
+  "n_lobbies_failed": 0,
+  "n_games": 521,
+  "n_games_non_warmup": 413,
+  "n_owc_players_seen": 8,
+  "n_owc_player_game_obs": 408,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 324,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
   "slug": "resc-2026",
   "name": "Resurrection Cup 2026",
   "year": 2026,
@@ -22,12 +87,308 @@
   "n_lobbies": 50,
   "n_lobbies_failed": 0,
   "n_games": 383,
-  "n_games_non_warmup": 383,
+  "n_games_non_warmup": 382,
   "n_owc_players_seen": 100,
   "n_owc_player_game_obs": 1798,
   "pool_found": true,
   "failed": [],
-  "notes": ""
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 1792,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "ssss-4",
+  "name": "SEA Summer Suiji Showdown 4",
+  "year": 2026,
+  "mode": "3v3",
+  "rank_range": "tiered suiji (SEA)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/SSSS/4"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Finals (week 2)",
+   "Finals (week 1)",
+   "Semifinals",
+   "Quarterfinals",
+   "Week 2",
+   "Week 1"
+  ],
+  "n_lobbies": 59,
+  "n_lobbies_failed": 0,
+  "n_games": 455,
+  "n_games_non_warmup": 455,
+  "n_owc_players_seen": 43,
+  "n_owc_player_game_obs": 1051,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 1051,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "sweden-lan-2026",
+  "name": "osu! Sweden LAN Tournament 2026",
+  "year": 2026,
+  "mode": "1v1",
+  "rank_range": "open",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1o8fqH77qIGnRSiCBWPHCsdSD7Xy1rdmzcOZbm45PNSA",
+   "https://osu.ppy.sh/community/forums/topics/2214678"
+  ],
+  "lan": {
+   "Bracket Schedule": true
+  },
+  "lan_stages": [
+   "Bracket Schedule"
+  ],
+  "stages": [
+   "Qualifiers schedule",
+   "Bracket Schedule"
+  ],
+  "n_lobbies": 26,
+  "n_lobbies_failed": 0,
+  "n_games": 206,
+  "n_games_non_warmup": 206,
+  "n_owc_players_seen": 6,
+  "n_owc_player_game_obs": 167,
+  "pool_found": false,
+  "failed": [],
+  "notes": "Qualifiers online, bracket (Jul 3-5 2026) at the LAN.",
+  "n_owc_player_obs_non_warmup": 167,
+  "n_owc_player_obs_lan": 126,
+  "slots_inferred_games": 206
+ },
+ {
+  "slug": "3wc-2025",
+  "name": "3 Digit World Cup 2025",
+  "year": 2025,
+  "mode": "3v3",
+  "rank_range": "#100-#999 (3 digit), national teams",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/3WC/2025"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16"
+  ],
+  "n_lobbies": 31,
+  "n_lobbies_failed": 0,
+  "n_games": 284,
+  "n_games_non_warmup": 282,
+  "n_owc_players_seen": 57,
+  "n_owc_player_game_obs": 1199,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 1193,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "4wc-2025",
+  "name": "4 Digit World Cup 2025",
+  "year": 2025,
+  "mode": "4v4",
+  "rank_range": "#1,000-#9,999 (no BWS), national teams",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/4WC/2025"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16",
+   "Round of 32"
+  ],
+  "n_lobbies": 61,
+  "n_lobbies_failed": 0,
+  "n_games": 468,
+  "n_games_non_warmup": 467,
+  "n_owc_players_seen": 110,
+  "n_owc_player_game_obs": 1908,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 1907,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "fdc-2025",
+  "name": "Finnish Duo Cup 2025",
+  "year": 2025,
+  "mode": "2v2",
+  "rank_range": "open",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/FDC/2025"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16",
+   "Round of 32"
+  ],
+  "n_lobbies": 47,
+  "n_lobbies_failed": 0,
+  "n_games": 375,
+  "n_games_non_warmup": 335,
+  "n_owc_players_seen": 16,
+  "n_owc_player_game_obs": 597,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 546,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "kel-lan-3",
+  "name": "KEL LAN Tournament 3 (Gdansk)",
+  "year": 2025,
+  "mode": "1v1",
+  "rank_range": "open",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1BuhluTRgwDcNuDyf6s4el5jRYqgj5R3Q0I50LaWCw-8",
+   "https://osu.ppy.sh/community/forums/topics/1987674"
+  ],
+  "lan": {
+   "Bracket Schedule": true
+  },
+  "lan_stages": [
+   "Bracket Schedule"
+  ],
+  "stages": [
+   "Bracket Schedule",
+   "Qualifiers Schedule"
+  ],
+  "n_lobbies": 72,
+  "n_lobbies_failed": 0,
+  "n_games": 531,
+  "n_games_non_warmup": 531,
+  "n_owc_players_seen": 12,
+  "n_owc_player_game_obs": 373,
+  "pool_found": false,
+  "failed": [],
+  "notes": "Qualifiers online; bracket on 8-9 Feb 2025 at Kinguin Esports Lounge, Gdansk.",
+  "n_owc_player_obs_non_warmup": 373,
+  "n_owc_player_obs_lan": 342,
+  "slots_inferred_games": 531
+ },
+ {
+  "slug": "kel-online-invitational-2025",
+  "name": "KEL Online Invitational",
+  "year": 2025,
+  "mode": "1v1",
+  "rank_range": "invitational, open rank",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1bBZ_CVbg8dVK4iQKtmHYs6tP5lHRTIlgW5d0rxbtiBs",
+   "https://osu.ppy.sh/community/forums/topics/2198792"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Qualifiers Schedule"
+  ],
+  "n_lobbies": 7,
+  "n_lobbies_failed": 0,
+  "n_games": 109,
+  "n_games_non_warmup": 109,
+  "n_owc_players_seen": 7,
+  "n_owc_player_game_obs": 109,
+  "pool_found": false,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 109,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 109
+ },
+ {
+  "slug": "ndc-2025",
+  "name": "National Dutch Championship 2025",
+  "year": 2025,
+  "mode": "1v1",
+  "rank_range": "open (Netherlands only)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/NDC/2025"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16",
+   "Round of 32"
+  ],
+  "n_lobbies": 59,
+  "n_lobbies_failed": 0,
+  "n_games": 561,
+  "n_games_non_warmup": 450,
+  "n_owc_players_seen": 8,
+  "n_owc_player_game_obs": 525,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 425,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "oit-2025",
+  "name": "osu! Indonesia Tournament #15 (2025)",
+  "year": 2025,
+  "mode": "1v1",
+  "rank_range": "open (Indonesia only)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/OIT/2025"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Finals (week 2)",
+   "Finals (week 1)",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16"
+  ],
+  "n_lobbies": 29,
+  "n_lobbies_failed": 0,
+  "n_games": 252,
+  "n_games_non_warmup": 252,
+  "n_owc_players_seen": 8,
+  "n_owc_player_game_obs": 330,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 330,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
  },
  {
   "slug": "resc-2025",
@@ -52,12 +413,49 @@
   "n_lobbies": 53,
   "n_lobbies_failed": 0,
   "n_games": 420,
-  "n_games_non_warmup": 420,
+  "n_games_non_warmup": 419,
   "n_owc_players_seen": 89,
   "n_owc_player_game_obs": 1793,
   "pool_found": true,
   "failed": [],
-  "notes": ""
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 1792,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "wgmrt-1",
+  "name": "We Go March! retot's Tournament",
+  "year": 2025,
+  "mode": "3v3",
+  "rank_range": "#1,000-#50,000 (Indonesia only)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/WGMRT/1"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Finals (week 2)",
+   "Finals (week 1)",
+   "Semifinals",
+   "Quarterfinals",
+   "Swiss round (week 3)",
+   "Swiss round (week 2)",
+   "Swiss round (week 1)"
+  ],
+  "n_lobbies": 38,
+  "n_lobbies_failed": 0,
+  "n_games": 364,
+  "n_games_non_warmup": 363,
+  "n_owc_players_seen": 6,
+  "n_owc_player_game_obs": 387,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 384,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
  },
  {
   "slug": "4wc-2024",
@@ -82,12 +480,331 @@
   "n_lobbies": 62,
   "n_lobbies_failed": 0,
   "n_games": 459,
-  "n_games_non_warmup": 459,
+  "n_games_non_warmup": 458,
   "n_owc_players_seen": 97,
   "n_owc_player_game_obs": 1706,
   "pool_found": true,
   "failed": [],
-  "notes": ""
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 1703,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "corsace-closed-2024",
+  "name": "Corsace Closed 2024",
+  "year": 2024,
+  "mode": "1v1",
+  "rank_range": "invitational (top players)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1OoI_ZYh9TDTSaljTMgfI3pyfxXom_xoC01mXqz1fc7M",
+   "https://osu.ppy.sh/community/forums/topics/1906592"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round Of 16"
+  ],
+  "n_lobbies": 29,
+  "n_lobbies_failed": 0,
+  "n_games": 249,
+  "n_games_non_warmup": 249,
+  "n_owc_players_seen": 14,
+  "n_owc_player_game_obs": 410,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 410,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "donut-cup-2024",
+  "name": "Donut Cup 2024",
+  "year": 2024,
+  "mode": "3v3",
+  "rank_range": "#1,000 or lower (BWS)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/Donut_Cup/1"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16",
+   "Round of 32"
+  ],
+  "n_lobbies": 59,
+  "n_lobbies_failed": 0,
+  "n_games": 512,
+  "n_games_non_warmup": 480,
+  "n_owc_players_seen": 54,
+  "n_owc_player_game_obs": 1165,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 1114,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "hrs-2024",
+  "name": "Hard Rock Showdown 2024",
+  "year": 2024,
+  "mode": "1v1",
+  "rank_range": "open (international, HR-only pool)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/HRS/2024"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16",
+   "Round of 32"
+  ],
+  "n_lobbies": 51,
+  "n_lobbies_failed": 0,
+  "n_games": 383,
+  "n_games_non_warmup": 383,
+  "n_owc_players_seen": 21,
+  "n_owc_player_game_obs": 537,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 537,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "jfc-1",
+  "name": "Jogja Fun Cup",
+  "year": 2024,
+  "mode": "2v2",
+  "rank_range": "open (Indonesia, 2v2)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/JFC/1"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Finals (week 2)",
+   "Finals (week 1)",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16"
+  ],
+  "n_lobbies": 21,
+  "n_lobbies_failed": 0,
+  "n_games": 185,
+  "n_games_non_warmup": 156,
+  "n_owc_players_seen": 3,
+  "n_owc_player_game_obs": 68,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 58,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "kinguin-2v2-2024",
+  "name": "Kinguin Esports Lounge 2v2 (LAN, Gdansk)",
+  "year": 2024,
+  "mode": "2v2",
+  "rank_range": "open",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/18L46ENdQXOebzbCB_FfwkrT02GrhQss9kuBaJGLl-gs",
+   "https://osu.ppy.sh/community/forums/topics/1887012"
+  ],
+  "lan": true,
+  "lan_stages": [
+   "GAMES"
+  ],
+  "stages": [
+   "GAMES"
+  ],
+  "n_lobbies": 16,
+  "n_lobbies_failed": 11,
+  "n_games": 98,
+  "n_games_non_warmup": 98,
+  "n_owc_players_seen": 3,
+  "n_owc_player_game_obs": 71,
+  "pool_found": false,
+  "failed": [
+   {
+    "match_id": 113488661,
+    "stage": "GAMES",
+    "issue": "lobby not downloadable"
+   },
+   {
+    "match_id": 113488639,
+    "stage": "GAMES",
+    "issue": "lobby not downloadable"
+   },
+   {
+    "match_id": 113488654,
+    "stage": "GAMES",
+    "issue": "lobby not downloadable"
+   },
+   {
+    "match_id": 113488862,
+    "stage": "GAMES",
+    "issue": "lobby not downloadable"
+   },
+   {
+    "match_id": 113489026,
+    "stage": "GAMES",
+    "issue": "lobby not downloadable"
+   },
+   {
+    "match_id": 113489059,
+    "stage": "GAMES",
+    "issue": "lobby not downloadable"
+   },
+   {
+    "match_id": 113489022,
+    "stage": "GAMES",
+    "issue": "lobby not downloadable"
+   },
+   {
+    "match_id": 113489102,
+    "stage": "GAMES",
+    "issue": "lobby not downloadable"
+   },
+   {
+    "match_id": 113489095,
+    "stage": "GAMES",
+    "issue": "lobby not downloadable"
+   },
+   {
+    "match_id": 113489730,
+    "stage": "GAMES",
+    "issue": "lobby not downloadable"
+   },
+   {
+    "match_id": 113489750,
+    "stage": "GAMES",
+    "issue": "lobby not downloadable"
+   }
+  ],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 71,
+  "n_owc_player_obs_lan": 71,
+  "slots_inferred_games": 98
+ },
+ {
+  "slug": "ndc-2024",
+  "name": "National Dutch Championship 2024",
+  "year": 2024,
+  "mode": "1v1",
+  "rank_range": "open (Netherlands only)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/NDC/2024"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16",
+   "Round of 32"
+  ],
+  "n_lobbies": 54,
+  "n_lobbies_failed": 0,
+  "n_games": 475,
+  "n_games_non_warmup": 392,
+  "n_owc_players_seen": 6,
+  "n_owc_player_game_obs": 296,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 242,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "oit-2024",
+  "name": "osu! Indonesia Tournament #14 (2024)",
+  "year": 2024,
+  "mode": "1v1",
+  "rank_range": "open (Indonesia only)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/OIT/2024"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Finals (week 2)",
+   "Finals (week 1)",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16"
+  ],
+  "n_lobbies": 28,
+  "n_lobbies_failed": 0,
+  "n_games": 229,
+  "n_games_non_warmup": 226,
+  "n_owc_players_seen": 7,
+  "n_owc_player_game_obs": 276,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 272,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "omt-x",
+  "name": "osu! Malaysia Tournament X",
+  "year": 2024,
+  "mode": "1v1",
+  "rank_range": "#99,999 or higher (Malaysia only)",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/OMT/X"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Finals (week 2)",
+   "Finals (week 1)",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16",
+   "Runoff brackets"
+  ],
+  "n_lobbies": 40,
+  "n_lobbies_failed": 0,
+  "n_games": 402,
+  "n_games_non_warmup": 315,
+  "n_owc_players_seen": 8,
+  "n_owc_player_game_obs": 437,
+  "pool_found": true,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 351,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
  },
  {
   "slug": "resc-2024",
@@ -112,11 +829,48 @@
   "n_lobbies": 54,
   "n_lobbies_failed": 0,
   "n_games": 465,
-  "n_games_non_warmup": 411,
+  "n_games_non_warmup": 410,
   "n_owc_players_seen": 90,
   "n_owc_player_game_obs": 1767,
   "pool_found": true,
   "failed": [],
-  "notes": ""
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 1585,
+  "n_owc_player_obs_lan": 0,
+  "slots_inferred_games": 0
+ },
+ {
+  "slug": "sidi-winter-inv-2024",
+  "name": "Sidi's Winter Invitational (hybrid online+LAN)",
+  "year": 2024,
+  "mode": "1v1",
+  "rank_range": "invitational 8 players, open rank",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/15PmUIPEsMn_6Mg58rOl8nDAzekVEX6kJLmd7rfjWXgU",
+   "https://osu.ppy.sh/community/forums/topics/2010415"
+  ],
+  "lan": {
+   "LAN Schedules": true
+  },
+  "lan_stages": [
+   "LAN Schedules"
+  ],
+  "stages": [
+   "LAN Schedules",
+   "Group Stage Schedules"
+  ],
+  "n_lobbies": 23,
+  "n_lobbies_failed": 0,
+  "n_games": 188,
+  "n_games_non_warmup": 188,
+  "n_owc_players_seen": 6,
+  "n_owc_player_game_obs": 322,
+  "pool_found": false,
+  "failed": [],
+  "notes": "",
+  "n_owc_player_obs_non_warmup": 322,
+  "n_owc_player_obs_lan": 180,
+  "slots_inferred_games": 188
  }
 ]

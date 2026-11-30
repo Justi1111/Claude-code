@@ -18,7 +18,7 @@ from build_matches import process_lobby, modstr
 from fetch_lobbies import fetch_lobby
 
 MID=re.compile(r'community/matches/(\d+)')
-def norm(s): return re.sub(r'[^a-z]','',(s or '').lower())
+def norm(s): return re.sub(r'[\s_]','',(s or '').casefold())
 def nstage(s):
     s=(s or '').strip()
     s=re.sub(r'(?<=[A-Za-z])\d+$','',s)   # footnote digits glued to the name (Finals1)
@@ -61,7 +61,7 @@ def parse_wiki(path):
                     if not m or int(m.group(1)) in seen: continue
                     seen.add(int(m.group(1)))
                     cells=[cc['text'] for cc in r]
-                    rec={'mid':int(m.group(1)),'stage':h3 or sec,'cells':cells}
+                    rec={'mid':int(m.group(1)),'stage':re.sub(r'(?<=[A-Za-z])\d+$','',h3 or sec),'cells':cells}
                     # Team1 | s1 | s2 | Team2 | link   (optionally with leading ID col)
                     for i in range(len(cells)-3):
                         if re.fullmatch(r'-?\d+',cells[i+1] or 'x') and re.fullmatch(r'-?\d+',cells[i+2] or 'x') and cells[i] and cells[i+3]:
@@ -94,6 +94,53 @@ def infer_slot(g):
     if m=='': return 'NM'
     return 'FM'
 
+
+# ---------------- Google Sheets sources ----------------
+import subprocess, csv as _csv, io
+SLOTRE=re.compile(r'^(NM|HD|HR|DT|FM|TB|EZ|FL|CM|SV|RC|LN|HB|FMDT|FMHR|FMHD|TB\d?)\s*-?\d{0,2}$',re.I)
+HEADRE=re.compile(r'(round|final|semi|quarter|grand|qualif|group|swiss|bracket|week|stage|playoff|loser|winner|lan\b)',re.I)
+def sheet_get(sid,key,url):
+    return get(url,f'sheets/{sid}_{key}')
+def sheet_tabs(sid):
+    t=sheet_get(sid,'htmlview',f'https://docs.google.com/spreadsheets/d/{sid}/htmlview')
+    if not t: return []
+    return re.findall(r'items\.push\(\{name: "([^"]*)".*?gid: "(-?\d+)"',t)
+def sheet_csv(sid,gid):
+    t=sheet_get(sid,gid+'.csv',f'https://docs.google.com/spreadsheets/d/{sid}/export?format=csv&gid={gid}')
+    return list(_csv.reader(io.StringIO(t))) if t else []
+def sheet_extract(sid, tabs=None, stage_from_tab=False):
+    """-> (matches, pools). matches: any row with an mp id; stage = last heading row in the tab (or tab name)."""
+    matches=[]; pools={}; seen=set()
+    for name,gid in sheet_tabs(sid):
+        if tabs and name not in tabs: continue
+        rows=sheet_csv(sid,gid)
+        stage=name; ispool=bool(re.search(r'pool|map',name,re.I)) and not re.search(r'schedul|result|bracket',name,re.I)
+        for r in rows:
+            cells=[c.strip() for c in r]
+            ne=[c for c in cells if c]
+            if not ne: continue
+            if len(ne)<=4 and HEADRE.search(ne[0]) and len(ne[0])<60 and not re.search(r'\d{5,}',ne[0]) and all(c.startswith('\u2501') or len(c)<=12 for c in ne[1:]):
+                stage=re.sub(r'\s*/.*$','',ne[0]).strip(); stage=re.sub(r'[^\w\s()&-]','',stage).strip() or stage
+                if stage.isupper(): stage=stage.title()
+                if stage_from_tab: stage=name
+                continue
+            if ispool:
+                sl=next((c for c in cells[:10] if SLOTRE.match(c)),None)
+                if sl:
+                    nums=[int(c) for c in cells if re.fullmatch(r'\d{5,8}',c)]
+                    if nums:
+                        sl=re.sub(r'\s|-','',sl.upper()); st=stage
+                        pools.setdefault(st,{})[sl]={'beatmap_id':nums[-1],'title':next((c for c in cells if len(c)>8 and not c.isdigit()),'')}
+                        continue
+            ids=[]
+            for c in cells:
+                for m in MID.finditer(c): ids.append(int(m.group(1)))
+                if re.fullmatch(r'1[0-2]\d{7}',c): ids.append(int(c))
+            for i in ids:
+                if i in seen: continue
+                seen.add(i); matches.append({'mid':i,'stage':(name if stage_from_tab else stage),'cells':ne[:8]})
+    return matches,pools
+
 def lobby_names(name):
     m=re.search(r'\((.*?)\)\s*vs\.?\s*\((.*?)\)\s*$',name or '') or re.search(r'\((.*?)\)\s*vs\.?\s*\((.*)\)',name or '')
     return (m.group(1).strip(),m.group(2).strip()) if m else (None,None)
@@ -108,11 +155,17 @@ def build(cfg, owc_ids):
             ms,parts=parse_wiki(p); matches+=ms
             try: pools=parse_mappools(p)
             except Exception as e: pools={}
+    for sh in cfg.get('sheets',[]):
+        ms,pl=sheet_extract(sh['id'],sh.get('tabs'),sh.get('stage_from_tab',False))
+        matches+=[m for m in ms if m['mid'] not in {x['mid'] for x in matches}]
+        for k,v in pl.items(): pools.setdefault(k,{}).update(v)
+        sources.append('https://docs.google.com/spreadsheets/d/'+sh['id'])
     for m in cfg.get('extra_matches',[]): matches.append(m)
     sources+=cfg.get('sources',[])
     # clean pools: drop trailing digits in stage names
     pools={re.sub(r'\d+$','',k).strip() if re.search(r'[A-Za-z]\d+$',k) else k:v for k,v in pools.items()}
     if cfg.get('pools'): pools=cfg['pools']
+    if cfg.get('nopool'): pools={}
     # roster maps
     team_of={}; names=parts.pop('_names',{})
     for t,us in parts.items():
@@ -146,6 +199,8 @@ def build(cfg, owc_ids):
         ta,tb=m.get('team_a'),m.get('team_b')
         na,nb=lobby_names(rec['name'])
         ta=ta or na; tb=tb or nb
+        isqual=bool(re.search(r'qualif',stage,re.I)) or (na or '').lower()=='qualifiers'
+        if isqual: ta=tb=None; rec['qualifier']=True
         first_pool=next((i for i,g in enumerate(games) if g['in_stage_pool']),None)
         for i,g in enumerate(games):
             g['possible_warmup']=(bool(pid) and (not g['in_stage_pool'] or (first_pool is not None and i<first_pool))) if pid else None
@@ -206,8 +261,8 @@ def build(cfg, owc_ids):
                         side[u]='a' if t is not None and ta and norm(t)==norm(ta) else 'b' if t is not None and tb and norm(t)==norm(tb) else '-'
                 else:
                     for u,*_ in sc:
-                        un=norm(users.get(u,{}).get('username',''))
-                        side[u]='a' if ta and un==norm(ta) else 'b' if tb and un==norm(tb) else '-'
+                        un=norm(users.get(u,{}).get('username','')); tr=team_of.get(u)
+                        side[u]='a' if ta and (un==norm(ta) or (tr and norm(tr)==norm(ta))) else 'b' if tb and (un==norm(tb) or (tr and norm(tr)==norm(tb))) else '-'
                 for row in sc: row[1]=side[row[0]]
                 if h2h_team:
                     tot={'a':0,'b':0}
@@ -217,13 +272,23 @@ def build(cfg, owc_ids):
                     g['winner']='a' if tot['a']>tot['b'] else 'b' if tot['b']>tot['a'] else None
                     g['winner_team']=None if g['winner'] is None else (ta if g['winner']=='a' else tb)
                 else:
-                    ok=[r for r in sc if r[6]]
+                    ok=[r for r in sc if r[6]] if len(sc)<=2 else []
                     best=max(ok,key=lambda r:r[2] or 0) if ok else None
                     g['totals']={str(r[0]):r[2] for r in sc}
                     g['winner']=best[0] if best and (len(ok)<2 or sorted([r[2] or 0 for r in ok])[-1]>sorted([r[2] or 0 for r in ok])[-2]) else None
                     g['winner_team']=None if g['winner'] is None else (ta if side.get(g['winner'])=='a' else tb if side.get(g['winner'])=='b' else None)
         real=[g for g in games if not g.get('possible_warmup')]
-        wa=sum(1 for g in real if g['winner_team'] and g['winner_team']==ta); wb=sum(1 for g in real if g['winner_team'] and g['winner_team']==tb)
+        def tally(gs): return (sum(1 for g in gs if g['winner_team'] and g['winner_team']==ta),sum(1 for g in gs if g['winner_team'] and g['winner_team']==tb))
+        if 'score_a' in m and tally(real)!=(m['score_a'],m['score_b']):
+            cands=[('leading game(s) treated as warmup',real[:k]) for k in (1,2)]
+            cands+=[('map restarted/replayed; earlier result discarded',[real[i]]) for i in range(len(real)-1) if real[i]['beatmap_id']==real[i+1]['beatmap_id']]
+            cands+=[('same slot played twice; earlier result discarded',[real[i]]) for i in range(len(real)-1) if real[i]['slot'] and real[i]['slot']==real[i+1]['slot']]
+            for why,drop in cands:
+                keep=[g for g in real if g not in drop]
+                if tally(keep)==(m['score_a'],m['score_b']):
+                    for g in drop: g['possible_warmup']=True; g['warmup_inferred']=why
+                    real=keep; rec['score_fixed_by']=why; break
+        wa,wb=tally(real)
         rec.update({'maps_won_a':wa,'maps_won_b':wb,'n_games':len(games),'n_warmup':len(games)-len(real)})
         if 'score_a' in m:
             rec['wiki_score_a'],rec['wiki_score_b']=m['score_a'],m['score_b']; rec['score_matches_wiki']=(wa,wb)==(m['score_a'],m['score_b'])
@@ -243,6 +308,11 @@ def build(cfg, owc_ids):
                 else: cnt[1 if not h2h_team else max(k.get('a',0),k.get('b',0))]+=1
         n=cnt.most_common(1)[0][0] if cnt else None
         mode=f'{n}v{n}' if n else None
+    if pools and not cfg.get('nopool'):
+        gs=[g for r in out for g in r['games']]
+        frac=sum(1 for g in gs if g['in_stage_pool'])/max(1,len(gs))
+        if frac<0.35:
+            print('  pool match rate too low (%.2f) for %s -> rebuilding with inferred slots'%(frac,slug)); c2=dict(cfg); c2['nopool']=True; return build(c2,owc_ids)
     for r in out: r['mode']=mode or ''
     with open(wd(f'other/{slug}.jsonl'),'w') as f:
         for r in out: f.write(json.dumps(r,ensure_ascii=False,separators=(',',':'))+'\n')

@@ -1,0 +1,398 @@
+{
+ "Grand Finals": {
+  "NM1": {
+   "beatmap_id": 3238236,
+   "title": "umu. - humanly [Goodbye.]"
+  },
+  "NM2": {
+   "beatmap_id": 4533849,
+   "title": "Gram - Nibelungen [Niflungr]"
+  },
+  "NM3": {
+   "beatmap_id": 4431131,
+   "title": "Zutto Mayonaka de Ii no ni. - Humanoid [12/29]"
+  },
+  "NM4": {
+   "beatmap_id": 4302884,
+   "title": "Zekk - Fluctuation [Fractal]"
+  },
+  "NM5": {
+   "beatmap_id": 4605501,
+   "title": "CS4W - CX-ronos [Viripotens]"
+  },
+  "NM6": {
+   "beatmap_id": 4605752,
+   "title": "dandeless - macro.wav [Boop]"
+  },
+  "HD1": {
+   "beatmap_id": 1563135,
+   "title": "Kaneko Chiharu - - FALLEN - [O' Lord, I entrust this body to you—]"
+  },
+  "HD2": {
+   "beatmap_id": 4605483,
+   "title": "REDALiCE feat. Ayumi Nomiya - Foughten Field (t+pazolite Remix) [Hell]"
+  },
+  "HD3": {
+   "beatmap_id": 2556347,
+   "title": "ZUN - Meiji Juushichi-nen no Shanghai Alice [Chaos Dance]"
+  },
+  "HD4": {
+   "beatmap_id": 4629735,
+   "title": "Schwank & Tanger - deathwish [Requiem]"
+  },
+  "HR1": {
+   "beatmap_id": 1314987,
+   "title": "Camellia - Feelin Sky (Camellia's \"200step\" Self-remix) [Ambivalence]"
+  },
+  "HR2": {
+   "beatmap_id": 2836542,
+   "title": "telemist - peanut butter jelly time 2020 [nuts]"
+  },
+  "HR3": {
+   "beatmap_id": 4605402,
+   "title": "Inaba Kumori - Lost Umbrella (7_7 bootleg) [tourney ver.]"
+  },
+  "HR4": {
+   "beatmap_id": 1182462,
+   "title": "Sota Fujimori - polygon [unhinged]"
+  },
+  "DT1": {
+   "beatmap_id": 1041727,
+   "title": "fourfolium - Now Loading!!!! [Press SELECT]"
+  },
+  "DT2": {
+   "beatmap_id": 722596,
+   "title": "Erio o Kamattechan - os-Uchuujin(Asterisk Makina Remix) [Mattress Actress]"
+  },
+  "DT3": {
+   "beatmap_id": 74684,
+   "title": "Demetori - Wind God Girl [Extra]"
+  },
+  "DT4": {
+   "beatmap_id": 4111667,
+   "title": "Chocofan - LUCKY CAT [LUCKY CAT]"
+  },
+  "TB": {
+   "beatmap_id": 4605810,
+   "title": "Kyutatsuki - SOUND ARCHITECT [Melodic Labyrinth]"
+  }
+ },
+ "Finals": {
+  "NM1": {
+   "beatmap_id": 3457382,
+   "title": "Ariabl'eyeS - Souzou no Idea [Genesis]"
+  },
+  "NM2": {
+   "beatmap_id": 4377067,
+   "title": "xi - Longinus [Spear of Destiny]"
+  },
+  "NM3": {
+   "beatmap_id": 4596742,
+   "title": "GOETIA - Vermillion Nightmare [Descent]"
+  },
+  "NM4": {
+   "beatmap_id": 4596731,
+   "title": "Gardens - Feigned Innocence [Transendium]"
+  },
+  "NM5": {
+   "beatmap_id": 4100383,
+   "title": "Ayane Fukumi - A Breakcore Remix Of The Guitar Solo From Free Bird By Lynyrd Skynyrd [ROCK AND ROLL]"
+  },
+  "NM6": {
+   "beatmap_id": 4116631,
+   "title": "SICK HACK - Watashi dake Yuurei [drunk]"
+  },
+  "HD1": {
+   "beatmap_id": 2245705,
+   "title": "Architects - Doomsday [Extreme]"
+  },
+  "HD2": {
+   "beatmap_id": 3310130,
+   "title": "callasoiled - Altitude Remix [Outer Space]"
+  },
+  "HD3": {
+   "beatmap_id": 4186238,
+   "title": "Dirty Androids - Urban Constellations [LEGGENDARIA: yf's morpheus hereafter]"
+  },
+  "HD4": {
+   "beatmap_id": 2012009,
+   "title": "T.M.Generation - X-DEN [Kaiden]"
+  },
+  "HR1": {
+   "beatmap_id": 633993,
+   "title": "gmtn. (witch's slave) - furioso melodia [Wrath]"
+  },
+  "HR2": {
+   "beatmap_id": 3307758,
+   "title": "S2TB Recording - Super Luminal [SHD]"
+  },
+  "HR3": {
+   "beatmap_id": 4596785,
+   "title": "Kara - Viltus [Crusade]"
+  },
+  "HR4": {
+   "beatmap_id": 2234808,
+   "title": "UNDEAD CORPORATION - Tokoyo Omohikane no Kami [Expert]"
+  },
+  "DT1": {
+   "beatmap_id": 544136,
+   "title": "Nero vs. After School - Sound In Motion vs. AH [Extra]"
+  },
+  "DT2": {
+   "beatmap_id": 181253,
+   "title": "goreshit - o'er the flood [The Flood Beneath]"
+  },
+  "DT3": {
+   "beatmap_id": 771858,
+   "title": "Amane - TWEEKER [Lunatic]"
+  },
+  "DT4": {
+   "beatmap_id": 381798,
+   "title": "Nhato - Miss You [Selentia]"
+  },
+  "TB": {
+   "beatmap_id": 3921649,
+   "title": "katagiri - katagiri wa Denki Kitsune no Yume o Miru ka? [DAYBREAK]"
+  }
+ },
+ "Semifinals": {
+  "NM1": {
+   "beatmap_id": 2994583,
+   "title": "Ito Kanako - Sky of Twilight [vs. Darkness]"
+  },
+  "NM2": {
+   "beatmap_id": 3238282,
+   "title": "chelmico - Easy Breezy (7_7 bootleg) [WE WILL]"
+  },
+  "NM3": {
+   "beatmap_id": 3311346,
+   "title": "TOMOSUKE - Macuilxochitl [Flower]"
+  },
+  "NM4": {
+   "beatmap_id": 4129148,
+   "title": "KO3 & Relect - Ritual of Anubis -True Trial- [Ancient Tribulation]"
+  },
+  "NM5": {
+   "beatmap_id": 1454087,
+   "title": "Noah - Celestial stinger [mithew's MAXIMUM]"
+  },
+  "NM6": {
+   "beatmap_id": 4588186,
+   "title": "Kurokotei - qu'ils mangent des puchi pastel [avant-garde]"
+  },
+  "HD1": {
+   "beatmap_id": 2439848,
+   "title": "Nekomata Master+ - chaos eater -IIDX edition- [LeggendariA]"
+  },
+  "HD2": {
+   "beatmap_id": 3450300,
+   "title": "Dua Lipa - Levitating [AR8]"
+  },
+  "HD3": {
+   "beatmap_id": 3832831,
+   "title": "Fujisawa Yoshiaki - Tatakai [Rhodochrosite]"
+  },
+  "HR1": {
+   "beatmap_id": 3813938,
+   "title": "grasun cat - Like the gale [Escape]"
+  },
+  "HR2": {
+   "beatmap_id": 3045890,
+   "title": "ZUN - Crazy Backup Dancers [Difficult]"
+  },
+  "HR3": {
+   "beatmap_id": 4083194,
+   "title": "Kairiki bear feat. Hatsune Miku - Darling Dance (Hiiragi Magnetite Remix) [Darling Dirty Dummy]"
+  },
+  "DT1": {
+   "beatmap_id": 431957,
+   "title": "Halozy - Kanshou no Matenrou [Eternal]"
+  },
+  "DT2": {
+   "beatmap_id": 2309955,
+   "title": "Sewerslvt - Mr. Kill Myself [Darkness]"
+  },
+  "DT3": {
+   "beatmap_id": 2535464,
+   "title": "KISIDA KYODAN & THE AKEBOSI ROCKETS - Jiyuu e no Sanka [RLQuillab Extra]"
+  },
+  "TB": {
+   "beatmap_id": 4296471,
+   "title": "Dream Theater - Panic Attack [Complex Delirium]"
+  }
+ },
+ "Quarterfinals": {
+  "NM1": {
+   "beatmap_id": 4579522,
+   "title": "Rika (CV: Tamura Yukari) & Satoko (CV: Kanai Mika) & Hanyuu (CV: Horie Yui) - Happy! Lucky! Dochy! [Great Hinamizawa Disaster]"
+  },
+  "NM2": {
+   "beatmap_id": 4177202,
+   "title": "UNDEAD CORPORATION - Kasha no Sakebu Yoru ni (Cut Ver.) [Lullaby]"
+  },
+  "NM3": {
+   "beatmap_id": 657519,
+   "title": "Halozy - Deconstruction Star [Beat Heaven]"
+  },
+  "NM4": {
+   "beatmap_id": 4493247,
+   "title": "Project-G - Chronokinesia (Xykrome) (Cut Ver.) [nooj x feiri Zhonya's Hourglass]"
+  },
+  "NM5": {
+   "beatmap_id": 2047227,
+   "title": "Rings of Saturn - Senseless Massacre [LMT's Expert]"
+  },
+  "NM6": {
+   "beatmap_id": 2651838,
+   "title": "ZUN - Desire Drive [Extra Stage]"
+  },
+  "HD1": {
+   "beatmap_id": 3833517,
+   "title": "Shoichiro Sakamoto - Eiyuu no Tsurugi [Final]"
+  },
+  "HD2": {
+   "beatmap_id": 4579550,
+   "title": "AAAA Chazuke - Myosotis no Hanataba [Forget Me Not]"
+  },
+  "HD3": {
+   "beatmap_id": 4158577,
+   "title": "Kurokotei - Nonbinarity [Singularity]"
+  },
+  "HR1": {
+   "beatmap_id": 4183042,
+   "title": "Reol - Yakusoku no Ao [toyBox's pRanK]"
+  },
+  "HR2": {
+   "beatmap_id": 2986208,
+   "title": "Osamu Kubota - Presto [Collab Special with ktgster]"
+  },
+  "HR3": {
+   "beatmap_id": 454024,
+   "title": "Yousei Teikoku - Kuraki Sekai no Doukoku [The Dark World's Lament]"
+  },
+  "DT1": {
+   "beatmap_id": 753001,
+   "title": "AKINO with bless4 - Yuki no Youni [Simple]"
+  },
+  "DT2": {
+   "beatmap_id": 4466556,
+   "title": "-45 - Crimsonic dimension [Phantasm]"
+  },
+  "DT3": {
+   "beatmap_id": 427455,
+   "title": "akari - boys, be \"stand up\"!! [Collab Extra]"
+  },
+  "TB": {
+   "beatmap_id": 4081896,
+   "title": "Daisuke Ishiwatari - Imperial Code II [VERMILLION]"
+  }
+ },
+ "Round Of 16": {
+  "NM1": {
+   "beatmap_id": 2336310,
+   "title": "Shoji Meguro & Lyn - Last Surprise -Scramble- [You'll never see it coming]"
+  },
+  "NM2": {
+   "beatmap_id": 3756345,
+   "title": "Kushi - Yuumeikyou o Wakatsu Koto (Sped Up Ver.) [Ethereal]"
+  },
+  "NM3": {
+   "beatmap_id": 4286863,
+   "title": "Kanye West - All Of The Lights [Ghetto University 9.5]"
+  },
+  "NM4": {
+   "beatmap_id": 3087146,
+   "title": "Camellia - Ryuuseigun [Perseids]"
+  },
+  "NM5": {
+   "beatmap_id": 4195021,
+   "title": "t+pazolite - Rumble Kung-fu Showdown [MAXIMUM]"
+  },
+  "NM6": {
+   "beatmap_id": 3690388,
+   "title": "Silver Forest - Tsurupettan (Game Ver.) [BoshyMan's Phantasm]"
+  },
+  "HD1": {
+   "beatmap_id": 1939637,
+   "title": "Demetori - Hartmann no Youkai Shoujo ~ Todestrieb und Lebenstrieb [GoldenWolf's Thanatos kai Eros]"
+  },
+  "HD2": {
+   "beatmap_id": 3333793,
+   "title": "Cranky - Bestrafung [Folter]"
+  },
+  "HD3": {
+   "beatmap_id": 4079281,
+   "title": "Aiobahn feat. KOTOKO - INTERNET YAMERO [INTERNET B*TCH]"
+  },
+  "HR1": {
+   "beatmap_id": 2643380,
+   "title": "Lie and a Chameleon - Mononoke In The Fiction [Future]"
+  },
+  "HR2": {
+   "beatmap_id": 1791372,
+   "title": "-45 - Midorigo Queen Bee [EijiKuinbii's Expert]"
+  },
+  "HR3": {
+   "beatmap_id": 2569027,
+   "title": "Kakeru - Do you love me? feat. Rntl [kurukuru]"
+  },
+  "DT1": {
+   "beatmap_id": 3152315,
+   "title": "FELT - crescent moon [Bloom]"
+  },
+  "DT2": {
+   "beatmap_id": 4500445,
+   "title": "A-One feat. Aki - Darkish [Lunatic]"
+  },
+  "DT3": {
+   "beatmap_id": 1669949,
+   "title": "Shibayan feat. 3L - Getsurei 11.3 no Candle Magic [Extra Stage]"
+  },
+  "TB": {
+   "beatmap_id": 4276057,
+   "title": "Sad Keyboard Guy & Gardens - Waking Shadows feat. eili [Dawn Chorus]"
+  }
+ },
+ "Qualifiers": {
+  "NM1": {
+   "beatmap_id": 3066712,
+   "title": "KISIDA KYODAN & THE AKEBOSI ROCKETS - Blood on the EDGE [Bloodlust]"
+  },
+  "NM2": {
+   "beatmap_id": 4277943,
+   "title": "Chelsea Grin - Mourning Hymn [Abandoned]"
+  },
+  "NM3": {
+   "beatmap_id": 3513428,
+   "title": "Hoshimachi Suisei & Inui Toko - OUT OF FRAME [xidooder's Object is OUT OF FRAME! 03:13:641 (1) -]"
+  },
+  "NM4": {
+   "beatmap_id": 4284814,
+   "title": "N2 - NULL APOPHENIA [NOUMENON]"
+  },
+  "HD1": {
+   "beatmap_id": 3019887,
+   "title": "gmtn. (witch's slave) - Daraku no Sono [* (^ ^)/*\\ *]"
+  },
+  "HD2": {
+   "beatmap_id": 3666388,
+   "title": "Last Note. - Mukiryoku Coup D'Etat [Eidolon]"
+  },
+  "HR1": {
+   "beatmap_id": 4140160,
+   "title": "Sabadu - A Very Polish Christmas [Feel the Wrath of Polish Santa]"
+  },
+  "HR2": {
+   "beatmap_id": 4384629,
+   "title": "A.SAKA - KAGUTSUCHI [Blossom]"
+  },
+  "DT1": {
+   "beatmap_id": 255700,
+   "title": "senya - Kanjou Chemistry (Drum 'n' Bass Remix) [Exw]"
+  },
+  "DT2": {
+   "beatmap_id": 1474641,
+   "title": "TK from Ling tosite sigure - Fantastic Magic [Slow Motion]"
+  }
+ }
+}
