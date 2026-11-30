@@ -1,0 +1,224 @@
+"""OWC prediction model (primary layer: player strength by mod category).
+
+log(score) = map_effect[beatmap] + player_skill[p] + player_mod_offset[p, category] + noise
+Fitted with ridge-regularised alternating least squares on lobby data (current year weighted most,
+qualifiers included). Map win probability = Monte Carlo of team sums of the best 4 players for that category.
+Match = alternating picks/bans over the stage pool, first to N, tiebreaker on N-1:N-1.
+
+Usage:
+  python3 scripts/model.py backtest            # train before SF week 2026, test on SF games/matches
+  python3 scripts/model.py predict TeamA TeamB [--stage Finals] [--first-to 7] [--bans 2]
+"""
+import json, math, random, sys, collections
+import numpy as np
+
+ROOT = __file__.rsplit('/scripts/', 1)[0]
+CATS = ['NM', 'HD', 'HR', 'DT', 'FM', 'TB']
+YEAR_W = {2026: 1.0, 2025: 0.35}
+LAMBDA_A, LAMBDA_D = 3.0, 8.0
+
+
+def cat_of(slot):
+    if not slot:
+        return None
+    for c in CATS:
+        if slot.startswith(c):
+            return c
+    return None
+
+
+def load_obs(before=None):
+    obs = []  # (player, beatmap_key, cat, logscore, weight, team, date)
+    for y, w in YEAR_W.items():
+        for line in open(f'{ROOT}/data/matches/{y}.jsonl'):
+            x = json.loads(line)
+            if x.get('showmatch'):
+                continue
+            if before and x['start'] >= before:
+                continue
+            qual = x.get('stage') == 'Qualifiers'
+            col = {}
+            if not qual:
+                a_red = x.get('colour_a') == 'red'
+                col = {'r': x['team_a'] if a_red else x['team_b'], 'b': x['team_b'] if a_red else x['team_a']}
+            for g in x['games']:
+                if g.get('possible_warmup'):
+                    continue
+                c = cat_of(g.get('slot'))
+                if not c:
+                    continue
+                for uid, t, s, acc, combo, mods, passed in g['scores']:
+                    if s < 10000:
+                        continue
+                    team = x['team_a'] if qual else col.get(t)
+                    obs.append((uid, (y, g['beatmap_id'], c), c, math.log(s), w, team, x['start']))
+    return obs
+
+
+class Model:
+    def fit(self, obs, iters=30):
+        self.players = sorted({o[0] for o in obs})
+        self.maps = sorted({o[1] for o in obs})
+        pi = {p: i for i, p in enumerate(self.players)}
+        mi = {m: i for i, m in enumerate(self.maps)}
+        ci = {c: i for i, c in enumerate(CATS)}
+        P = np.array([pi[o[0]] for o in obs]); M = np.array([mi[o[1]] for o in obs])
+        C = np.array([ci[o[2]] for o in obs]); Y = np.array([o[3] for o in obs]); W = np.array([o[4] for o in obs])
+        a = np.zeros(len(self.players)); d = np.zeros((len(self.players), len(CATS))); m = np.zeros(len(self.maps))
+        for _ in range(iters):
+            r = Y - a[P] - d[P, C]
+            m = np.bincount(M, W * r, len(self.maps)) / np.maximum(np.bincount(M, W, len(self.maps)), 1e-9)
+            r = Y - m[M] - d[P, C]
+            a = np.bincount(P, W * r, len(self.players)) / (np.bincount(P, W, len(self.players)) + LAMBDA_A)
+            r = Y - m[M] - a[P]
+            k = P * len(CATS) + C
+            n = len(self.players) * len(CATS)
+            d = (np.bincount(k, W * r, n) / (np.bincount(k, W, n) + LAMBDA_D)).reshape(-1, len(CATS))
+        res = Y - m[M] - a[P] - d[P, C]
+        self.sigma = {c: float(np.sqrt(np.average(res[C == ci[c]] ** 2, weights=W[C == ci[c]]))) for c in CATS}
+        self.a, self.d, self.pi, self.ci = a, d, pi, ci
+        self.n_obs = collections.Counter()
+        for o in obs:
+            if o[4] == 1.0:
+                self.n_obs[o[0]] += 1
+        return self
+
+    def skill(self, uid, c):
+        i = self.pi.get(uid)
+        if i is None:
+            return -0.6  # unseen player: well below average OWC player
+        return self.a[i] + self.d[i, self.ci[c]]
+
+    def lineup(self, roster, c, k=4):
+        return sorted(roster, key=lambda u: -self.skill(u, c))[:k]
+
+    def map_p(self, ra, rb, c, n=6000, rng=np.random.default_rng(0), lineups=None):
+        la, lb = lineups if lineups else (self.lineup(ra, c), self.lineup(rb, c))
+        s = self.sigma[c]
+        sa = np.array([self.skill(u, c) for u in la]); sb = np.array([self.skill(u, c) for u in lb])
+        ta = np.exp(sa[None, :] + rng.normal(0, s, (n, len(sa)))).sum(1)
+        tb = np.exp(sb[None, :] + rng.normal(0, s, (n, len(sb)))).sum(1)
+        return float((ta > tb).mean())
+
+
+def active_roster(team, year=2026, before=None):
+    """Players who played for the team in this year's lobbies (bracket or qualifiers)."""
+    seen = collections.Counter()
+    for line in open(f'{ROOT}/data/matches/{year}.jsonl'):
+        x = json.loads(line)
+        if before and x['start'] >= before:
+            continue
+        if team not in (x.get('team_a'), x.get('team_b')):
+            continue
+        qual = x.get('stage') == 'Qualifiers'
+        side = None if qual else ('r' if (x['team_a'] == team) == (x['colour_a'] == 'red') else 'b')
+        for g in x['games']:
+            for uid, t, *_ in g['scores']:
+                if qual or t == side:
+                    seen[uid] += 1
+    return [u for u, _ in seen.most_common()]
+
+
+def pool_slots(stage, year=2026):
+    pools = json.load(open(f'{ROOT}/data/mappools/{year}.json'))['stages']
+    return list(pools[stage].keys())
+
+
+def simulate_match(model, ra, rb, slots, first_to, bans, n=4000, seed=1):
+    rng = random.Random(seed)
+    cats = {s: cat_of(s) for s in slots}
+    p = {c: model.map_p(ra, rb, c) for c in set(cats.values())}
+    scores = collections.Counter()
+    wins = 0
+    for _ in range(n):
+        pool = [s for s in slots if cats[s] != 'TB']
+        # bans: each team removes the map best for the opponent (alternating)
+        turn = rng.random() < 0.5
+        for _b in range(2 * bans):
+            key = (lambda s: p[cats[s]]) if turn else (lambda s: -p[cats[s]])
+            pool.remove(min(pool, key=key))  # A bans lowest-p-for-A map; B bans highest-p-for-A map
+            turn = not turn
+        sa = sb = 0
+        turn = rng.random() < 0.5
+        while sa < first_to and sb < first_to:
+            if sa == sb == first_to - 1 or not pool:
+                pa = p['TB']
+            else:
+                pick = max(pool, key=lambda s: p[cats[s]]) if turn else min(pool, key=lambda s: p[cats[s]])
+                pool.remove(pick)
+                pa = p[cats[pick]]
+                turn = not turn
+            if rng.random() < pa:
+                sa += 1
+            else:
+                sb += 1
+        scores[(sa, sb)] += 1
+        wins += sa > sb
+    return wins / n, scores, p
+
+
+def backtest():
+    cut = '2026-11-28'
+    model = Model().fit(load_obs(before=cut))
+    ll = br = acc = nmaps = 0
+    rows = []
+    for line in open(f'{ROOT}/data/matches/2026.jsonl'):
+        x = json.loads(line)
+        if x['stage'] != 'Semifinals':
+            continue
+        a_red = x['colour_a'] == 'red'
+        ra = active_roster(x['team_a'], before=cut); rb = active_roster(x['team_b'], before=cut)
+        for g in x['games']:
+            c = cat_of(g.get('slot'))
+            if g.get('possible_warmup') or not c or not g.get('winner'):
+                continue
+            pa = model.map_p(ra, rb, c)
+            ya = (g['winner'] == 'red') == a_red
+            pa = min(max(pa, 0.02), 0.98)
+            ll += -math.log(pa if ya else 1 - pa); br += (pa - ya) ** 2; acc += (pa > 0.5) == ya; nmaps += 1
+        wp, sc, _ = simulate_match(model, ra, rb, pool_slots('Semifinals'), 6, 1)
+        rows.append((x['team_a'], x['team_b'], x['maps_won_a'], x['maps_won_b'], wp, sc.most_common(1)[0][0]))
+    print(f'map-level on SF ({nmaps} maps): accuracy {acc/nmaps:.3f}  brier {br/nmaps:.3f}  logloss {ll/nmaps:.3f}')
+    for r in rows:
+        print(f'  {r[0]} {r[2]}-{r[3]} {r[1]}   model P({r[0]})={r[4]:.2f} most likely {r[5]}')
+    mb = sum((r[4] - (r[2] > r[3])) ** 2 for r in rows) / len(rows)
+    print(f'match-level: correct {sum((r[4]>0.5)==(r[2]>r[3]) for r in rows)}/{len(rows)}  brier {mb:.3f}')
+
+
+def predict(a, b, stage='Finals', first_to=7, bans=2):
+    model = Model().fit(load_obs())
+    ra, rb = active_roster(a), active_roster(b)
+    wp, sc, p = simulate_match(model, ra, rb, pool_slots(stage), first_to, bans)
+    print(f'{a} vs {b} — {stage}, FT{first_to}, {bans} bans each')
+    for team, r in ((a, ra), (b, rb)):
+        print(f'  {team} active roster:')
+        for u in r:
+            name = PLAYERS.get(str(u), {}).get('username', u)
+            sk = ' '.join(f'{c}{model.skill(u, c):+.2f}' for c in CATS[:5])
+            print(f'    {name:16} n2026={model.n_obs[u]:3}  {sk}')
+    for c in CATS:
+        la = [PLAYERS.get(str(u), {}).get('username', u) for u in model.lineup(ra, c)]
+        lb = [PLAYERS.get(str(u), {}).get('username', u) for u in model.lineup(rb, c)]
+        print(f'  {c}: P({a})={p[c]:.2f}   {a}: {", ".join(map(str, la))} | {b}: {", ".join(map(str, lb))}')
+    print(f'  MATCH: P({a})={wp:.3f}')
+    for (x, y), k in sc.most_common(6):
+        print(f'    {x}-{y}: {k/sum(sc.values()):.3f}')
+
+
+PLAYERS = json.load(open(f'{ROOT}/data/players.json'))
+PLAYERS = PLAYERS.get('players', PLAYERS)
+
+if __name__ == '__main__':
+    if sys.argv[1] == 'backtest':
+        backtest()
+    else:
+        args = sys.argv[2:]
+        opts = {'stage': 'Finals', 'first_to': 7, 'bans': 2}
+        pos = []
+        i = 0
+        while i < len(args):
+            if args[i].startswith('--'):
+                k = args[i][2:].replace('-', '_'); opts[k] = args[i + 1] if k == 'stage' else int(args[i + 1]); i += 2
+            else:
+                pos.append(args[i]); i += 1
+        predict(pos[0], pos[1], **opts)

@@ -54,6 +54,12 @@ roughly. Skill is a continuous spectrum, not a list. So do NOT model maps by han
 5. Human layer: user notes in `notes/` override the model (form, roster changes, map character).
 6. Calibrate on `predictions/` log; report uncertainty honestly.
 
+## Model
+`python3 scripts/model.py predict "Team A" "Team B" --stage Finals --first-to 7 --bans 2` and
+`python3 scripts/model.py backtest`. Skills are log-score offsets vs an average OWC player (+0.1 ≈ +10% score).
+Known bias (2026): underrated Russia; check per-team "actual vs expected maps" form before finalizing.
+Data bug: `placement` in tournaments/2026.json says "Lost in Semifinals" for teams still alive in lower bracket.
+
 ## How to predict a match (team A vs team B)
 1. Rosters: who is actually playing this year (rosters file + notes). Weight the top 4–6 players; OWC is 4v4.
 2. Current form: this year's matches > last year > older. Recency matters more than history.
