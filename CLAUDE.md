@@ -35,7 +35,10 @@ roughly. Skill is a continuous spectrum, not a list. So do NOT model maps by han
 2. Data volume: besides OWC, collect lobbies of other big osu!std tournaments (osu! wiki, last 2–3 years) where
    current OWC players appear — many more player × map observations.
 3. Cold start for new pool maps:
-   - public leaderboard scores of OWC players on that exact map (with mods if visible);
+   - public leaderboard scores of OWC players on that exact map (with mods if visible) — bonus only: many OWC
+     maps are unranked at play time, especially osu!original customs (no leaderboard). Their `.osu` files are
+     still downloadable (maps must be uploaded to be played in mp), and the mapper is a style signal;
+   - early-round predictions (no in-round data yet) get lower confidence; update after each finished match;
    - pattern fingerprint from the public `.osu` file (jump distance/angle distributions, stream lengths/shape,
      rhythm complexity 1/3 1/6 changes, SV changes, object overlap) → learned mapping into the latent space,
      trained on past maps with known factors; also mapper identity;
