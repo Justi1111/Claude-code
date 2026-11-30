@@ -1024,7 +1024,8 @@
     "artist": "KISIDA KYODAN & THE AKEBOSI ROCKETS",
     "title": "Stray",
     "mapper": "Dailycare",
-    "version": "Afterglow"
+    "version": "Afterglow",
+    "stars": 7.61
    },
    "NM2": {
     "beatmapset_id": 2451687,
@@ -1032,7 +1033,8 @@
     "artist": "sokoninaru",
     "title": "METALIN",
     "mapper": "shoyeu",
-    "version": "RESONANCE"
+    "version": "RESONANCE",
+    "stars": 7.34
    },
    "NM3": {
     "beatmapset_id": 2451792,
@@ -1040,7 +1042,8 @@
     "artist": "Chaos City Niigata",
     "title": "Ebicha no Shashinki",
     "mapper": "X Light",
-    "version": "Vintage Moments"
+    "version": "Vintage Moments",
+    "stars": 7.29
    },
    "NM4": {
     "beatmapset_id": 2451802,
@@ -1048,7 +1051,8 @@
     "artist": "femtanyl",
     "title": "ACT RIGHT",
     "mapper": "Halgoh",
-    "version": "This Ain’t What U Want"
+    "version": "This Ain’t What U Want",
+    "stars": 6.72
    },
    "HD1": {
     "beatmapset_id": 2451797,
@@ -1056,7 +1060,8 @@
     "artist": "NILFRUITS x Iyowa",
     "title": "Firefly",
     "mapper": "toybot",
-    "version": "Transient"
+    "version": "Transient",
+    "stars": 7.46
    },
    "HD2": {
     "beatmapset_id": 2451807,
@@ -1064,7 +1069,8 @@
     "artist": "FLAVOR FOLEY",
     "title": "WEIWARD ROMANCE",
     "mapper": "Ixcors",
-    "version": "SHANGHAI MOONLIGHT"
+    "version": "SHANGHAI MOONLIGHT",
+    "stars": 6.87
    },
    "HR1": {
     "beatmapset_id": 2451798,
@@ -1072,7 +1078,8 @@
     "artist": "roer & Abstract 64",
     "title": "Linear Feedback",
     "mapper": "Luval",
-    "version": "LFSR"
+    "version": "LFSR",
+    "stars": 6.84
    },
    "HR2": {
     "beatmapset_id": 2451808,
@@ -1080,7 +1087,8 @@
     "artist": "Aethoro",
     "title": "Deertracks",
     "mapper": "-kevincela-, nik",
-    "version": "Arboreal"
+    "version": "Arboreal",
+    "stars": 6.73
    },
    "DT1": {
     "beatmapset_id": 2451728,
@@ -1088,7 +1096,8 @@
     "artist": "ShinRa-Bansho",
     "title": "Noumiso Rigid Girl",
     "mapper": "Amateurre, Shizuku-",
-    "version": "myon"
+    "version": "myon",
+    "stars": 5.35
    },
    "DT2": {
     "beatmapset_id": 2451810,
@@ -1096,7 +1105,8 @@
     "artist": "SHIKI",
     "title": "Jade Star",
     "mapper": "Garden",
-    "version": "Insane"
+    "version": "Insane",
+    "stars": 5.25
    },
    "DT3": {
     "beatmapset_id": 2451796,
@@ -1104,7 +1114,8 @@
     "artist": "Susumu Hirasawa",
     "title": "Niwashi King",
     "mapper": "an3",
-    "version": ":steamhappy:"
+    "version": ":steamhappy:",
+    "stars": 5.55
    }
   }
  }
