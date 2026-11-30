@@ -19,7 +19,10 @@ LAMBDA_A, LAMBDA_D = 3.0, 8.0
 TAU_DAYS = 21  # recency: current-year weight = 0.4 + 0.6*exp(-age/TAU)
 SEED_BLEND = {'Group stage': 0.3}  # early stages: mix with seed prior (backtest-chosen)
 OTHER_W = 0.6  # weight of non-OWC tournaments (data/other), times OTHER_YEAR_W[year]; backtest-chosen
-OTHER_YEAR_W = {2026: 1.0, 2025: 0.5, 2024: 0.25}
+OTHER_YEAR_W = {2026: 1.0, 2025: 0.5, 2024: 0.25, 2023: 0.12}
+FIELD_WEIGHT = True  # scale each non-OWC tournament by its field strength: min(1, top_players_seen / FIELD_FULL)
+FIELD_FULL = 50
+SPECIAL_W = {'ezwc': 0.0, 'aim-legends': 0.5}  # special formats (EZ-only, aim-only pools): excluded / reduced
 LAN_W = 0.3  # extra multiplier for LAN lobbies (LAN ~4% noisier within a game; small sample)
 
 
@@ -68,12 +71,22 @@ def load_obs(before=None, tau=None):
                     obs.append((uid, (y, g['beatmap_id'], c), c, math.log(s), ww, team, x['start']))
     if OTHER_W:
         import glob
+        field = {t['slug']: t.get('top_players_seen') or 0 for t in json.load(open(f'{ROOT}/data/other/index.json'))}
         for f in sorted(glob.glob(f'{ROOT}/data/other/*.jsonl')):
+            slug = f.rsplit('/', 1)[1][:-6]
+            tw = 1.0
+            if FIELD_WEIGHT:
+                tw = max(0.1, min(1.0, field.get(slug, 0) / FIELD_FULL))
+            for pre, sw in SPECIAL_W.items():
+                if slug.startswith(pre):
+                    tw *= sw
+            if not tw:
+                continue
             for line in open(f):
                 x = json.loads(line)
                 if before and x['start'] >= before:
                     continue
-                w = OTHER_W * OTHER_YEAR_W.get(x.get('year'), 0) * (LAN_W if x.get('lan') else 1.0)
+                w = tw * OTHER_W * OTHER_YEAR_W.get(x.get('year'), 0) * (LAN_W if x.get('lan') else 1.0)
                 if not w:
                     continue
                 if tau and x.get('year') == max(YEAR_W):
