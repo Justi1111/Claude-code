@@ -34,3 +34,9 @@ the 0.5–0.7 range is noisy. → Don't shade strong model favourites down witho
 - Production prediction = ensemble mean(OWC-only, with-non-OWC) (implemented in `model.py predict`).
 - Next candidates, to be tested with this harness on 2023–2025 and confirmed on 2026: real lineup selection,
   observed pick habits, per-player variance, rank/pp priors, latent map factors.
+
+## Lineup prediction test (2026 playoffs, 656 team-maps)
+Actual 4-player lineup vs predicted: top-4 by model skill 2.86/4 overlap (19% exact); past-habit frequency
+(same team & mod, earlier 2026 matches) 2.85/4 (18%); mix 2.88/4 (19%). → Lineups are not predictable beyond
+"best 4" from past habits; the remaining mismatch is effectively random per map. User's point confirmed:
+a lineup-habit model would not help. Dropped from the plan.
