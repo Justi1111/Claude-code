@@ -98,3 +98,11 @@ gain holds on 2026. Adopted as LOCAL_BETA=0.1 (`model.py predict ... --time <UTC
 Asia/Oceania +2.5 pp (n=90) — not a general time-of-day effect (teams pick convenient slots; Europe's dip is
 driven by a few teams, e.g. Germany 46 morning team-maps). Treated as confounding/noise; LOCAL_BETA = 0.
 User's objection confirmed by the data.
+
+## Out-of-sample: KEL Online Invitational (1v1, May–June 2026)
+Recollected (was mislabelled 2025, bracket links missing): 44 lobbies, 28 bracket matches (xlsx hyperlinks).
+`scripts/eval_other.py kel-online-invitational-2026` — each match predicted with data before it, production ensemble.
+26 matches evaluated: model 21/26 (80.8%), Brier 0.175; baseline "higher pp wins" 15/24 (62.5%);
+maps 63.1% (222). Misses: TTv_UFO–aknzx (model aknzx 82%), tekkito–alfiu (74%), misha awa–tekkito (75%),
+TTv_UFO–NeliNyan (82%), FlyingTuna–mrekk Finals (mrekk 78%). 1v1 is noisier than 4v4 → model overconfident
+there (Brier 0.175 vs 0.13 on OWC). Notable: Ivaxa lost 3–6 to rektygon in R16 (model rektygon 89%).

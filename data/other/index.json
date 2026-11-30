@@ -167,6 +167,39 @@
   "top_players_seen": 28
  },
  {
+  "slug": "kel-online-invitational-2026",
+  "name": "KEL Online Invitational (May 2026)",
+  "year": 2026,
+  "mode": "1v1",
+  "rank_range": "invitational, open rank",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://docs.google.com/spreadsheets/d/1bBZ_CVbg8dVK4iQKtmHYs6tP5lHRTIlgW5d0rxbtiBs",
+   "https://osu.ppy.sh/community/forums/topics/2198792"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round Of 16",
+   "Qualifiers"
+  ],
+  "n_lobbies": 44,
+  "n_lobbies_failed": 0,
+  "n_games": 507,
+  "n_games_non_warmup": 504,
+  "n_owc_players_seen": 16,
+  "n_owc_player_game_obs": 748,
+  "pool_found": true,
+  "failed": [],
+  "notes": "Played May 2026 (was mislabelled 2025). Bracket mp links are hyperlinks → xlsx export.",
+  "online_stable": true,
+  "top_players_seen": 16
+ },
+ {
   "slug": "lebron-james-suiji-2026",
   "name": "LeBron James Suiji 2026",
   "year": 2026,
