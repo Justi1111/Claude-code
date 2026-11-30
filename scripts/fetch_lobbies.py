@@ -23,11 +23,13 @@ def fetch_lobby(mid):
         if min(events)>=before: break
     d['events']=[events[k] for k in sorted(events)]; d['users']=list(users.values()); d['complete']=first in events
     json.dump(d,open(p,'w')); return d
+QUAL=False
 if __name__=='__main__':
+    QUAL='--qual' in sys.argv; sys.argv=[a for a in sys.argv if a!='--qual']
     years=sys.argv[1:] or [str(y) for y in range(2026,2017,-1)]
     for y in years:
         T=json.load(open(wd(f'tournaments/{y}.json')))
-        ids=sorted({m['match_id'] for m in T['matches'] if m.get('match_id')}|{q['match_id'] for q in T.get('qualifier_lobbies',[]) if q.get('match_id')})
+        ids=sorted({m['match_id'] for m in T['matches'] if m.get('match_id')}|({q['match_id'] for q in T.get('qualifier_lobbies',[]) if q.get('match_id')} if QUAL else set()))
         print(y,len(ids),flush=True); bad=0
         for i in ids:
             if fetch_lobby(i) is None: bad+=1
