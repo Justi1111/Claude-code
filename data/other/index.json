@@ -60,6 +60,36 @@
   "notes": ""
  },
  {
+  "slug": "4wc-2024",
+  "name": "4 Digit World Cup 2024",
+  "year": 2024,
+  "mode": "4v4",
+  "rank_range": "#1,000-#9,999 (no BWS), national teams",
+  "scoring": "ScoreV2",
+  "sources": [
+   "https://osu.ppy.sh/wiki/en/Tournaments/4WC/2024"
+  ],
+  "lan": false,
+  "lan_stages": [],
+  "stages": [
+   "Grand Finals",
+   "Finals",
+   "Semifinals",
+   "Quarterfinals",
+   "Round of 16",
+   "Round of 32"
+  ],
+  "n_lobbies": 62,
+  "n_lobbies_failed": 0,
+  "n_games": 459,
+  "n_games_non_warmup": 459,
+  "n_owc_players_seen": 97,
+  "n_owc_player_game_obs": 1706,
+  "pool_found": true,
+  "failed": [],
+  "notes": ""
+ },
+ {
   "slug": "resc-2024",
   "name": "Resurrection Cup 2024",
   "year": 2024,
