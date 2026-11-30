@@ -45,3 +45,14 @@
   not necessarily on stamina maps (DT2 = speed + stamina, NM2 = stamina/streams).
   General lesson (matches user's earlier point): raw BPM ≠ speed difficulty; need note density/pattern (1/2 vs
   1/4, burst length) — only available from .osu files, not from top-play metadata.
+
+## Skill profiles from Huis met benen (pp.huismetbenen.nl, live rework, 2026-11-30)
+API (public, no auth): `https://api.pp.huismetbenen.nl/player/userdata/<user_id>/1` (weighted aim/tap/acc/
+reading pp), `/player/scores/<user_id>/1/topranks` (per-score aim/tap/acc/reading pp, speed_deviation, beatmap
+bpm/ar/cs/length/objects, score_date). Raw finalists data: data/hmb/finalists_userdata_2026-11-30.json.
+- Highest tap share among finalists: Ivaxa 41% (and 30k pp → largest absolute tap pp), killer2007 39%,
+  superi0r 39%, Rafis 34%, Chicony 33%, Zyntex 32%. The Violation (Ivaxa): 1791 pp = aim 460 / tap 1153.
+- South Korea: all ≤30% tap (aim-heavy roster) → consistent with Chile's only edge being DT.
+- TTv_UFO (USA): reading 21% — highest reading share in the Finals.
+Caveat: pp profile = ceiling on ranked maps (mostly ScoreV1 farm), not tournament ScoreV2 performance. Current
+snapshot only — a fair backtest needs profiles rebuilt from scores dated before each match (score_date exists).
