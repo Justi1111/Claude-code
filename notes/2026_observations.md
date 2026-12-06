@@ -61,3 +61,5 @@ snapshot only — a fair backtest needs profiles rebuilt from scores dated befor
   players: worst hr player, fragranceofpage, criller, Suyung_, tekkito, Allegrissimo, decaten, Pezz. Opposite
   (pp ≫ tournament): NINERIK, Zylice, milosz, Kamensh1k. → pp is a weak proxy; tournament data dominates when
   available (consistent with the pp prior helping only the OWC-only model).
+- User (2026-12-06), before lower final USA–Poland: "100% sure USA wins; USA too strong, Poland has few chances".
+  Model 0.671 USA; logged prediction USA 0.65. Track user vs model on this one.
