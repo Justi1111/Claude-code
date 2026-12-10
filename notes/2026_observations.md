@@ -63,3 +63,15 @@ snapshot only — a fair backtest needs profiles rebuilt from scores dated befor
   available (consistent with the pp prior helping only the OWC-only model).
 - User (2026-12-06), before lower final USA–Poland: "100% sure USA wins; USA too strong, Poland has few chances".
   Model 0.671 USA; logged prediction USA 0.65. Track user vs model on this one.
+
+## Grand Finals pool (showcase 2026-12-06; GF weekend 12–13 Dec)
+NM: Helblinde – Grief & Malice · Kneel Before The Death – I Am The One · Jane Remover – Psychoboost ·
+Cattle Decapitation – With All Disrespect · K4Y5 – soyosoyo. HD: Hatsune Miku no Shoushitsu (funny, fooders) ·
+suzumu – Shinzou Connect · **HD3 nuphory – absolute [non-negative infinity] (Megafan)** — user: "insane banger".
+HR: You're Better Off Alive · Battle – a3 · XenjeS – Odyssi-S (0ppInOsu, nooj). DT: Euphorium · Industrial
+Nation · goreshit – there are no angels here. · KOTOKO – resolution of soul. FM: Reiwai Terrorism ·
+rhythm-changer · FULL MOON · **yax03 – down**. TB: BilliumMoto & Silentroom – A Capriccio in Blue.
+Reddit post check: "yax03 – Down" ✔ (as FM4, predicted NM3); "XenjeS mapped by nooj" ✔ (HR3 Odyssi-S, with
+0ppInOsu); Cycle Hit DT2 ✘; xi/Dragonforce TB ✘ (BilliumMoto & Silentroom).
+Lower-bracket final USA–Poland not played as of 2026-12-10 (GF weekend). mappools/2026.json lacks the GF pool
+until the collector is rerun.
