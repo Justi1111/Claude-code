@@ -1,5 +1,16 @@
 [
 {
+"match_id": 122264338,
+"stage": "Finals",
+"teams": "Poland v Chile",
+"wiki": "7-2",
+"lobby": "7-3",
+"n_games": 10,
+"n_warmup": 0,
+"reason": "lobby has more decided maps than wiki: unexplained (replays/aborts/wiki typo)",
+"resolved": false
+},
+{
 "match_id": 122233316,
 "stage": "Semifinals",
 "teams": "United States v Chile",
